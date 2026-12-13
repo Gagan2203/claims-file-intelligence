@@ -1,0 +1,1280 @@
+{
+ "claim": "CLM-2026-0933",
+ "spec": {
+  "claim": "CLM-2026-0933",
+  "claimant": "Patricia Owens",
+  "sex": "F",
+  "age": "64",
+  "dob": "11/22/1961",
+  "insured": "Kevin Tran",
+  "policy": "PA-AUTO-118755",
+  "state": "PA",
+  "dol": "2026-06-03",
+  "region": "knee",
+  "secondary": "None",
+  "location": "Market St crosswalk at 3rd St, Lemoyne, PA",
+  "mechanism": "struck as a pedestrian in a crosswalk",
+  "attorney": "Halpern Injury Law",
+  "atty_name": "Ruth Halpern, Esq.",
+  "limit": "100000",
+  "demand": "100000",
+  "days": "30",
+  "received": "2026-12-02",
+  "job": "school librarian",
+  "weekly": "1050.0",
+  "weeks": "14",
+  "surgery": "True",
+  "siu": "False",
+  "prior_year": "2022"
+ },
+ "documents": [
+  {
+   "document": "First notice of loss",
+   "kind": "paper",
+   "first_page": 1,
+   "last_page": 1
+  },
+  {
+   "document": "Police crash report",
+   "kind": "paper",
+   "first_page": 2,
+   "last_page": 2,
+   "officer": "Ofc. M. Okoye #1180",
+   "witness": "Theresa Gunn"
+  },
+  {
+   "document": "Recorded statement",
+   "kind": "paper",
+   "first_page": 3,
+   "last_page": 3
+  },
+  {
+   "document": "Emergency Department Report (Closed Head Injury)",
+   "kind": "er",
+   "first_page": 4,
+   "last_page": 5,
+   "sample": "Closed Head Injury",
+   "specialty": "Emergency Room Reports",
+   "date": "2026-06-03",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Status post motor vehicle accident."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 64-year-old white female who is status post a high-speed motor vehicle accident in which she was ejected from the vehicle.  She denies loss of consciousness, although the EMT people report that she did have loss of consciousness.  The patient was stable en route.  Upon arrival, she complained of headache."
+    ],
+    [
+     "Past Medical History",
+     "Medical:  None.  Surgical:  None."
+    ],
+    [
+     "Cardiac",
+     "No history.  PULMONARY:  Some morning cough.  (Patient is a smoker.)"
+    ],
+    [
+     "Medications",
+     "None."
+    ],
+    [
+     "Allergies",
+     "ALLERGIC TO PENICILLIN, CAUSES SKIN RASH."
+    ],
+    [
+     "Physical Examination",
+     "VITAL SIGNS:  Blood pressure 120/80, pulse 82, respirations 20, temperature 36.8\u00b0."
+    ],
+    [
+     "Heent",
+     "Contusion over right occipital area.  Tympanic membranes benign."
+    ],
+    [
+     "Neck",
+     "Nontender."
+    ],
+    [
+     "Chest",
+     "Atraumatic, nontender."
+    ],
+    [
+     "Lungs",
+     "Clear to auscultation and percussion."
+    ],
+    [
+     "Abdomen",
+     "Flat, soft, and nontender."
+    ],
+    [
+     "Back",
+     "Atraumatic, nontender."
+    ],
+    [
+     "Pelvis",
+     "Stable"
+    ],
+    [
+     "Extremities",
+     "Contusion over right forearm.  No bone deformity or crepitus."
+    ],
+    [
+     "Rectal",
+     "Normal sphincter tone; guaiac negative."
+    ],
+    [
+     "Neurologic",
+     "Glasgow coma scale 15.  Pupils equal, round, reactive to light.  Patient moves all 4 extremities without focal deficit."
+    ],
+    [
+     "Laboratory Data",
+     "Serial hematocrits 42.4, and 40.4.  White blood count 6.3.  Ethanol:  None.  Amylase 66.  Urinalysis normal.  PT 12.6, PTT 29.  Chem-7 panel within normal limits. X-rays of cervical spine and lumbosacral spine within normal limits.  X-rays of pelvis and chest within normal limits."
+    ],
+    [
+     "Assessment",
+     "1.  Closed head injury. 2.  Rule out intra-abdominal injury."
+    ],
+    [
+     "Plan",
+     "The patient will be admitted to the trauma surgery service for continued evaluation and treatment for closed head injury as well as possible intra-abdominal injury."
+    ]
+   ]
+  },
+  {
+   "document": "History And Physical Consultation (Discharge Summary - Multiple Trauma)",
+   "kind": "consult",
+   "first_page": 6,
+   "last_page": 7,
+   "sample": "Discharge Summary - Multiple Trauma",
+   "specialty": "General Medicine",
+   "date": "2026-06-12",
+   "faxed": false,
+   "sections": [
+    [
+     "Admitting Diagnosis",
+     "Aftercare of multiple trauma from an motor vehicle accident."
+    ],
+    [
+     "Discharge Diagnoses",
+     "1.  Aftercare following surgery for injury and trauma. 2.  Decubitus ulcer, lower back. 3.  Alcohol induced persisting dementia. 4.  Anemia. 5.  Hypokalemia. 6.  Aftercare healing traumatic fracture of the lower arm. 7.  Alcohol abuse, not otherwise specified. 8.  Aftercare healing traumatic lower leg fracture. 9.  Open wound of the scalp. 10.  Cervical disk displacement with myelopathy. 11.  Epis"
+    ],
+    [
+     "Principal Procedures",
+     "None."
+    ],
+    [
+     "History Of Present Illness",
+     "As per Dr. X without any changes or corrections."
+    ],
+    [
+     "Hospital Course",
+     "This is a 64-year-old female, who is initially transferred from Medical Center after treatment for multiple fractures after a motor vehicle accident.  She had a left tibial plateau fracture, right forearm fracture with ORIF, head laceration, and initially some symptoms of head injury.  When she was initially transferred to HealthSouth, she was status post ORIF for her right forearm.  She had a bra"
+    ],
+    [
+     "Medications",
+     "On discharge included:1.  Calcium with vitamin D 1 tablet twice a day. 2.  Ferrous sulfate 325 mg t.i.d. 3.  Multivitamin 1 daily. 4.  She was on nicotine patch 21 mg per 24 hour. 5.  She was on Seroquel 25 mg at bedtime. 6.  She was on Xenaderm for her sacral pressure ulcer. 7.  She was on Vicodin p.r.n. for pain. 8.  Ativan 1 mg b.i.d. for anxiety and otherwise she is doing quite well. The patie"
+    ]
+   ]
+  },
+  {
+   "document": "Mri Report (MRI Knee - 2)",
+   "kind": "mri",
+   "first_page": 8,
+   "last_page": 8,
+   "sample": "MRI Knee - 2",
+   "specialty": "Radiology",
+   "date": "2026-06-19",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "MRI LEFT KNEE WITHOUT CONTRAST"
+    ],
+    [
+     "Clinical",
+     "This is a 64-year-old female with left knee pain being evaluated for ACL tear."
+    ],
+    [
+     "Findings",
+     "This examination was performed on 06/19/2026. Normal medial meniscus without intrasubstance degeneration, surface fraying or discrete meniscal tear. There is a discoid lateral meniscus and although there may be minimal superficial fraying along the inner edge of the body, there is no discrete tear (series #6 images #7-12). There is a near-complete or complete tear of the femoral attachment of the "
+    ],
+    [
+     "Impression",
+     "Discoid lateral meniscus without a tear although there may be minimal superficial fraying along the inner edge of the body.  Near-complete if not complete tear of the femoral attachment of the anterior cruciate ligament.  Medial capsule sprain with associated strain of the vastus medialis oblique muscle.  There is focal contusion within the patella at the midline patella ridge. Joint effusion and "
+    ]
+   ]
+  },
+  {
+   "document": "Mri Report (MRI Knee - 4)",
+   "kind": "mri",
+   "first_page": 9,
+   "last_page": 9,
+   "sample": "MRI Knee - 4",
+   "specialty": "Radiology",
+   "date": "2026-06-26",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "MRI OF THE LEFT KNEE WITHOUT CONTRAST"
+    ],
+    [
+     "Clinical",
+     "Left knee pain. Twisting injury."
+    ],
+    [
+     "Findings",
+     "The images reveal a sizable joint effusion. The joint effusion appears to be complex with mixed signal intensity material within. The patella is slightly laterally tilted towards the left. The mid portion of the patella cartilage shows some increased signal and focal injury to the patellar cartilage is suspected. Mildly increased bone signal overlying the inferolateral portion of the patella is id"
+    ],
+    [
+     "Impression",
+     "Sizeable joint effusion which is complex and may contain blood products. Myxoid degenerative type changes medial and lateral meniscus with no definite evidence of a tear. Soft tissue swelling and partial tear of the lateral collateral ligament complex. At least high grade partial tear of the anterior cruciate ligament with significant thickening and increased signal of this structure. The posterio"
+    ]
+   ]
+  },
+  {
+   "document": "Orthopedic Consultation (Consult - Knee Pain)",
+   "kind": "ortho",
+   "first_page": 10,
+   "last_page": 11,
+   "sample": "Consult - Knee Pain",
+   "specialty": "Orthopedic",
+   "date": "2026-07-06",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Left knee pain."
+    ],
+    [
+     "Subjective",
+     "This is a 64-year-old white female who presents to the office today with a complaint of left knee pain.  She is approximately five days after a third Synvisc injection.  She states that the knee is 35% to 40 % better, but continues to have a constant pinching pain when she full weight bears, cannot handle having her knee in flexion, has decreased range of motion with extension.  Rates her pain in "
+    ],
+    [
+     "Review Of Systems",
+     "Will be starting the Medifast diet, has discussed this with her PCP, who encouraged her to have gastric bypass, but the patient would like to try this Medifast diet first.  Other than this, denies any further problems with her eyes, ears, nose, throat, heart, lungs, GI, GU, musculoskeletal, nervous system, except what is noted above and below. PHYSICAL EXAMINATION"
+    ],
+    [
+     "Vital Signs",
+     "Pulse 72, blood pressure 130/88, respirations 16, height 5 feet 6.5 inches."
+    ],
+    [
+     "General",
+     "This is a 64-year-old white female who is A&O x3, in no apparent distress with a pleasant affect.  She is well developed, well nourished, appears her stated age."
+    ],
+    [
+     "Extremities",
+     "Orthopedic evaluation of the left knee reveals there to be well-healed portholes.  She does have some medial joint line swelling.  Negative ballottement.  She has significant pain to palpation of the medial joint line, none of the lateral joint line.  She has no pain to palpation on the popliteal fossa.  Range of motion is approximately -5 degrees to 95 degrees of flexion.  It should be noted that"
+    ],
+    [
+     "Plan",
+     "I have encouraged the patient to work on weight reduction, as this will only benefit her knee.  I did discuss treatment options at length with the patient, but I think the best plan for her would be to work on weight reduction.  She questions whether she needs a total knee; I don't believe she needs total knee replacement.  She may, however, at some point need an arthroscopy.  I have encouraged he"
+    ]
+   ]
+  },
+  {
+   "document": "Physical therapy daily note 1",
+   "kind": "pt",
+   "first_page": 12,
+   "last_page": 12,
+   "date": "2026-07-08"
+  },
+  {
+   "document": "Physical therapy daily note 2",
+   "kind": "pt",
+   "first_page": 13,
+   "last_page": 13,
+   "date": "2026-07-10"
+  },
+  {
+   "document": "Physical therapy daily note 3",
+   "kind": "pt",
+   "first_page": 14,
+   "last_page": 14,
+   "date": "2026-07-12"
+  },
+  {
+   "document": "Physical therapy daily note 4",
+   "kind": "pt",
+   "first_page": 15,
+   "last_page": 15,
+   "date": "2026-07-15"
+  },
+  {
+   "document": "Physical therapy daily note 5",
+   "kind": "pt",
+   "first_page": 16,
+   "last_page": 16,
+   "date": "2026-07-18"
+  },
+  {
+   "document": "Physical therapy daily note 6",
+   "kind": "pt",
+   "first_page": 17,
+   "last_page": 17,
+   "date": "2026-07-23"
+  },
+  {
+   "document": "Physical therapy daily note 7",
+   "kind": "pt",
+   "first_page": 18,
+   "last_page": 18,
+   "date": "2026-07-28"
+  },
+  {
+   "document": "Physical therapy daily note 8",
+   "kind": "pt",
+   "first_page": 19,
+   "last_page": 19,
+   "date": "2026-08-02"
+  },
+  {
+   "document": "Physical therapy daily note 9",
+   "kind": "pt",
+   "first_page": 20,
+   "last_page": 20,
+   "date": "2026-08-06"
+  },
+  {
+   "document": "Physical therapy daily note 10",
+   "kind": "pt",
+   "first_page": 21,
+   "last_page": 21,
+   "date": "2026-08-09"
+  },
+  {
+   "document": "Physical therapy daily note 11",
+   "kind": "pt",
+   "first_page": 22,
+   "last_page": 22,
+   "date": "2026-08-14"
+  },
+  {
+   "document": "Physical therapy daily note 12",
+   "kind": "pt",
+   "first_page": 23,
+   "last_page": 23,
+   "date": "2026-08-18"
+  },
+  {
+   "document": "Physical therapy daily note 13",
+   "kind": "pt",
+   "first_page": 24,
+   "last_page": 24,
+   "date": "2026-08-23"
+  },
+  {
+   "document": "Physical therapy daily note 14",
+   "kind": "pt",
+   "first_page": 25,
+   "last_page": 25,
+   "date": "2026-08-27"
+  },
+  {
+   "document": "Physical therapy daily note 15",
+   "kind": "pt",
+   "first_page": 26,
+   "last_page": 26,
+   "date": "2026-09-01"
+  },
+  {
+   "document": "Physical therapy daily note 16",
+   "kind": "pt",
+   "first_page": 27,
+   "last_page": 27,
+   "date": "2026-09-03"
+  },
+  {
+   "document": "Physical therapy daily note 17",
+   "kind": "pt",
+   "first_page": 28,
+   "last_page": 28,
+   "date": "2026-09-05"
+  },
+  {
+   "document": "Physical therapy daily note 18",
+   "kind": "pt",
+   "first_page": 29,
+   "last_page": 29,
+   "date": "2026-09-09"
+  },
+  {
+   "document": "Pain Management Procedure Note (Knee Injection - 1)",
+   "kind": "pain",
+   "first_page": 30,
+   "last_page": 30,
+   "sample": "Knee Injection - 1",
+   "specialty": "Pain Management",
+   "date": "2026-07-15",
+   "faxed": false,
+   "sections": [
+    [
+     "Procedure",
+     "Right knee joint steroid injection."
+    ],
+    [
+     "Preoperative Diagnosis",
+     "Osteoarthritis of the right knee."
+    ],
+    [
+     "Postoperative Diagnosis",
+     "Osteoarthritis of the right knee."
+    ],
+    [
+     "Procedure",
+     "The patient was apprised of the risks and the benefits of the procedure and consented.  The patient's right knee was sterilely prepped with Betadine.  A 4 mg of dexamethasone was drawn up into a 5 mL syringe with a 3 mL of 1% lidocaine.  The patient was injected with a 1.5-inch 25-gauze needle at the medial aspect of her right flexed knee.  There were no complications.  The patient tolerated the p"
+    ]
+   ]
+  },
+  {
+   "document": "Pain Management Procedure Note (Knee Injection - 2)",
+   "kind": "pain",
+   "first_page": 31,
+   "last_page": 31,
+   "sample": "Knee Injection - 2",
+   "specialty": "Pain Management",
+   "date": "2026-07-24",
+   "faxed": false,
+   "sections": [
+    [
+     "Indications For Procedure",
+     "The patient was here for joint injection.  She is a 64-year-old Hispanic female with history of pauciarticular arthritis in particular arthritis of her left knee, although she has complaints of arthralgias in multiple joints.  What bother her the most is the joint swelling of her left knee that has been for several months.  She has been taking Naprosyn on her last visit.  She was feeling better bu"
+    ],
+    [
+     "Description Of Procedure",
+     "So under aseptic technique and under general anesthesia, 20 mg of Aristospan were injected on the left knee.  No fluid was obtained.  Her swelling was about 1+.  No complications.  No bleeding was observed, and the patient tolerated the procedure without any complications or side effects.  After that she went to the recovery room where is going to be discharged with her parents and see her back in"
+    ]
+   ]
+  },
+  {
+   "document": "Rehabilitation Evaluation (Physical Therapy - Osteoarthritis)",
+   "kind": "rehab",
+   "first_page": 32,
+   "last_page": 33,
+   "sample": "Physical Therapy - Osteoarthritis",
+   "specialty": "Physical Medicine - Rehab",
+   "date": "2026-08-01",
+   "faxed": true,
+   "sections": [
+    [
+     "Diagnosis",
+     "Left knee osteoarthritis."
+    ],
+    [
+     "History",
+     "The patient is a 64-year-old female, referred to therapy due to left knee osteoarthritis.  The patient states that approximately 2 years ago, she fell to the ground and thereafter had blood clots in the knee area.  The patient was transferred from the hospital to a nursing home and lived there for 1 year.  Prior to this incident, the patient was ambulating independently with a pickup walker throug"
+    ],
+    [
+     "Past Medical History",
+     "High blood pressure, obesity, right patellar fracture with pin in 1990, and history of blood clots."
+    ],
+    [
+     "Medications",
+     "Naproxen, Plavix, and stool softener."
+    ],
+    [
+     "Medical Diagnostics",
+     "The patient states that she had an x-ray of the knee in 2007 and was diagnosed with osteoarthritis."
+    ],
+    [
+     "Subjective",
+     "The patient reports that when seated and at rest, her knee pain is 0/10.  The patient states that with active motion of the left knee, the pain in the anterior portion increases to 5/10. PATIENT'S GOAL:, To transfer better and walk 5 feet from her bed to the couch."
+    ],
+    [
+     "Inspection",
+     "The right knee has a large 8-inch long and very wide tight scar with adhesions to the underlying connective tissue due to her patellar fracture and surgery following an MVA in 1990, bilateral knees are very large due to obesity.  There are no scars, bruising or increased temperature noted in the left knee."
+    ],
+    [
+     "Range Of Motion",
+     "Active and passive range of motion of the right knee is 0 to 90 degrees and the left knee, 0 to 85 degrees.  Pain is elicited during active range of motion of the left knee."
+    ],
+    [
+     "Palpation",
+     "Palpation to the left knee elicits pain around the patellar tendon and to each side of this area."
+    ],
+    [
+     "Functional Mobility",
+     "The patient reports that she transfers with standby to contact-guard assist in the home from her bed to her wheelchair and return.  The patient is able to stand modified independent from wheelchair level and tolerates at least 15 seconds of standing prior to needing to sit down due to the left knee pain."
+    ],
+    [
+     "Assessment",
+     "The patient is a 64-year-old female with left knee osteoarthritis.  Examination indicates deficits in pain, muscle endurance, and functional mobility.  The patient would benefit from skilled physical therapy to address these impairments."
+    ],
+    [
+     "Treatment Plan",
+     "The patient will be seen two times per week for an initial 4 weeks with re-assessment at that time for an additional 4 weeks if needed."
+    ],
+    [
+     "Interventions Include",
+     "1.  Modalities including electrical stimulation, ultrasound, heat, and ice. 2.  Therapeutic exercise. 3.  Functional mobility training. 4.  Gait training. LONG-TERM GOALS TO BE ACHIEVED IN 4 WEEKS:1.  The patient is to have increased endurance in bilateral lower extremities as demonstrated by being able to perform 20 repetitions of all lower extremity exercises in seated and supine positions with "
+    ]
+   ]
+  },
+  {
+   "document": "Rehabilitation Evaluation (Physical Therapy - Synovitis)",
+   "kind": "rehab",
+   "first_page": 34,
+   "last_page": 36,
+   "sample": "Physical Therapy - Synovitis",
+   "specialty": "Physical Medicine - Rehab",
+   "date": "2026-08-09",
+   "faxed": false,
+   "sections": [
+    [
+     "Diagnosis",
+     "Synovitis/anterior cruciate ligament tear of the left knee."
+    ],
+    [
+     "History",
+     "The patient is a 64-year-old female, who was referred to Physical Therapy, secondary to left knee pain.  The patient states that on 08/09/2026, the patient fell in a grocery store.  She reports slipping on a grape that was on the floor.  The patient states she went to the emergency room and then followed up with her primary care physician.  The patient was then ultimately referred to Physical Ther"
+    ],
+    [
+     "Past Medical History",
+     "Past medical history is unremarkable."
+    ],
+    [
+     "Medical Imaging",
+     "Medical imaging is significant for x-rays and MRIs.  The report was available at the time of the evaluation.  The patient reports abnormal posterior horn of medial meniscus consistent with knee degenerative change and possibly tears."
+    ],
+    [
+     "Medications",
+     "1.  Tramadol. 2.  Diclofenac. 3.  Advil. 4.  Tylenol."
+    ],
+    [
+     "Subjective",
+     "The patient rates her pain at 6/10 on the Pain Analog Scale, primarily with ambulation.  The patient does deny pain at night.  The patient does present with her knee brace on the exterior of her __________ leg and appears to be on backboard."
+    ],
+    [
+     "Functional Activities And Hobbies",
+     "Functional activities and hobbies that are currently limited include any work as the patient is currently unemployed and is looking for a job; however, her primary skills are of a laborer and a street broker for new homes."
+    ],
+    [
+     "Objective",
+     "Upon observation, the patient is ambulating with a significant antalgic gait pattern.  However, she is not using any assistive device.  The knee brace was corrected and the patient and her wife demonstrated understanding and knowledge of how to place the knee brace on correctly."
+    ],
+    [
+     "Active Range Of Motion",
+     "Active range of motion of the left knee is 0 to 105 degrees with pain during range of motion.  Right knee active range of motion is 0 to 126 degrees."
+    ],
+    [
+     "Strength",
+     "Strength is 3/5 for left knee, 4+/5 for right knee.  The patient denies any pain upon light and deep palpation at the knee joints.  There is no evidence of temperature change, increased swelling or any discoloration at the left knee joint.  The patient does not appear to have instability at this time with formal tests at the left knee joint."
+    ],
+    [
+     "Special Tests",
+     "The patient performed a six-minute walk test.  She was able to complete 600 feet; however, had to stop this test at approximately five minutes, secondary to significant increase in pain."
+    ],
+    [
+     "Assessment",
+     "The patient would benefit from skilled physical therapy intervention in order to address the following problem list:1.  Increased pain. 2.  Decreased range of motion. 3.  Decreased strength. 4.  Decreased ability to perform functional activities and work tasks. 5.  Decreased ambulation tolerance. SHORT-TERM GOALS TO BE COMPLETED IN THREE WEEKS:1.  Patient will demonstrate independence with the hom"
+    ],
+    [
+     "Prognosis",
+     "Prognosis is good for above-stated goals, with compliance to a home exercise program and treatment."
+    ],
+    [
+     "Session Plan",
+     "The patient to be seen two to three times a week for six weeks for the following:1.  Therapeutic exercise with home exercise program."
+    ]
+   ]
+  },
+  {
+   "document": "Progress Note (Gen Med Progress Note - 10)",
+   "kind": "soap",
+   "first_page": 37,
+   "last_page": 39,
+   "sample": "Gen Med Progress Note - 10",
+   "specialty": "SOAP / Chart / Progress Notes",
+   "date": "2026-10-01",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "The patient is here for two-month followup."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 64-year-old Caucasian female.  She has hypertension.  She has had no difficulties with chest pain.  She has some shortness of breath only at walking up the stairs.  She has occasional lightheadedness only if she bends over then stands up quickly.  She has had no nausea, vomiting, or diarrhea.  She does have severe osteoarthritis of the left knee and is likely going to undergo tota"
+    ],
+    [
+     "Current Medications",
+     "Hydrochlorothiazide 12.5 mg a day, Prozac 20 mg a day, Vioxx 25 mg a day, vitamin C 250 mg daily, vitamin E three to four tablets daily, calcium with D 1500 mg daily, multivitamin daily, aspirin 81 mg daily, Monopril 40 mg daily, Celexa p.r.n."
+    ],
+    [
+     "Allergies",
+     "Bactrim, which causes nausea and vomiting, and adhesive tape."
+    ],
+    [
+     "Past Medical History",
+     "1.  Hypertension. 2.  Depression. 3.  Myofascitis of the feet. 4.  Severe osteoarthritis of the knee. 5.  Removal of the melanoma from the right thigh in 1984. 6.  Breast biopsy in January of 1997, which was benign. 7.  History of Holter monitor showing ectopic beat.  Echocardiogram was normal.  These were in 1998. 8.  Compression fracture of L1, unknown cause.  She had had no injury.  Interesting"
+    ],
+    [
+     "Social History",
+     "The patient is married.  She is a nonsmoker and nondrinker."
+    ],
+    [
+     "Review Of Systems",
+     "As per the HPI."
+    ],
+    [
+     "Physical Examination",
+     "General:  This is a well-developed, well-nourished, pleasant Caucasian female, who is overweight. Vital signs:  Weight:  Refused.  Blood pressure:  148/82, on recheck by myself with a large cuff, it was 125/60.  Pulse:  64.  Respirations:  20.  Temperature:  96.3. Neck:  Supple.  Carotids are silent. Chest:  Clear to auscultation. Cardiovascular:  Revealed a regular rate and rhythm without murmur,"
+    ],
+    [
+     "Radiology",
+     "EKG revealed normal sinus rhythm, rate 61, borderline first degree AV block, and poor R-wave progression in the anterior leads."
+    ],
+    [
+     "Assessment",
+     "1.  Hypertension, well controlled. 2.  Family history of cerebrovascular accident. 3.  Compression fracture of L1, mild. 4.  Osteoarthritis of the knee. 5.  Mildly abnormal chest x-ray."
+    ],
+    [
+     "Plan",
+     "1.  We will get a C-reactive protein cardiac. 2.  We discussed weight loss options.  I would recommend Weight Watchers or possibly having her see a dietician.  She will think about these options.  She is not able to exercise regularly right now because of knee pain. 3.  We would recommend a screening colonoscopy.  She states that we discussed this in the past and she canceled her appointment to ha"
+    ]
+   ]
+  },
+  {
+   "document": "Progress Note (Osteoarthritis - Progress Note)",
+   "kind": "soap",
+   "first_page": 40,
+   "last_page": 40,
+   "sample": "Osteoarthritis - Progress Note",
+   "specialty": "SOAP / Chart / Progress Notes",
+   "date": "2026-10-03",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Right knee."
+    ],
+    [
+     "History Of The Present Illness",
+     "The patient presents today for follow up of osteoarthritis Grade IV of the bilateral knees and flexion contracture, doing great.  Physical therapy is helping. The subjective pain is on the bilateral knees right worse than left. Pain:  Localized to the bilateral knees right worse than left. Quality:  There is no swelling, no redness, or warmth.  The pain is described as aching occasionally.  There "
+    ],
+    [
+     "Viscosupplementation In Past",
+     "No Synvisc."
+    ],
+    [
+     "Vas Pain Score",
+     "10 bilaterally."
+    ],
+    [
+     "Womac Score",
+     "8,A-1 WOMAC SCORE:, 0,See the enclosed WOMAC osteoarthritis index, which accompanies the patient's chart, for complete details of the patient's limitations to activities of daily living."
+    ],
+    [
+     "Review Of Systems",
+     "No change. Constitutional:  Good appetite and energy.  No fever.  No general complaints."
+    ],
+    [
+     "Heent",
+     "No headaches, no difficulty swallowing, no change in vision, no change in hearing. CV - RESP:  No shortness of breath at rest or with exertion.  No paroxysmal nocturnal dyspnea, orthopnea, and without significant cough, hemoptysis, or sputum.  No chest pain on exertion. GI:"
+    ]
+   ]
+  },
+  {
+   "document": "Operative Report (ORIF - Left Tibia)",
+   "kind": "surgery",
+   "first_page": 41,
+   "last_page": 42,
+   "sample": "ORIF - Left Tibia",
+   "specialty": "Surgery",
+   "date": "2026-10-09",
+   "faxed": false,
+   "sections": [
+    [
+     "Preoperative Diagnosis",
+     "Left tibial tubercle avulsion fracture."
+    ],
+    [
+     "Postoperative Diagnosis",
+     "Comminuted left tibial tubercle avulsion fracture with intraarticular extension."
+    ],
+    [
+     "Procedure",
+     "Open reduction and internal fixation of left tibia."
+    ],
+    [
+     "Anesthesia",
+     "General.  The patient received 10 ml of 0.5% Marcaine local anesthetic."
+    ],
+    [
+     "Tourniquet Time",
+     "80 minutes."
+    ],
+    [
+     "Estimated Blood Loss",
+     "Minimal."
+    ],
+    [
+     "Drains",
+     "One JP drain was placed."
+    ],
+    [
+     "Complications",
+     "No intraoperative complications or specimens.  Hardware consisted of two 4-5 K-wires, One 6.5, 60 mm partially threaded cancellous screw and one 45, 60 mm partially threaded cortical screw and 2 washers."
+    ],
+    [
+     "History And Physical",
+     "The patient is a 64-year-old female who reported having knee pain for 1 month.  Apparently while she was playing basketball on 10/09/2026 when she had gone up for a jump, she felt a pop in her knee.  The patient was seen at an outside facility where she was splinted and subsequently referred to Children's for definitive care.  Radiographs confirmed comminuted tibial tubercle avulsion fracture with"
+    ],
+    [
+     "Procedure",
+     "The patient was taken to the operating and placed supine on the operating table.  General anesthesia was then administered.  The patient was given Ancef preoperatively.  A nonsterile tourniquet was placed on the upper aspect of the patient's left thigh.  The patient's extremity was then prepped and draped in the standard surgical fashion.  Midline incision was marked on the skin extending from the"
+    ],
+    [
+     "Postop Plan",
+     "The patient hospitalized overnight to decrease swelling and as well as manage her pain.  She may weightbear as tolerated using knee mobilizer.  Postoperative findings relayed to the grandmother.  The patient will need subsequent hardware removal.  The patient also was given local anesthetic at the end of the case."
+    ]
+   ]
+  },
+  {
+   "document": "Postoperative Follow-Up (Followup Screw Fixation)",
+   "kind": "postop",
+   "first_page": 43,
+   "last_page": 44,
+   "sample": "Followup Screw Fixation",
+   "specialty": "SOAP / Chart / Progress Notes",
+   "date": "2026-10-13",
+   "faxed": false,
+   "sections": [
+    [
+     "Reason For Visit",
+     "Followup 4 months status post percutaneous screw fixation of a right Schatzker IV tibial plateau fracture and second through fifth metatarsal head fractures treated nonoperatively."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 64-year-old woman who is now approximately 4 months status post percutaneous screw fixation of Schatzker IV tibial plateau fracture and nonoperative management of second through fifth metatarsal head fractures.  She is currently at home and has left nursing home facility.  She states that her pain is well controlled.  She has been working with physical therapy two to three times a"
+    ],
+    [
+     "Findings",
+     "On physical exam, her incision is near well healed.  She has no effusion noted.  Her range of motion is 10 to 105 degrees.  She has no pain or crepitance.  On examination of her right foot, she is nontender to palpation of the metatarsal heads.  She has 4 out of 5 strength in EHL, FHL, tibialis, and gastroc-soleus complex.  She does have decreased sensation to light touch in the L4-L5 distribution"
+    ],
+    [
+     "Assessment",
+     "Four months status post percutaneous screw fixation of the right medial tibial plateau and second through fifth metatarsal head fractures."
+    ],
+    [
+     "Plans",
+     "I would like the patient to continue working with physical therapy.  She may be weightbearing as tolerated on her right side.  I would like her to try to continue to work to gain full extension of the right knee and increase her knee flexion.  I also would like her to work on ambulation and strengthening. I discussed with the patient her concerning symptoms of paresthesias.  She said she has had t"
+    ]
+   ]
+  },
+  {
+   "document": "Postoperative Follow-Up (ORIF - Followup)",
+   "kind": "postop",
+   "first_page": 45,
+   "last_page": 45,
+   "sample": "ORIF - Followup",
+   "specialty": "SOAP / Chart / Progress Notes",
+   "date": "2026-10-15",
+   "faxed": false,
+   "sections": [
+    [
+     "Reason For Visit",
+     "Followup visit status post removal of external fixator and status post open reduction internal fixation of right tibial plateau fracture."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is now approximately week status post removal of Ex-Fix from the right knee with an MUA following open reduction internal fixation of right tibial plateau fracture.  The patient states that this pain is well controlled.  She has had no fevers, chills or night sweats.  She has had some mild drainage from her pin sites.  She just started doing range of motion type exercises for her right"
+    ],
+    [
+     "Findings",
+     "On exam, her pin sites had no erythema.  There is some mild drainage but they have been dressing with bacitracin, it looks like there may be part of the fluid noted.  The patient had 3/5 strength in the EHL, FHL.  She has intact sensation to light touch in a DP, SP, and tibial nerve distribution. X-rays taken include three views of the right knee.  It demonstrate status post open reduction interna"
+    ],
+    [
+     "Assessment",
+     "Status post open reduction and internal fixation of right tibial plateau fracture with removal ex fix."
+    ],
+    [
+     "Plans",
+     "I gave the patient a prescription for aggressive range of motion of the right knee.  I would like to really work on this as she has not had much up to this time.  She should remain nonweightbearing.  I would like to have her return in 2 weeks' time to assess her knee range of motion.  She should not need x-rays at that time."
+    ]
+   ]
+  },
+  {
+   "document": "Prior office visit (Records Review - Orthopedic)",
+   "kind": "prior",
+   "first_page": 46,
+   "last_page": 47,
+   "sample": "Records Review - Orthopedic",
+   "date": "2022-06-22",
+   "faxed": false,
+   "sections": [
+    [
+     "Current Medications",
+     "Over-the-counter pain medication."
+    ],
+    [
+     "Allergies",
+     "NKA."
+    ],
+    [
+     "Surgeries",
+     "Numerous surgeries as related to the right lower extremity."
+    ],
+    [
+     "Social History",
+     "She does admit to one half pack of cigarette consumption per day.  She denies any alcohol consumption."
+    ],
+    [
+     "Physical Examination",
+     "On examination today, she is 64-year-old female who is 6 feet 1, weighs 250 pounds.  She does not appear to be in distress at this time.  One could appreciate 1-2/4 intraarticular effusion.  The range of motion is 0 to a 110 degrees of flexion.  I could not appreciate any evidence of instability medial, lateral, anterior or posterior.  Crepitus is noted with regards to range of motion testing.  He"
+    ],
+    [
+     "Records Review",
+     "1.  First report of injury. 2.  July 17, 2002, x-rays of the right knee were negative. 3.  Notes of the Medina General Hospital Occupational Health, Steven Rodgers, M.D. 4.  August 5, 2002, an MRI scan of the right knee which demonstrated peripheral tear of the posterior horn of the medial"
+    ]
+   ]
+  },
+  {
+   "document": "Prior office visit (Orthopedic Consult - 1)",
+   "kind": "prior",
+   "first_page": 48,
+   "last_page": 49,
+   "sample": "Orthopedic Consult - 1",
+   "date": "2022-04-08",
+   "faxed": true,
+   "sections": [
+    [
+     "Subjective",
+     "The patient comes back to see me today.  She is a pleasant 64-year-old Caucasian female who had seen Dr. XYZ with low back pain, lumbar degenerative disc disease, lumbar spondylosis, facet and sacroiliac joint syndrome, lumbar spinal stenosis primarily bilateral recess, intermittent lower extremity radiculopathy, DJD of both knees, bilateral pes anserinus bursitis, and chronic pain syndrome.  Dr. "
+    ],
+    [
+     "Past Medical History",
+     "Essentially unchanged from my visit of 04/08/2022."
+    ],
+    [
+     "Physical Examination",
+     "General:  Reveals a pleasant Caucasian female. Vital Signs:  Height is 5 feet 5 inches.  Weight is 183 pounds.  She is afebrile."
+    ],
+    [
+     "Heent",
+     "Benign. Neck:  Shows functional range of movements with a negative Spurling's. Musculoskeletal:  Examination shows degenerative joint disease of both knees, with medial and lateral joint line tenderness, with tenderness at both pes anserine bursa.  Straight leg raises are negative bilaterally.  Posterior tibials are palpable bilaterally. Skin and Lymphatics:  Examination of the skin does not revea"
+    ],
+    [
+     "Functional Examination",
+     "Gait has a normal stance and swing phase with no antalgic component to it."
+    ],
+    [
+     "Impression",
+     "1.  Low back syndrome with lumbar degenerative disc disease, lumbar spinal stenosis, and facet joint syndrome on the right L4-5 and L5-S1. 2.  Improved, spinal right L3-S1 radiofrequency ablation. 3.  Right sacroiliac joint sprain/strain, symptomatic. 4.  Left lumbar facet joint syndrome, stable. 6.  Right thoracic facet joint syndrome, stable. 7.  Lumbar spinal stenosis, primarily lateral recess "
+    ],
+    [
+     "Recommendations",
+     "Dr. XYZ and I discussed with the patient her pathology.  She has some symptoms in her low back on the right side at the sacroiliac joint.  Dr. XYZ will plan having her come in and injecting her right sacroiliac joint under fluoroscopy.  She is also having pain in both knees.  We will plan on x-rays of both knees, AP and lateral, and plan on seeing her back on Monday or Friday for possible intraart"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (SOAP - Lung Mass)",
+   "kind": "history",
+   "first_page": 50,
+   "last_page": 51,
+   "sample": "SOAP - Lung Mass",
+   "date": "2023-01-09",
+   "sections": [
+    [
+     "Subjective",
+     "The patient is admitted for lung mass and also pleural effusion.  The patient had a chest tube placement, which has been taken out.  The patient has chronic atrial fibrillation, on anticoagulation.  The patient is doing fairly well.  This afternoon, she called me because heart rate was in the range of 120 to 140.  The patient is lying down.  She does have shortness of breath, but denies any other "
+    ],
+    [
+     "Past Medical History",
+     "History of mastectomy, chest tube placement, and atrial fibrillation; chronic."
+    ],
+    [
+     "Medications",
+     "1.  Cardizem, which is changed to 60 mg p.o. t.i.d. 2.  Digoxin 0.25 mg daily. 3.  Coumadin, adjusted dose. 4.  Clindamycin. PHYSICAL EXAMINATION"
+    ],
+    [
+     "Vital Signs",
+     "Pulse 122 and blood pressure 102/68."
+    ],
+    [
+     "Lungs",
+     "Air entry decreased."
+    ],
+    [
+     "Heart",
+     "PMI is displaced.  S1 and S2 are irregular."
+    ],
+    [
+     "Abdomen",
+     "Soft and nontender."
+    ],
+    [
+     "Impression",
+     "1.  Pulmonary disorder with lung mass. 2.  Pleural effusion. 3.  Chronic uncontrolled atrial fibrillation secondary to pulmonary disorder."
+    ],
+    [
+     "Recommendations",
+     "1.  From cardiac standpoint, follow with pulmonary treatment. 2.  The patient has an INR of 2.09.  She is on anticoagulation.  Atrial fibrillation is chronic with the rate increased. Adjust the medications accordingly as above."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Bell's Palsy)",
+   "kind": "history",
+   "first_page": 52,
+   "last_page": 53,
+   "sample": "Bell's Palsy",
+   "date": "2025-07-03",
+   "sections": [
+    [
+     "Subjective",
+     "The patient is a 64-year-old female who comes in today with concerns of having a stroke.  She states she feels like she has something in her throat.  She started with some dizziness this morning and some left hand and left jaw numbness.  She said that she apparently had something about three weeks ago where she was dizzy and ended up falling down and she saw Dr. XYZ for that who gave her some Anti"
+    ],
+    [
+     "Allergies",
+     "Demerol and codeine."
+    ],
+    [
+     "Medications",
+     "Lotensin, Lopid, metoprolol, and Darvocet."
+    ],
+    [
+     "Review Of Systems",
+     "The patient says that she feels little bit nauseated at times.  She denies chest pain or shortness of breath and again feels like she has something in her throat.  She has been able to swallow liquids okay.  She said that she did brush her teeth this morning and did not have any fluid dripping out of her mouth.  She does say that she occasionally has numbness in her left hand prior to today."
+    ],
+    [
+     "Physical Examination",
+     "General:  She is awake and alert, no acute distress. Vital Signs:  Blood pressure:  175/86.  Temperature:  She is afebrile.  Pulse:  78.  Respiratory rate:  20.  O2 sat:  93% on room air."
+    ],
+    [
+     "Heent",
+     "Her TMs are normal bilaterally.  Posterior pharynx is unremarkable.  It should be noted that her uvula did not deviate and neither did her tongue.  When she smiles though she has some drooping of the left side of her face, as well as some mild nasolabial fold flattening. Neck:  Without adenopathy or thyromegaly.  Carotids pulses are brisk without bruits. Lungs:  Clear to auscultation. Heart:  Regu"
+    ],
+    [
+     "Assessment",
+     "Bell\u2019s Palsy."
+    ],
+    [
+     "Plan",
+     "We did get an EKG showed some ST segment changes anterolaterally.  The only EKG I have here is from 1998 and she actually had bypass in 1999, but there certainly does not appear to be anything acute on his EKG.  I assured her that it does not look like she has a stroke.  If she wants to prevent a stroke, obviously quitting her smoking would help.  It should be noted she also takes Synthroid and Zo"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Hand Discomfort - Followup)",
+   "kind": "history",
+   "first_page": 54,
+   "last_page": 55,
+   "sample": "Hand Discomfort - Followup",
+   "date": "2020-01-19",
+   "sections": [
+    [
+     "Reason For Return Visit",
+     "Followup of left hand discomfort and systemic lupus erythematosus."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 64-year-old female with a history of systemic lupus erythematosus, who was last seen in rheumatology clinic approximately 4 months ago for bilateral hand discomfort, left greater than right.  The patient was seen on 01/19/2020.  She had the same complaint.  She was given a trial of Elavil at bedtime because the thought was to see that represented ulnar or radial neuropathy.  She w"
+    ],
+    [
+     "Current Medications",
+     "1.  Plaquenil 200 mg twice a day. 2.  Fosamax 170 mg once a week. 3.  Calcium and vitamin D complex twice daily. 4.  Folic acid 1 mg per day. 5.  Trilisate 1000 mg a day. 6.  K-Dur 20 mEq twice a day. 7.  Hydrochlorothiazide 15 mg once a day. 8.  Lopressor 50 mg one-half tablet twice a day. 9.  Trazodone 100 mg at bedtime. 10.  Prempro 0.625 mg per day. 11.  Aspirin 325 mg once a day. 12.  Lipitor"
+    ],
+    [
+     "Review Of Systems",
+     "Noncontributory except for what was noted in the HPI and the remainder or complete review of systems is unremarkable."
+    ],
+    [
+     "Physical Examination",
+     "VITAL SIGNS:  Blood pressure 155/84, pulse 87, weight 223 pounds, and temperature 99.2.  GENERAL:  She is a well-developed, well-nourished female appearing her staged age.  She is alert, oriented, and cooperative.  HEENT:  Normocephalic and atraumatic.  There is no facial rash.  No oral lesions.  LUNGS:  Clear to auscultation.  CARDIOVASCULAR:  Regular rate and rhythm without murmurs, rubs or gall"
+    ],
+    [
+     "Laboratory Data",
+     "WBC 5100, hemoglobin 11.1, hematocrit 32.8, and platelets 200,000.  Westergren sedimentation rate of 47.  Urinalysis is negative for protein and blood.  Lupus serology is pending."
+    ],
+    [
+     "Assessment",
+     "1.  Systemic lupus erythematosus that is chronically stable at this point. 2.  Carpal tunnel involving the left wrist with sensory change, but no evidence of motor change. 3.  Upper respiratory infection with cough, cold, and congestion."
+    ],
+    [
+     "Recommendations",
+     "1.  The patient will have a trial of a resting wrist splint at night for the next 4 to 6 weeks.  If there is no improvement, the patient will return for corticosteroid injection of her carpal tunnel. 2.  Azithromycin 5-day dose pack. 3.  Robitussin Cough and Cold Flu to be taken twice a day. 4.  Atarax 25 mg at bedtime for sleep. 5.  The patient will return to the rheumatology clinic for a routine"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (SOAP - Shortness of Breath)",
+   "kind": "history",
+   "first_page": 56,
+   "last_page": 56,
+   "sample": "SOAP - Shortness of Breath",
+   "date": "2024-01-17",
+   "sections": [
+    [
+     "Subjective",
+     "The patient is admitted for shortness of breath, continues to do fairly well.  The patient has chronic atrial fibrillation, on anticoagulation, INR of 1.72.  The patient did undergo echocardiogram, which shows aortic stenosis, severe.  The patient does have an outside cardiologist.  I understand she was scheduled to undergo workup in this regard. PHYSICAL EXAMINATION"
+    ],
+    [
+     "Vital Signs",
+     "Pulse of 78 and blood pressure 130/60."
+    ],
+    [
+     "Lungs",
+     "Clear."
+    ],
+    [
+     "Heart",
+     "A soft systolic murmur in the aortic area."
+    ],
+    [
+     "Abdomen",
+     "Soft and nontender."
+    ],
+    [
+     "Extremities",
+     "No edema."
+    ],
+    [
+     "Impression",
+     "1.  Status shortness of breath responding well to medical management. 2.  Atrial fibrillation, chronic, on anticoagulation. 3.  Aortic stenosis."
+    ],
+    [
+     "Recommendations",
+     "1.  Continue medications as above. 2.  The patient would like to follow with her cardiologist regarding aortic stenosis.  She may need a surgical intervention in this regard, which I explained to her.  The patient will be discharged home on medical management and she has an appointment to see her cardiologist in the next few days. In the interim, if she changes her mind or if she has any concerns,"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Dietary Consult - Weight Reduction)",
+   "kind": "history",
+   "first_page": 57,
+   "last_page": 58,
+   "sample": "Dietary Consult - Weight Reduction",
+   "date": "2025-06-15",
+   "sections": [
+    [
+     "Subjective",
+     "This is a 64-year-old female who comes in for a dietary consultation for hyperlipidemia, hypertension, gastroesophageal reflux disease and weight reduction.  The patient states that her husband has been diagnosed with high blood cholesterol as well.  She wants some support with some dietary recommendations to assist both of them in healthier eating.  The two of them live alone now, and she is used"
+    ],
+    [
+     "Objective",
+     "Her reported height is 5 feet 4 inches.  Today\u2019s weight was 170 pounds.  BMI is approximately 29.  A diet history was obtained.  I instructed the patient on a 1200 calorie meal plan emphasizing low-saturated fat sources with moderate amounts of sodium as well.  Information on fast food eating was supplied, and additional information on low-fat eating was also supplied."
+    ],
+    [
+     "Assessment",
+     "The patient\u2019s basal energy expenditure is estimated at 1361 calories a day.  Her total calorie requirement for weight maintenance is estimated at 1759 calories a day.  Her diet history reflects that she is making some very healthy food choices on a regular basis.  She does emphasize a lot of fruits and vegetables, trying to get a fruit or a vegetable or both at most meals.  She also is emphasizing"
+    ],
+    [
+     "Plan",
+     "Recommend the patient increase the intensity and the duration of her physical activity with a goal of 30 minutes five days a week working at a brisk walk.  Recommend the patient reduce calories by 500 daily to support a weight loss of one pound a week.  This translates into a 1200-calorie meal plan.  I encouraged the patient to keep food records in order to better track calories consumed.  I recom"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Pulmonary - Followup Note)",
+   "kind": "history",
+   "first_page": 59,
+   "last_page": 60,
+   "sample": "Pulmonary - Followup Note",
+   "date": "2021-05-06",
+   "sections": [
+    [
+     "Subjective",
+     "The patient returns to the Pulmonary Medicine Clinic for followup evaluation of interstitial disease secondary to lupus pneumonitis.  She was last seen in the Pulmonary Medicine Clinic in January 2004.  Since that time, her respiratory status has been quite good.  She has had no major respiratory difficulties; however, starting yesterday she began with increasing back and joint pain and as a resul"
+    ],
+    [
+     "Current Medications",
+     "Synthroid 0.112 mg daily; Prilosec 20 mg daily; prednisone, she was 2.5 mg daily, but discontinued this on 05/06/2021; Plaquenil 200 mg b.i.d.; Imuran 100 mg daily; Advair one puff b.i.d.; Premarin 0.3 mg daily; Lipitor 10 mg Monday through Friday; Actonel 35 mg weekly; and aspirin 81 mg daily.  She is also on calcium, vitamin D, vitamin E, vitamin C and a multivitamin."
+    ],
+    [
+     "Allergies",
+     "Penicillin and also intolerance to shellfish."
+    ],
+    [
+     "Review Of Systems",
+     "Noncontributory except as outlined above."
+    ],
+    [
+     "Examination",
+     "General:  The patient was in no acute distress. Vital signs:  Blood pressure 122/60, pulse 72 and respiratory rate 16."
+    ],
+    [
+     "Heent",
+     "Nasal mucosa was mild-to-moderately erythematous and edematous.  Oropharynx was clear. Neck:  Supple without palpable lymphadenopathy. Chest:  Chest demonstrates decreased breath sounds, but clear. Cardiovascular:  Regular rate and rhythm. Abdomen:  Soft and nontender. Extremities:  Without edema.  No skin lesions. O2 saturation was checked at rest.  On room air it was 96% and on ambulation it var"
+    ],
+    [
+     "Assessment",
+     "1.  Lupus with mild pneumonitis. 2.  Respiratory status is stable. 3.  Increasing back and joint pain, possibly related to patient\u2019s lupus, however, in fact may be related to recent discontinuation of prednisone."
+    ],
+    [
+     "Plan",
+     "At this time, I have recommended to continue her current medications.  We would like to see her back in approximately four to five months, at which time I would like to recheck her pulmonary function test as well as check CAT scan.  At that point, it may be reasonable to consider weaning her Imuran if her pulmonary status is stable and the lupus appears to be under control."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Facial Rhytids)",
+   "kind": "history",
+   "first_page": 61,
+   "last_page": 61,
+   "sample": "Facial Rhytids",
+   "date": "2021-01-05",
+   "sections": [
+    [
+     "History",
+     "This 64-year-old female who presented today for evaluation and recommendations regarding facial rhytids.  In summary, the patient is a healthy 64-year-old female, nonsmoker with no history of skin disease, who has predominant fullness in the submandibular region and mid face region and prominent nasolabial folds."
+    ],
+    [
+     "Recommendations",
+     "I do believe a facelift procedure would be of maximum effect for the patient's areas of concern and a \"quick lift\" type procedure certainly would address these issues.  I went over risks and benefits with the patient along with the preoperative and postoperative care, and risks include but are not limited to bleeding, infection, discharge, scar formation, need for further surgery, facial nerve inj"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (H&P - Nausea & Vomiting)",
+   "kind": "history",
+   "first_page": 62,
+   "last_page": 64,
+   "sample": "H&P - Nausea & Vomiting",
+   "date": "2025-11-02",
+   "sections": [
+    [
+     "Chief Complaint",
+     "Intractable nausea and vomiting."
+    ],
+    [
+     "History Of Present Illness",
+     "This is a 64-year-old black female who was recently admitted and discharged yesterday for the same complaint. She has a long history of gastroparesis dating back to 2000, diagnosed by gastroscopy. She also has had multiple endoscopies revealing gastritis and esophagitis. She has been noted in the past multiple times to be medically noncompliant with her medication regimen. She also has very poorly"
+    ],
+    [
+     "Past Medical History",
+     "1. Diabetes mellitus (poorly controlled). 2. Hypertension (poorly controlled). 3. Chronic renal insufficiency. 4. Adrenal mass. 5. Obstructive sleep apnea. 6. Arthritis. 7. Hyperlipidemia."
+    ],
+    [
+     "Past Surgical History",
+     "1. Removal of ovarian cyst. 2. Hysterectomy. 3. Multiple EGDs with biopsies over the last six years. Her last EGD was in June, 2005, which showed esophagitis and gastritis. 4. Colonoscopy in June, 2005, showing diverticular disease. 5. Cardiac catheterization in February, 2002, showing normal coronary arteries and no evidence of renal artery stenosis. 6. Laparoscopic adrenalectomy in January, 2006"
+    ],
+    [
+     "Medications",
+     "1. Reglan 10 mg orally every 6 hours. 2. Nexium 20 mg orally twice a day. 3. Labetalol. 4. Hydralazine. 5. Clonidine. 6. Lantus 20 units at bedtime. 7. Humalog 30 units before meals. 8. Prozac 40 mg orally daily."
+    ],
+    [
+     "Social History",
+     "She has a 27 pack year smoking history. She denies any alcohol use. She does have a history of chronic marijuana use."
+    ],
+    [
+     "Family History",
+     "Significant for diabetes and hypertension."
+    ],
+    [
+     "Allergies",
+     "NO KNOWN DRUG ALLERGIES."
+    ],
+    [
+     "Review Of Systems",
+     "HEENT: See has had headaches, and some dizziness. She denies any vision changes."
+    ],
+    [
+     "Cardiac",
+     "She denies any chest pain or palpitations."
+    ],
+    [
+     "Respiratory",
+     "She denies any shortness of breath. GI: She has had persistent nausea and vomiting. She denies diarrhea, melena or hematemesis."
+    ],
+    [
+     "Neurological",
+     "She denies any neurological deficits. All other systems were reviewed and were negative unless otherwise mentioned in HPI."
+    ],
+    [
+     "Physical Examination",
+     "VITAL SIGNS: Blood pressure: 220/130. Heart rate: 113. Respiratory rate: 18. Temperature: 98."
+    ],
+    [
+     "General",
+     "This is a 64-year-old obese African-American female who appears in no acute distress. She has a depressed mood and flat affect, and does not answer questions elaborately. She will simply state that she does not feel well."
+    ],
+    [
+     "Heent",
+     "Normocephalic, atraumatic, anicteric. PERRLA. EOMI. Mucous membranes moist. Oropharynx is clear."
+    ],
+    [
+     "Neck",
+     "Supple. No JVD. No lymphadenopathy."
+    ],
+    [
+     "Lungs",
+     "Clear to auscultation bilaterally, nonlabored."
+    ],
+    [
+     "Heart",
+     "Regular rate and rhythm. S1 and S2. No murmurs, rubs, or gallops."
+    ]
+   ]
+  },
+  {
+   "document": "Medical billing summary",
+   "kind": "bills",
+   "first_page": 65,
+   "last_page": 65,
+   "total": 64680.0
+  },
+  {
+   "document": "Employer wage verification",
+   "kind": "wage",
+   "first_page": 66,
+   "last_page": 66,
+   "total": 14700.0
+  },
+  {
+   "document": "Correspondence",
+   "kind": "paper",
+   "first_page": 67,
+   "last_page": 70
+  },
+  {
+   "document": "Time-limited demand",
+   "kind": "demand",
+   "first_page": 71,
+   "last_page": 71
+  },
+  {
+   "document": "Demand enclosure - Emergency Department Report (Closed Head Injury) (copy)",
+   "kind": "copy",
+   "first_page": 72,
+   "last_page": 73
+  },
+  {
+   "document": "Demand enclosure - Mri Report (MRI Knee - 2) (copy)",
+   "kind": "copy",
+   "first_page": 74,
+   "last_page": 74
+  },
+  {
+   "document": "Demand enclosure - Mri Report (MRI Knee - 4) (copy)",
+   "kind": "copy",
+   "first_page": 75,
+   "last_page": 75
+  },
+  {
+   "document": "Demand enclosure - Orthopedic Consultation (Consult - Knee Pain) (copy)",
+   "kind": "copy",
+   "first_page": 76,
+   "last_page": 77
+  },
+  {
+   "document": "Demand enclosure - Operative Report (ORIF - Left Tibia) (copy)",
+   "kind": "copy",
+   "first_page": 78,
+   "last_page": 79
+  },
+  {
+   "document": "Claim diary",
+   "kind": "paper",
+   "first_page": 80,
+   "last_page": 80
+  },
+  {
+   "document": "Defense counsel memo",
+   "kind": "privileged",
+   "first_page": 81,
+   "last_page": 81
+  }
+ ]
+}

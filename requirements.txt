@@ -1,0 +1,30 @@
+# Core app and pipeline
+fastapi==0.141.1
+uvicorn==0.53.0
+python-multipart==0.0.21
+pydantic==2.12.5
+python-dotenv==1.2.1
+requests==2.32.5
+pymupdf==1.28.2
+numpy==1.26.4          # 2.x breaks this scikit-learn / scipy build
+scikit-learn==1.5.1
+networkx==3.3
+pillow==10.4.0
+
+# OCR for scanned pages
+rapidocr-onnxruntime==1.4.4
+onnxruntime==1.24.4
+
+# Embeddings and rerankers (models download once from Hugging Face, then run offline)
+torch==2.9.1
+transformers==4.57.3
+sentence-transformers==5.2.0
+huggingface-hub==0.36.0
+
+# Tracing (optional: switched off without keys)
+langfuse==4.15.2
+
+# Sample-data generators and tests
+reportlab==4.4.7
+pytest==9.1.1
+httpx==0.28.1

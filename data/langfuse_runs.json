@@ -1,0 +1,19 @@
+{
+ "runs": {
+  "bm25": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/6102124b-034f-45bd-bca8-d508865696e4",
+  "bm25 + expansion": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/642e84be-c000-4403-886e-4bbb824ec5cb",
+  "tfidf": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/9eac5345-78dd-4f85-b95e-8c3f338209a2",
+  "vector": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/53155440-47f7-417d-88e8-c1b218a6b6e1",
+  "bm25 + tfidf": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/deff4679-7a0e-4ba4-b9e9-7125dfdf5287",
+  "bm25 + vector": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/419c5bc6-a407-47b1-8a15-7cc80e1bafd4",
+  "hybrid + rerank": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/a7babfe2-af3b-4717-a207-68cb489beaa5",
+  "page chunks: bm25": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/9c8973b3-821c-4d1d-a3b0-639f75ed8d18",
+  "page chunks: vector": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/64b53886-30c9-43c8-a4dc-a677c6d15cc7",
+  "page chunks: hybrid": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/6a32b944-7c2b-4261-a375-91bfcf7c635a",
+  "hybrid": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/1372cead-b491-4eaf-8cfa-171d3a9f7dfe",
+  "hybrid + bge rerank": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/e4e08aa8-41ca-4491-bfdb-be77ef8bf3f3",
+  "hybrid + LLM expansion": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/6cba4edd-71d1-451c-b031-4bb5e3574dcb",
+  "guardrails + LLM expansion + hybrid + rerank": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh/runs/12f85e0f-1669-44ce-8a82-a1088a7112c2"
+ },
+ "dataset_url": "https://cloud.langfuse.com/project/cmxll6ols0186ad0ezt0dapvf/datasets/cmxlotghl02fuad0kixkct3kh"
+}

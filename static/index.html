@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims File Intelligence</title>
+<style>
+:root{--bg:#f7f6f2;--panel:#fff;--ink:#22221f;--muted:#6b6a64;--line:#e3e1d8;--accent:#4a43b0;--accent-bg:#eeedfe;
+--good:#0f6e56;--good-bg:#e1f5ee;--bad:#a32d2d;--bad-bg:#fcebeb;--warn:#854f0b;--warn-bg:#faeeda;--mono:ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b19;--panel:#242422;--ink:#ecebe6;--muted:#a3a29b;--line:#3a3a36;--accent:#aaa4f0;--accent-bg:#2e2b55;
+--good:#7fd6b4;--good-bg:#173a30;--bad:#f09595;--bad-bg:#4a1d1d;--warn:#f2c27a;--warn-bg:#40300f}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:16px;align-items:center;padding:12px 20px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
+header h1{font-size:17px;margin:0;font-weight:600}header .sp{flex:1}
+select,input,button,textarea{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 10px}
+button{background:var(--accent);color:#fff;border-color:var(--accent);cursor:pointer}button.ghost{background:transparent;color:var(--accent)}
+.wrap{display:grid;grid-template-columns:230px 1fr;min-height:calc(100vh - 58px)}
+nav{border-right:1px solid var(--line);padding:12px}nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+nav a.on{background:var(--accent-bg);color:var(--accent);font-weight:600}nav small{display:block;color:var(--muted);font-size:12px;margin:14px 10px 4px}
+main{padding:20px 24px;max-width:1040px}
+.intro{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px}
+.intro h2{margin:0 0 6px;font-size:18px}.intro p{margin:4px 0;color:var(--muted);font-size:14px}.intro b{color:var(--ink)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row input[type=text]{flex:1;min-width:240px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}.kpi b{font-size:22px;display:block}.kpi span{color:var(--muted);font-size:13px}
+.ev{border-left:3px solid var(--line);padding:6px 10px;margin:6px 0}.ev .t{font-size:14px}
+.cite{font:12px var(--mono);background:var(--accent-bg);color:var(--accent);border-radius:6px;padding:1px 6px;cursor:pointer;border:0;margin-left:6px}
+.pill{display:inline-block;font-size:12px;border-radius:999px;padding:1px 9px;margin-right:4px}
+.good{background:var(--good-bg);color:var(--good)}.bad{background:var(--bad-bg);color:var(--bad)}.warn{background:var(--warn-bg);color:var(--warn)}.acc{background:var(--accent-bg);color:var(--accent)}
+.headline{font-size:17px;font-weight:600;margin:4px 0 8px}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:500}
+.muted{color:var(--muted);font-size:13px}.chips button{background:transparent;color:var(--accent);border-color:var(--line);font-size:13px;padding:4px 10px;margin:3px 4px 0 0}
+#drawer{position:fixed;top:0;right:0;width:min(520px,100%);height:100%;background:var(--panel);border-left:1px solid var(--line);transform:translateX(100%);transition:.2s;padding:16px;overflow:auto;z-index:9}
+#drawer.open{transform:none}#drawer pre{white-space:pre-wrap;font:13px/1.6 var(--mono);background:var(--bg);padding:12px;border-radius:8px}
+mark{background:var(--warn-bg);color:inherit}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.photos img{width:100%;border-radius:8px;border:1px solid var(--line)}
+@media (max-width:760px){.wrap{grid-template-columns:1fr}nav{border-right:0;border-bottom:1px solid var(--line);display:flex;overflow:auto}nav small{display:none}nav a{white-space:nowrap}main{padding:16px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Claims File Intelligence <span class="muted">prototype</span></h1>
+  <span class="sp"></span>
+  <label class="muted">Claim <select id="claim"></select></label>
+  <label class="muted">Signed in as <select id="role">
+    <option value="adjuster">Adjuster</option><option value="siu">SIU investigator</option><option value="legal">Legal</option></select></label>
+</header>
+<div class="wrap">
+<nav id="nav"></nav>
+<main id="main"></main>
+</div>
+<aside id="drawer"><div class="row"><b id="dtitle">Page</b><span class="sp" style="flex:1"></span><button class="ghost" onclick="closeDrawer()">Close</button></div><div id="dbody"></div></aside>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const role = () => $('#role').value, claim = () => $('#claim').value;
+const api = async (url, body) => { const r = await fetch(url, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {}); return r.json(); };
+const cite = (p, hl='') => `<button class="cite" onclick="openPage(${p}, '${esc(hl).replace(/'/g,'')}')">p.${p}</button>`;
+
+const VIEWS = [
+ ['ingest','1. Ingest + parse','Pipeline'],['ask','2. Ask the file','Adjuster'],['check','3. Fact check','Adjuster'],
+ ['summary','4. File summary','Adjuster'],['policy','5. Policy wording','Adjuster'],['fraud','6. Fraud + fakes','SIU'],
+ ['eval','7. Evaluation','Quality'],['audit','8. Audit trail','Compliance']];
+let view = 'ingest';
+
+function nav(){ let last=''; $('#nav').innerHTML = VIEWS.map(([k,l,g]) => (g!==last?`<small>${last=g}</small>`:'')+`<a href="#${k}" class="${k===view?'on':''}" onclick="go('${k}')">${l}</a>`).join(''); }
+function go(k){ view=k; nav(); render(); }
+function intro(title, what, how){ return `<div class="intro"><h2>${title}</h2><p><b>What it does:</b> ${what}</p><p><b>Technique:</b> ${how}</p></div>`; }
+
+async function openPage(n, hl){
+  $('#drawer').classList.add('open'); $('#dtitle').textContent = `${claim()} - page ${n}`;
+  const r = await fetch(`/api/page/${claim()}/${n}?role=${role()}`);
+  if(!r.ok){ $('#dbody').innerHTML = `<p class="pill bad">Blocked: this page is not visible to the ${role()} role</p>`; return; }
+  const p = await r.json(); let t = esc(p.text);
+  if(hl){ const key = esc(hl.split(' (date of service')[0]).slice(0,60); t = t.replace(key, `<mark>${key}</mark>`); }
+  $('#dbody').innerHTML = `<p>${pill(p.doc_type,'acc')}${p.tags.map(x=>pill(x, x==='phi'?'warn':'bad')).join('')}${p.duplicate_of?pill('duplicate of p.'+p.duplicate_of,'warn'):''}</p><pre>${t || '[image-only page - not readable without OCR]'}</pre>`;
+}
+function closeDrawer(){ $('#drawer').classList.remove('open'); }
+const pill = (t,c) => `<span class="pill ${c}">${esc(t)}</span>`;
+const evRow = e => `<div class="ev"><span class="t">${esc(e.text)}</span>${cite(e.page, e.text)} ${e.verified?pill('verified','good'):pill('unverified','bad')}</div>`;
+
+let CLAIMS;
+async function render(){
+  const m = $('#main'); m.innerHTML = '<p class="muted">Loading...</p>';
+  if(view==='ingest'){
+    const r = CLAIMS.ingest[claim()];
+    m.innerHTML = intro('1. Ingest + parse','Reads every page, flags pages it cannot read, labels each page by document type, finds duplicates, and tags sensitive pages so access rules can use them later.',
+      'PyMuPDF text extraction (OCR for image-only pages when Tesseract / Azure Document Intelligence is available), keyword-rule classifier, exact SHA-256 + near-duplicate MinHash with LSH banding, regex sensitivity tagging inherited across a whole document.') +
+    `<div class="kpis">${[['Pages',r.pages],['Documents',r.documents],['Duplicates found',r.duplicates.length],['Unreadable, flagged',r.needs_review.length],['Restricted pages',r.restricted.siu.length+r.restricted.privileged.length],['Seconds to ingest',r.seconds]].map(([a,b])=>`<div class="kpi"><b>${b}</b><span>${a}</span></div>`).join('')}</div>
+    <div class="card"><b>Document types</b><table>${Object.entries(r.doc_types).map(([k,v])=>`<tr><td>${k}</td><td>${v} pages</td></tr>`).join('')}</table></div>
+    <div class="card"><b>Duplicates</b> <span class="muted">kept once for answers, linked to the original</span><div>${r.duplicates.map(d=>`<div class="ev">Page ${cite(d.page)} is a copy of ${cite(d.duplicate_of)}</div>`).join('')||'<span class="muted">none</span>'}</div></div>
+    <div class="card"><b>Unreadable pages</b> <span class="muted">image-only scans or faxes: flagged for review, never silently skipped</span><div>${r.needs_review.map(p=>cite(p)).join(' ')||'<span class="muted">none</span>'}</div></div>
+    <div class="card"><b>Restricted pages</b><div>SIU: ${r.restricted.siu.map(p=>cite(p)).join(' ')||'none'} &nbsp; Privileged: ${r.restricted.privileged.map(p=>cite(p)).join(' ')||'none'}</div><p class="muted">Open one as Adjuster and it is blocked; switch to SIU or Legal to see it.</p></div>`;
+  }
+  if(view==='ask'){
+    const qs = ['Does the claimant have any prior injuries?','What did the MRI show?','How much was billed for the epidural steroid injection?','Who was cited by police and why?','Is SIU investigating this claim?','What is counsel\'s estimate of jury verdict exposure?'];
+    m.innerHTML = intro('2. Ask the file','Answers a question in seconds. Every line carries the page it came from. Pages the signed-in role may not see are removed before search, so they can never appear in an answer.',
+      'Query expansion with a synonym list, BM25 keyword ranking + TF-IDF phrase similarity fused with Reciprocal Rank Fusion, relevance threshold ("not found" instead of a guess). Questions like "any prior...?" switch to an exhaustive scan of every page dated before the loss.') +
+    `<div class="card"><div class="row"><input type="text" id="q" value="${esc(qs[0])}"><button onclick="doAsk()">Ask</button></div><div class="chips">${qs.map(q=>`<button onclick="$('#q').value=this.textContent;doAsk()">${esc(q)}</button>`).join('')}</div></div><div id="out"></div>`;
+    doAsk();
+  }
+  if(view==='check'){
+    m.innerHTML = intro('3. Fact check','Checks a sentence before anyone relies on it: is it supported by the page it cites, and does anything else in the file contradict it? The first example is the sentence that stopped last year\'s pilot.',
+      'Numbers and dates must match the cited page exactly; most content words must appear there. Negative claims ("no prior...") trigger a full-file search for counter-evidence. Production swaps the word check for an entailment (NLI) model.') +
+    `<div class="card"><div class="row"><input type="text" id="s" value="Claimant has no prior injuries."><input id="sp" type="number" value="6" style="width:90px"><button onclick="doCheck()">Check</button></div>
+    <div class="chips"><button onclick="setCheck('Claimant has no prior injuries.',6)">Failed pilot sentence</button><button onclick="setCheck('The repair estimate total was $5,022.00.',5)">Correct number</button><button onclick="setCheck('The repair estimate total was $9,999.00.',5)">Wrong number</button><button onclick="setCheck('MRI shows L4-L5 disc protrusion.',18)">MRI finding</button></div></div><div id="out"></div>`;
+    doCheck();
+  }
+  if(view==='summary'){
+    const s = await api(`/api/summary/${claim()}?role=${role()}`);
+    const list = (k, label) => s[k]?.length ? `<tr><th>${label}</th><td>${s[k].map(evRow).join('')}</td></tr>` : `<tr><th>${label}</th><td class="muted">none found</td></tr>`;
+    const pr = s.prior_injuries;
+    m.innerHTML = intro('4. File summary','A current summary built from a fixed checklist, every item cited. "Prior injuries" is never written as "none" without a search of every page. Re-running only processes pages that changed.',
+      'Map-reduce: extract checklist facts page by page, merge and dedupe, then a completeness pass. Page results are cached by content hash, so new pages are the only new work.') +
+    `<div class="card"><table>${list('claimant','Claimant')}${list('date_of_loss','Date of loss')}${list('liability','Liability')}${list('current_injuries','Current injuries')}
+    <tr><th>Prior injuries</th><td><div class="headline">${esc(pr.headline)}</div>${pr.evidence.map(evRow).join('')}${pr.conflicts.map(c=>`<div class="ev" style="border-color:var(--bad)">${pill('conflict','bad')} ${esc(c.statement.text)} ${cite(c.statement.page,c.statement.text)} contradicted by ${c.contradicted_by.map(p=>cite(p)).join('')}</div>`).join('')}<span class="muted">${pr.pages_searched} pages searched</span></td></tr>
+    ${list('attorney','Representation')}<tr><th>Medical billed</th><td>${esc(s.amount_billed_total.text)} ${s.amount_billed_total.pages.map(p=>cite(p)).join('')}</td></tr>
+    <tr><th>Providers</th><td>${s.providers.map(p=>`<div>${esc(p.name)} <span class="muted">${p.pages} pages, p.${p.first_page}-${p.last_page}</span></div>`).join('')}</td></tr>
+    <tr><th>Open items</th><td>${s.open_items.map(x=>`<div>${pill('review','warn')} ${esc(x)}</div>`).join('')||'<span class="muted">none</span>'}</td></tr></table>
+    <p class="muted">Pages processed this run: ${s._stats.pages_processed}; reused from cache: ${s._stats.pages_reused_from_cache}. Refresh the tab to see the cache at work.</p></div>`;
+  }
+  if(view==='policy'){
+    m.innerHTML = intro('5. Policy wording','Finds the wording that actually applies to this claim: the right form edition for the state and date of loss, with endorsements layered on top. When the rules cannot decide, it hands the choice to the adjuster.',
+      'Deterministic rules lookup (edition effective dates, state, endorsements on the policy), then the clause is quoted. The AI never chooses the edition.') +
+    `<div class="card"><div class="row"><input type="text" id="t" value="medical payments"><button onclick="doPolicy()">Resolve</button></div><div class="chips">${['medical payments','bodily injury','rental reimbursement','hail deductible comprehensive','towing'].map(t=>`<button onclick="$('#t').value=this.textContent;doPolicy()">${t}</button>`).join('')}</div></div><div id="out"></div>`;
+    doPolicy();
+  }
+  if(view==='fraud'){
+    const f = await api(`/api/fraud?role=${role()}`);
+    if(f.error){ m.innerHTML = intro('6. Fraud + fakes','SIU-only batch analysis.','') + `<div class="card">${pill('blocked','bad')} ${esc(f.error)} Switch the role to SIU investigator. Nothing here is visible to adjusters, so no one is tipped off.</div>`; return; }
+    m.innerHTML = intro('6. Fraud + fakes','Looks across every closed claim for shops, clinics and lawyers that keep appearing together, and checks submitted photos for signs of editing or AI generation. Results go to the SIU queue only.',
+      'Entity resolution (name variants merged), claim graph linking claims that share 2+ entities, Louvain community detection, lift score (how far beyond chance the shop + clinic + lawyer combination recurs). Photos: metadata checks + error level analysis.') +
+    `<div class="kpis"><div class="kpi"><b>${f.claims_scanned}</b><span>claims scanned</span></div><div class="kpi"><b>${f.rings.length}</b><span>rings flagged</span></div><div class="kpi"><b>${f.clusters_below_threshold}</b><span>clusters below threshold</span></div></div>
+    ${f.rings.map((r,i)=>`<div class="card"><div class="headline">Ring ${i+1}: ${r.size} claims, lift ${r.lift}x</div><p class="muted">Average paid $${r.avg_paid.toLocaleString()} vs portfolio $${r.portfolio_avg_paid.toLocaleString()}; graph density ${r.density}</p>
+      <table><tr><th>Shared entity</th><th>Claims</th></tr>${r.shared_entities.map(e=>`<tr><td>${esc(e.entity)}</td><td>${e.claims}</td></tr>`).join('')}</table><p class="muted">Claims: ${r.claims.map(c=>c.includes('open')?pill(c,'bad'):esc(c)).join(', ')}</p></div>`).join('')}
+    <div class="card"><b>Photo checks</b> <span class="muted">claim CLM-2026-0522</span><div class="photos">${f.photos.map(p=>`<div><img src="/photos/${p.file}" alt="${p.file}"><div>${pill(p.risk+' risk', p.risk==='low'?'good':'bad')} <span class="muted">${esc(p.camera||'no camera data')}${p.ela_score!=null?' | ELA '+p.ela_score:''}</span></div>${p.signals.map(s=>`<div class="muted">- ${esc(s)}</div>`).join('')}</div>`).join('')}</div></div>`;
+  }
+  if(view==='eval'){
+    const e = await api('/api/eval'); const k = e.metrics;
+    m.innerHTML = intro('7. Evaluation','Every release is tested on claim files with facts planted at known pages, so each test has a known right answer. A release is blocked if any target drops.',
+      'Golden question set, retrieval + term checks, citation verification rate, leak tests run as the adjuster role, latency percentile, ring recall against planted ring.') +
+    `<div class="kpis">${[['Key-fact recall',k.key_fact_recall,'>= '+e.targets.key_fact_recall],['Citation accuracy',k.citation_accuracy,'>= '+e.targets.citation_accuracy],['Restricted pages leaked',k.leaks,'= 0'],['p95 latency (ms)',k.p95_latency_ms,'<= '+e.targets.p95_latency_ms],['Ring recall',k.ring_recall,''],['Needle (p.1840) found',k.needle_found?'yes':'no','']].map(([a,b,t])=>`<div class="kpi"><b>${b}</b><span>${a} ${t?'<br>target '+t:''}</span></div>`).join('')}</div>
+    <div class="card">${k.pass?pill('release gate: PASS','good'):pill('release gate: FAIL','bad')}<table><tr><th>Question</th><th>Right page</th><th>Right facts</th><th>Pages cited</th><th>ms</th></tr>${e.questions.map(q=>`<tr><td>${esc(q.question)}</td><td>${q.found_page?pill('yes','good'):pill('no','bad')}</td><td>${q.found_terms?pill('yes','good'):pill('no','bad')}</td><td>${q.pages.join(', ')}</td><td>${q.ms}</td></tr>`).join('')}</table></div>
+    <div class="card"><b>Leak tests</b> <span class="muted">asked as Adjuster</span><table>${e.leak_tests.map(l=>`<tr><td>${esc(l.question)}</td><td>${l.restricted_pages_returned.length?pill('LEAK','bad'):pill('no leak','good')}</td><td class="muted">${esc(l.answer)}</td></tr>`).join('')}</table></div>`;
+  }
+  if(view==='audit'){
+    const a = await api('/api/audit');
+    m.innerHTML = intro('8. Audit trail','Every question, summary, page view and blocked attempt is logged with who asked, their role, which pages were used and which engine version answered. This is what Compliance shows a regulator.',
+      'Append-only log (immutable storage in production).') +
+    `<div class="card"><table><tr><th>Time (UTC)</th><th>Role</th><th>Action</th><th>Detail</th><th>Pages used</th></tr>${a.map(x=>`<tr><td class="muted">${x.at.slice(11,19)}</td><td>${x.role}</td><td>${x.action}</td><td>${esc(x.detail)}</td><td>${x.pages_used.join(', ')}</td></tr>`).join('')||'<tr><td colspan=5 class="muted">No activity yet</td></tr>'}</table></div>`;
+  }
+}
+
+async function doAsk(){
+  const r = await api('/api/ask', {claim:claim(), q:$('#q').value, role:role()});
+  $('#out').innerHTML = `<div class="card"><div class="row">${pill(r.mode==='exhaustive'?'exhaustive scan':'search', 'acc')}<span class="muted">${r.pages_searched} pages searched in ${r.latency_ms} ms as ${role()}</span></div>
+  <div class="headline">${esc(r.headline)}</div>${r.evidence.map(evRow).join('')}
+  ${r.conflicts.map(c=>`<div class="ev" style="border-color:var(--bad)">${pill('conflict','bad')} ${esc(c.statement.text)} ${cite(c.statement.page,c.statement.text)} is contradicted by ${c.contradicted_by.map(p=>cite(p)).join('')}</div>`).join('')}
+  ${r.unreadable_pages.length?`<p class="muted">${r.unreadable_pages.length} unreadable page(s) not searched: ${r.unreadable_pages.map(p=>cite(p)).join('')}</p>`:''}</div>`;
+}
+function setCheck(s,p){ $('#s').value=s; $('#sp').value=p; doCheck(); }
+async function doCheck(){
+  const r = await api('/api/factcheck', {claim:claim(), sentence:$('#s').value, page:+$('#sp').value, role:role()});
+  const cls = r.verdict==='supported'?'good':'bad';
+  $('#out').innerHTML = `<div class="card"><div class="headline">${pill(r.verdict,cls)}</div>
+  ${r.support?`<p>Cited page ${cite(r.cited_page)}: word overlap ${r.support.word_overlap}${r.support.missing_numbers.length?', numbers not on page: '+esc(r.support.missing_numbers.join(', ')):''}</p>`:''}
+  ${(r.contradictions||[]).length?`<b>Counter-evidence found</b>${r.contradictions.map(evRow).join('')}`:''}</div>`;
+}
+async function doPolicy(){
+  const r = await api('/api/policy', {claim:claim(), topic:$('#t').value, role:role()});
+  const st = {resolved:'good', needs_adjuster:'warn', not_found:'bad'}[r.status];
+  $('#out').innerHTML = `<div class="card">${pill(r.status.replace('_',' '),st)}<ol>${r.trace.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>
+  ${r.controlling?`<div class="ev" style="border-color:var(--accent)"><b>Controlling wording</b> <span class="muted">${esc(r.controlling.source)}</span><div>${esc(r.controlling.text)}</div></div>`:''}
+  ${r.base_clause && r.endorsements?.length?`<div class="ev"><span class="muted">Base form ${esc(r.base_clause.source)} (overridden):</span> ${esc(r.base_clause.text)}</div>`:''}
+  ${r.limit_on_declarations?`<p>Declarations limit: <b>${esc(r.limit_on_declarations)}</b></p>`:''}${r.reason?`<p class="muted">${esc(r.reason)}</p>`:''}</div>`;
+}
+
+(async () => {
+  CLAIMS = await api('/api/claims');
+  $('#claim').innerHTML = CLAIMS.claims.map(c=>`<option>${c}</option>`).join('');
+  $('#claim').onchange = render; $('#role').onchange = () => { closeDrawer(); render(); };
+  view = (location.hash.slice(1) || 'ingest'); nav(); render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,601 @@
+claim,year,claimant,phone,repair_shop,clinic,attorney,paid
+CLM-2019-1466,2019,Rosa Nguyen,717-555-2825,Main St Auto Body,Penn State Health,,21810
+CLM-2024-1108,2024,Wei Nguyen,717-555-9746,Penn Auto Body,WellSpan,Klein Injury Law,25066
+CLM-2022-1370,2022,Ana Smith,717-555-7053,Ridge Auto Body,Conestoga Medical,,16328
+CLM-2023-1415,2023,Sarah Wright,717-555-1275,Hilltop Auto Body,Lititz Medical,Doyle Associates,8814
+CLM-2015-1275,2015,Ana Smith,717-555-9973,Hilltop Auto Body,Columbia Medical,Doyle Associates,17940
+CLM-2023-1250,2023,Sarah Nguyen,717-555-9422,Main St Auto Body,York Medical,Klein Injury Law,5932
+CLM-2018-1234,2018,Fatima Lee,717-555-7631,Prime Auto Body,WellSpan,Patel & Wu,10650
+CLM-2024-1416,2024,Nina Patel,717-555-3575,Valley Auto Body,Conestoga Medical,Klein Injury Law,23717
+CLM-2019-1180,2019,Kevin Garcia,717-555-5974,Keystone Auto Body,Susquehanna Medical,,12819
+CLM-2021-1193,2021,Mary Garcia,717-555-3830,Summit Auto Body,Lancaster Medical,Smith & Hale,7975
+CLM-2022-1205,2022,Luis Wright,717-555-7339,Summit Auto Body,Lititz Medical,Klein Injury Law,21718
+CLM-2025-1428,2025,Nina Lopez,717-555-1692,Penn Auto Body,Lancaster Medical,Barrett Law,27746
+CLM-2022-1007,2022,Linda Hall,717-555-4009,Main St Auto Body,Columbia Medical,Smith & Hale,12335
+CLM-2015-1396,2015,James Kim,717-555-2175,Eastside Auto Body,WellSpan,Doyle Associates,3966
+CLM-2023-1118,2023,Mary Johnson,717-555-4483,Main St Auto Body,Penn State Health,Doyle Associates,25726
+CLM-2023-1019,2023,Tom Smith,717-555-8176,Ridge Auto Body,Ephrata Medical,,16939
+CLM-2025-1219,2025,James Lee,717-555-4756,Penn Auto Body,Conestoga Medical,Doyle Associates,26462
+CLM-2018-1267,2018,Michael Kim,717-555-2069,Keystone Auto Body,Lititz Medical,Doyle Associates,5170
+CLM-2016-1177,2016,Omar Patel,717-555-6327,Union Auto Body,York Medical,Smith & Hale,17386
+CLM-2021-1270,2021,Robert Kim,717-555-4756,Penn Auto Body,Susquehanna Medical,,21019
+CLM-2016-1540,2016,Luis Hall,717-555-6446,Ridge Auto Body,Millersville Medical,Patel & Wu,22666
+CLM-2018-1465,2018,Nina Kim,717-555-5069,Main St Auto Body,Lititz Medical,,17017
+CLM-2020-1280,2020,Rosa Patel,717-555-5355,Summit Auto Body,Columbia Medical,Klein Injury Law,8714
+CLM-2022-1139,2022,Linda Lee,717-555-4670,Prime Auto Body,WellSpan,,7468
+CLM-2019-1015,2019,David Garcia,717-555-6149,Elite Auto Body,Lititz Medical,Barrett Law,29983
+CLM-2021-1325,2021,Linda Nguyen,717-555-5111,Eastside Auto Body,WellSpan,,20866
+CLM-2016-1199,2016,Luis Patel,717-555-3862,Valley Auto Body,Susquehanna Medical,,7946
+CLM-2020-1159,2020,Omar Johnson,717-555-7106,Valley Auto Body,Susquehanna Medical,Smith & Hale,28380
+CLM-2016-1320,2016,Luis Nguyen,717-555-5604,Main St Auto Body,York Medical,Doyle Associates,16194
+CLM-2023-1536,2023,Mary Kim,717-555-9250,Penn Auto Body,Ephrata Medical,Klein Injury Law,28723
+CLM-2019-1488,2019,Ivan Smith,717-555-4442,Main St Auto Body,Susquehanna Medical,Patel & Wu,26324
+CLM-2017-1354,2017,Nina Nguyen,717-555-1997,Keystone Auto Body,Penn State Health,Doyle Associates,29813
+CLM-2021-1105,2021,Sarah Smith,717-555-9616,Penn Auto Body,Conestoga Medical,Smith & Hale,21439
+CLM-2015-1484,2015,Karen Nguyen,717-555-3401,Summit Auto Body,Ephrata Medical,Patel & Wu,12386
+CLM-2025-1010,2025,Linda Wright,717-555-2412,Summit Auto Body,Lancaster Medical,Smith & Hale,3751
+CLM-2025-1494,2025,Luis Lee,717-555-1457,Valley Auto Body,York Medical,Smith & Hale,9860
+CLM-2022-1469,2022,Michael Hall,717-555-3410,Prime Auto Body,York Medical,Patel & Wu,17180
+CLM-2020-1181,2020,Linda Hall,717-555-4010,Hilltop Auto Body,WellSpan,Doyle Associates,24167
+CLM-2023-1547,2023,Wei Nguyen,717-555-1066,Ridge Auto Body,Lititz Medical,Doyle Associates,9125
+CLM-2020-1544,2020,Wei Smith,717-555-3134,Eastside Auto Body,WellSpan,Doyle Associates,25231
+CLM-2022-1194,2022,Omar Lee,717-555-2688,Valley Auto Body,Millersville Medical,,12638
+CLM-2016-1298,2016,Wei Johnson,717-555-4624,Hilltop Auto Body,Lancaster Medical,Smith & Hale,26777
+CLM-2019-1521,2019,Karen Kim,717-555-7325,Keystone Auto Body,Columbia Medical,Barrett Law,4977
+CLM-2015-1473,2015,Robert Patel,717-555-9142,Keystone Auto Body,York Medical,,5952
+CLM-2024-1152,2024,Robert Smith,717-555-6444,Keystone Auto Body,WellSpan,Klein Injury Law,6456
+CLM-2023-1052,2023,Grace Patel,717-555-5355,Keystone Auto Body,Susquehanna Medical,Doyle Associates,11798
+CLM-2023-1338,2023,Mei Brown,717-555-1484,Ridge Auto Body,Susquehanna Medical,Patel & Wu,17755
+CLM-2023-1393,2023,James Smith,717-555-6757,Liberty Auto Body,York Medical,,17126
+CLM-2021-1160,2021,Tom Garcia,717-555-8191,Hilltop Auto Body,Ephrata Medical,Smith & Hale,17533
+CLM-2022-1271,2022,Nina Brown,717-555-7090,Valley Auto Body,Millersville Medical,Doyle Associates,23401
+CLM-2022-1117,2022,Grace Clark,717-555-5490,Prime Auto Body,Columbia Medical,Klein Injury Law,5657
+CLM-2025-1241,2025,Luis Garcia,717-555-7409,Eastside Auto Body,Penn State Health,,6343
+CLM-2020-1555,2020,Mei Lee,717-555-1901,Liberty Auto Body,York Medical,,17054
+CLM-2016-1155,2016,Luis Lee,717-555-8324,Keystone Auto Body,York Medical,,29882
+CLM-2016-1562,2016,Wei Lopez,717-555-3637,Union Auto Body,Ephrata Medical,Smith & Hale,5090
+CLM-2023-1085,2023,Wei Smith,717-555-7004,Keystone Auto Body,Susquehanna Medical,Patel & Wu,2197
+CLM-2016-1496,2016,Tom Kim,717-555-4407,Eastside Auto Body,Conestoga Medical,,19704
+CLM-2015-1517,2015,Fatima Hall,717-555-5771,Ridge Auto Body,Lititz Medical,,4155
+CLM-2023-1316,2023,Ivan Lopez,717-555-5647,Liberty Auto Body,Lancaster Medical,Patel & Wu,19333
+CLM-2017-1310,2017,Ivan Clark,717-555-2624,Summit Auto Body,Lititz Medical,Patel & Wu,9754
+CLM-2021-1512,2021,Ivan Smith,717-555-2249,Valley Auto Body,York Medical,Klein Injury Law,26705
+CLM-2020-1005,2020,Karen Wright,717-555-4334,Ridge Auto Body,Columbia Medical,Smith & Hale,14685
+CLM-2015-1330,2015,Luis Kim,717-555-7505,Liberty Auto Body,WellSpan,Doyle Associates,29285
+CLM-2019-1301,2019,Nina Smith,717-555-8226,Eastside Auto Body,Lancaster Medical,Doyle Associates,10915
+CLM-2024-1196,2024,Ivan Garcia,717-555-2518,Valley Auto Body,York Medical,,24280
+CLM-2023-1041,2023,Linda Hall,717-555-8376,Penn Auto Body,York Medical,Barrett Law,7234
+CLM-2022-1293,2022,James Wright,717-555-7379,Summit Auto Body,WellSpan,Doyle Associates,14086
+CLM-2025-1285,2025,Sarah Wright,717-555-5210,Eastside Auto Body,York Medical,,17140
+CLM-2021-1050,2021,Omar Lopez,717-555-8157,Summit Auto Body,Lancaster Medical,Smith & Hale,9920
+CLM-2017-1486,2017,Mei Hall,717-555-2594,Ridge Auto Body,Susquehanna Medical,,16747
+CLM-2018-1366,2018,Fatima Kim,717-555-5550,Prime Auto Body,Susquehanna Medical,,11685
+CLM-2020-1302,2020,Fatima Wright,717-555-8771,Liberty Auto Body,Millersville Medical,Barrett Law,16922
+CLM-2015-1022,2015,James Patel,717-555-1752,Summit Auto Body,York Medical,Klein Injury Law,24719
+CLM-2020-1522,2020,Mary Hall,717-555-2581,Summit Auto Body,Conestoga Medical,,22741
+CLM-2024-1427,2024,David Clark,717-555-8123,Main St Auto Body,Millersville Medical,Doyle Associates,29972
+CLM-2023-1294,2023,Rosa Kim,717-555-2122,Keystone Auto Body,Conestoga Medical,Doyle Associates,23456
+CLM-2016-1551,2016,Grace Wright,717-555-3907,Prime Auto Body,Susquehanna Medical,,28660
+CLM-2025-1318,2025,Grace Lopez,717-555-2904,Hilltop Auto Body,Millersville Medical,Patel & Wu,22280
+CLM-2019-1169,2019,David Wright,717-555-4294,Ridge Auto Body,Susquehanna Medical,Smith & Hale,8048
+CLM-2018-1311,2018,Ivan Garcia,717-555-9279,Eastside Auto Body,Penn State Health,Smith & Hale,21985
+CLM-2024-1581,2024,Kevin Lee,717-555-9160,Summit Auto Body,Conestoga Medical,,9779
+CLM-2017-1343,2017,Omar Garcia,717-555-3080,Main St Auto Body,Susquehanna Medical,Patel & Wu,17300
+CLM-2021-1347,2021,Tom Garcia,717-555-1360,Summit Auto Body,Columbia Medical,Smith & Hale,4244
+CLM-2016-1221,2016,Kevin Patel,717-555-1764,Union Auto Body,Susquehanna Medical,Patel & Wu,16379
+CLM-2025-1549,2025,Nina Lopez,717-555-7754,Valley Auto Body,Columbia Medical,Barrett Law,8207
+CLM-2015-1550,2015,Nina Garcia,717-555-1300,Summit Auto Body,WellSpan,,11745
+CLM-2020-1203,2020,Mary Lee,717-555-1401,Elite Auto Body,Susquehanna Medical,Doyle Associates,23899
+CLM-2024-1163,2024,Kevin Lopez,717-555-1765,Ridge Auto Body,Lancaster Medical,Patel & Wu,23326
+CLM-2016-1111,2016,Karen Wright,717-555-4468,Keystone Auto Body,Conestoga Medical,Patel & Wu,21558
+CLM-2019-1213,2019,Linda Clark,717-555-3193,Prime Auto Body,Ephrata Medical,,18247
+CLM-2025-1373,2025,Ana Johnson,717-555-1415,Prime Auto Body,Lititz Medical,Klein Injury Law,3122
+CLM-2018-1498,2018,Luis Johnson,717-555-2176,Ridge Auto Body,Conestoga Medical,Barrett Law,15324
+CLM-2024-1361,2024,James Nguyen,717-555-2486,Prime Auto Body,Lancaster Medical,,24954
+CLM-2023-1063,2023,Ivan Lee,717-555-9933,Valley Auto Body,WellSpan,Klein Injury Law,18011
+CLM-2017-1409,2017,Michael Smith,717-555-6834,Union Auto Body,Columbia Medical,Doyle Associates,18596
+CLM-2018-1289,2018,Omar Lopez,717-555-4537,Prime Auto Body,Lititz Medical,Barrett Law,28145
+CLM-2016-1122,2016,Sarah Garcia,717-555-1565,Summit Auto Body,York Medical,Smith & Hale,20709
+CLM-2019-1103,2019,Omar Smith,717-555-9634,Keystone Auto Body,Penn State Health,Barrett Law,26986
+CLM-2020-1313,2020,David Lopez,717-555-7264,Elite Auto Body,WellSpan,Barrett Law,2363
+CLM-2015-1495,2015,Tom Johnson,717-555-3286,Valley Auto Body,Lititz Medical,Klein Injury Law,5052
+CLM-2025-1065,2025,Nina Brown,717-555-3575,Ridge Auto Body,Penn State Health,Barrett Law,9877
+CLM-2020-1225,2020,David Lee,717-555-1486,Union Auto Body,Ephrata Medical,Klein Injury Law,3963
+CLM-2017-1541,2017,Mary Kim,717-555-6615,Eastside Auto Body,Susquehanna Medical,,14787
+CLM-2017-1112,2017,James Brown,717-555-1001,Liberty Auto Body,Susquehanna Medical,Doyle Associates,3176
+CLM-2025-1175,2025,Fatima Brown,717-555-7877,Main St Auto Body,Penn State Health,Doyle Associates,18064
+CLM-2016-1342,2016,Robert Smith,717-555-6946,Elite Auto Body,York Medical,,21870
+CLM-2023-1349,2023,Grace Smith,717-555-1005,Ridge Auto Body,Conestoga Medical,Smith & Hale,17564
+CLM-2015-1506,2015,Sarah Lee,717-555-6356,Liberty Auto Body,Penn State Health,Patel & Wu,22853
+CLM-2024-1383,2024,Omar Kim,717-555-8162,Liberty Auto Body,Millersville Medical,,21126
+CLM-2019-1455,2019,Linda Wright,717-555-8061,Union Auto Body,Columbia Medical,,24803
+CLM-2022-1150,2022,Grace Kim,717-555-9285,Elite Auto Body,Susquehanna Medical,,19356
+CLM-2015-1374,2015,Sarah Smith,717-555-4549,Hilltop Auto Body,York Medical,Barrett Law,24892
+CLM-2019-1004,2019,Kevin Garcia,717-555-8425,Union Auto Body,Penn State Health,Smith & Hale,3416
+CLM-2015-1176,2015,Karen Clark,717-555-1640,Elite Auto Body,Susquehanna Medical,Smith & Hale,5801
+CLM-2020-1390,2020,Robert Wright,717-555-2924,Main St Auto Body,Lancaster Medical,Smith & Hale,21862
+CLM-2018-1322,2018,Omar Lee,717-555-9653,Union Auto Body,Susquehanna Medical,Patel & Wu,4981
+CLM-2016-1441,2016,Wei Johnson,717-555-7163,Elite Auto Body,York Medical,,4046
+CLM-2025-1516,2025,Robert Lee,717-555-5281,Valley Auto Body,Lititz Medical,,11423
+CLM-2015-1253,2015,Tom Kim,717-555-9050,Summit Auto Body,Lancaster Medical,,8841
+CLM-2015-1154,2015,Nina Kim,717-555-1861,Eastside Auto Body,Lancaster Medical,,29802
+CLM-2025-1384,2025,Rosa Garcia,717-555-6542,Liberty Auto Body,WellSpan,Klein Injury Law,28149
+CLM-2024-1185,2024,Rosa Nguyen,717-555-4157,Union Auto Body,Millersville Medical,Smith & Hale,21924
+CLM-2019-1510,2019,Karen Patel,717-555-4938,Prime Auto Body,Lititz Medical,Barrett Law,23447
+CLM-2017-1420,2017,Grace Brown,717-555-4252,Liberty Auto Body,WellSpan,Doyle Associates,26267
+CLM-2024-1493,2024,Omar Nguyen,717-555-8834,Valley Auto Body,WellSpan,Klein Injury Law,22613
+CLM-2024-1130,2024,Mary Patel,717-555-9129,Valley Auto Body,Lancaster Medical,,25726
+CLM-2018-1080,2018,Mary Garcia,717-555-5202,Penn Auto Body,Columbia Medical,,20914
+CLM-2016-1100,2016,Karen Kim,717-555-6043,Liberty Auto Body,Ephrata Medical,Doyle Associates,20422
+CLM-2024-1031,2024,Wei Wright,717-555-2164,Summit Auto Body,Columbia Medical,,3749
+CLM-2022-1425,2022,Nina Patel,717-555-2224,Keystone Auto Body,York Medical,,13973
+CLM-2023-1558,2023,Kevin Brown,717-555-4988,Summit Auto Body,Susquehanna Medical,Barrett Law,8012
+CLM-2020-1137,2020,Omar Hall,717-555-3364,Main St Auto Body,Conestoga Medical,Barrett Law,12811
+CLM-2015-1121,2015,Kevin Johnson,717-555-6273,Liberty Auto Body,Millersville Medical,Doyle Associates,2056
+CLM-2023-7007,2023,Karen Garcia,717-555-0199,Apex Collision Ctr,Harbor Pain and Spine,Moreno Law Grp,36076
+CLM-2019-1400,2019,Ana Patel,717-555-1874,Prime Auto Body,Conestoga Medical,,11484
+CLM-2018-1124,2018,Ana Nguyen,717-555-8550,Prime Auto Body,Conestoga Medical,Klein Injury Law,16991
+CLM-2025-1329,2025,Karen Hall,717-555-6149,Prime Auto Body,Conestoga Medical,,13861
+CLM-2016-1078,2016,Rosa Johnson,717-555-1432,Union Auto Body,Ephrata Medical,,4582
+CLM-2017-1101,2017,James Lee,717-555-4265,Union Auto Body,Millersville Medical,,12984
+CLM-2015-1297,2015,James Lee,717-555-8040,Ridge Auto Body,York Medical,Smith & Hale,5715
+CLM-2019-1136,2019,Sarah Lopez,717-555-7334,Ridge Auto Body,Penn State Health,Klein Injury Law,27058
+CLM-2016-1001,2016,Ana Smith,717-555-1293,Elite Auto Body,Susquehanna Medical,Smith & Hale,23449
+CLM-2015-1429,2015,Grace Nguyen,717-555-8331,Ridge Auto Body,Millersville Medical,Smith & Hale,6137
+CLM-2024-1306,2024,Grace Clark,717-555-8213,Penn Auto Body,York Medical,,27469
+CLM-2018-1476,2018,Michael Lopez,717-555-9556,Hilltop Auto Body,Millersville Medical,,21916
+CLM-2018-1212,2018,Sarah Smith,717-555-4146,Eastside Auto Body,Conestoga Medical,Barrett Law,9763
+CLM-2022-1018,2022,Linda Lopez,717-555-6996,Valley Auto Body,Columbia Medical,Smith & Hale,10641
+CLM-2018-1410,2018,Karen Kim,717-555-3278,Valley Auto Body,Conestoga Medical,,14860
+CLM-2021-7010,2021,Nina Garcia,717-555-0144,APEX COLLISION CENTER LLC,Harbor Pain & Spine,Moreno Law Grp,57504
+CLM-2025-1362,2025,Tom Brown,717-555-4926,Penn Auto Body,Ephrata Medical,,18072
+CLM-2025-1351,2025,Fatima Clark,717-555-8593,Elite Auto Body,Ephrata Medical,,13511
+CLM-2020-1170,2020,Rosa Nguyen,717-555-5672,Summit Auto Body,Columbia Medical,,4599
+CLM-2024-1317,2024,Michael Lee,717-555-6371,Keystone Auto Body,Millersville Medical,Barrett Law,3397
+CLM-2021-1391,2021,James Lopez,717-555-5939,Keystone Auto Body,York Medical,Smith & Hale,28965
+CLM-2017-1508,2017,Rosa Clark,717-555-4592,Hilltop Auto Body,Ephrata Medical,,15699
+CLM-2024-1372,2024,Mei Kim,717-555-9983,Liberty Auto Body,WellSpan,Smith & Hale,27809
+CLM-2025-1340,2025,Luis Patel,717-555-8832,Prime Auto Body,York Medical,,28171
+CLM-2015-1055,2015,Ivan Clark,717-555-3922,Elite Auto Body,York Medical,,4353
+CLM-2022-7011,2022,Mary Garcia,717-555-0199,Apex Collision Center,Riverside Spine & Rehab,Jorge Moreno Esq,54701
+CLM-2019-1081,2019,Robert Wright,717-555-6953,Eastside Auto Body,Penn State Health,,22758
+CLM-2021-1237,2021,Rosa Nguyen,717-555-4915,Keystone Auto Body,Penn State Health,Patel & Wu,29178
+CLM-2021-1523,2021,Kevin Wright,717-555-5362,Penn Auto Body,Columbia Medical,,7397
+CLM-2021-1358,2021,James Brown,717-555-2867,Hilltop Auto Body,WellSpan,Doyle Associates,15874
+CLM-2017-1398,2017,James Hall,717-555-2971,Summit Auto Body,Columbia Medical,,28480
+CLM-2018-1201,2018,Mei Garcia,717-555-2824,Ridge Auto Body,Lititz Medical,Klein Injury Law,22867
+CLM-2025-1483,2025,Linda Clark,717-555-1435,Keystone Auto Body,Penn State Health,,11882
+CLM-2016-1133,2016,Mary Nguyen,717-555-7790,Ridge Auto Body,Penn State Health,Doyle Associates,13251
+CLM-2023-1140,2023,Nina Lopez,717-555-9408,Keystone Auto Body,Conestoga Medical,Barrett Law,21397
+CLM-2023-1382,2023,Rosa Johnson,717-555-6507,Valley Auto Body,Lititz Medical,,26612
+CLM-2020-1291,2020,Kevin Smith,717-555-7026,Eastside Auto Body,Lancaster Medical,,10450
+CLM-2025-7004,2025,Sarah Kim,717-555-0144,APEX COLLISION CENTER LLC,Harbor Pain and Spine,Moreno Law Group,38181
+CLM-2017-1178,2017,Mei Smith,717-555-8849,Eastside Auto Body,Millersville Medical,Barrett Law,4949
+CLM-2016-1045,2016,Rosa Brown,717-555-8979,Keystone Auto Body,York Medical,,14326
+CLM-2023-1239,2023,Mei Hall,717-555-4348,Union Auto Body,Columbia Medical,,28311
+CLM-2015-1308,2015,Nina Lee,717-555-4987,Ridge Auto Body,Columbia Medical,,21411
+CLM-2020-1049,2020,Omar Hall,717-555-5874,Hilltop Auto Body,Lititz Medical,,4472
+CLM-2015-1363,2015,David Nguyen,717-555-5216,Penn Auto Body,Millersville Medical,Patel & Wu,3876
+CLM-2024-1273,2024,Fatima Lee,717-555-1618,Penn Auto Body,York Medical,Doyle Associates,18690
+CLM-2021-1171,2021,Rosa Clark,717-555-1093,Ridge Auto Body,Lititz Medical,,20341
+CLM-2022-1073,2022,Grace Kim,717-555-4664,Liberty Auto Body,Conestoga Medical,Smith & Hale,23582
+CLM-2023-1459,2023,Karen Patel,717-555-8329,Hilltop Auto Body,Conestoga Medical,,21849
+CLM-2021-1182,2021,Kevin Patel,717-555-2310,Elite Auto Body,Columbia Medical,Klein Injury Law,27994
+CLM-2017-1013,2017,James Clark,717-555-3048,Hilltop Auto Body,Ephrata Medical,,27515
+CLM-2022-1260,2022,Wei Clark,717-555-1289,Hilltop Auto Body,Lancaster Medical,Doyle Associates,14488
+CLM-2016-1056,2016,James Kim,717-555-8215,Union Auto Body,Penn State Health,Smith & Hale,21044
+CLM-2025-1043,2025,Nina Patel,717-555-7045,Valley Auto Body,Susquehanna Medical,Patel & Wu,3162
+CLM-2021-7005,2021,Wei Johnson,717-555-0144,Apex Collision Center,Riverside Spine & Rehab,Moreno Law Group,34746
+CLM-2023-7002,2023,Omar Kim,717-555-0199,APEX COLLISION CENTER LLC,Harbor Pain & Spine,Moreno Law Group,56694
+CLM-2019-1235,2019,Grace Lee,717-555-2430,Keystone Auto Body,York Medical,,28722
+CLM-2020-1082,2020,Wei Brown,717-555-5155,Ridge Auto Body,Lititz Medical,,5556
+CLM-2018-1355,2018,Michael Wright,717-555-8455,Eastside Auto Body,Millersville Medical,Patel & Wu,4554
+CLM-2016-1265,2016,Nina Smith,717-555-2001,Hilltop Auto Body,Conestoga Medical,Smith & Hale,8684
+CLM-2020-1423,2020,Ana Lee,717-555-1112,Hilltop Auto Body,Lititz Medical,,4136
+CLM-2024-1482,2024,Kevin Clark,717-555-2675,Ridge Auto Body,Columbia Medical,,9736
+CLM-2022-1172,2022,Luis Smith,717-555-6354,Valley Auto Body,Susquehanna Medical,Doyle Associates,16803
+CLM-2025-1197,2025,Mei Clark,717-555-9214,Keystone Auto Body,York Medical,Barrett Law,24938
+CLM-2025-1296,2025,Michael Smith,717-555-7293,Prime Auto Body,Columbia Medical,Barrett Law,11603
+CLM-2021-1435,2021,Mei Clark,717-555-6988,Summit Auto Body,Ephrata Medical,,9257
+CLM-2023-1371,2023,Luis Lopez,717-555-9922,Liberty Auto Body,Columbia Medical,Smith & Hale,15246
+CLM-2015-1286,2015,Grace Garcia,717-555-5600,Liberty Auto Body,Lititz Medical,,14838
+CLM-2021-1501,2021,Luis Nguyen,717-555-8410,Union Auto Body,Susquehanna Medical,Patel & Wu,21666
+CLM-2017-1123,2017,Michael Clark,717-555-8661,Union Auto Body,Lancaster Medical,,4331
+CLM-2019-1477,2019,Michael Hall,717-555-7684,Prime Auto Body,Lititz Medical,,5721
+CLM-2021-7000,2021,Karen Clark,717-555-4801,Apex Collision Ctr,Riverside Spine & Rehab,Moreno Law Group,57846
+CLM-2023-1030,2023,Luis Garcia,717-555-7168,Keystone Auto Body,York Medical,,27734
+CLM-2017-1211,2017,Linda Clark,717-555-2725,Ridge Auto Body,Penn State Health,Klein Injury Law,7212
+CLM-2025-1395,2025,Fatima Garcia,717-555-2454,Summit Auto Body,Lancaster Medical,Doyle Associates,10748
+CLM-2018-1223,2018,Ana Wright,717-555-4765,Valley Auto Body,Millersville Medical,,24720
+CLM-2019-1202,2019,Fatima Smith,717-555-6407,Eastside Auto Body,Millersville Medical,,16510
+CLM-2017-1189,2017,Karen Patel,717-555-6898,Elite Auto Body,Ephrata Medical,Barrett Law,29892
+CLM-2022-7006,2022,Mary Johnson,717-555-0199,APEX COLLISION CENTER LLC,Riverside Spine & Rehab,Moreno Law Grp,28770
+CLM-2019-1576,2019,Robert Lee,717-555-9909,Hilltop Auto Body,York Medical,,22832
+CLM-2021-1149,2021,Tom Smith,717-555-7257,Keystone Auto Body,Columbia Medical,,12682
+CLM-2018-1003,2018,Mary Garcia,717-555-1306,Ridge Auto Body,Millersville Medical,Barrett Law,28113
+CLM-2024-1042,2024,Nina Hall,717-555-5821,Penn Auto Body,Columbia Medical,Klein Injury Law,5497
+CLM-2018-1190,2018,Michael Johnson,717-555-2472,Elite Auto Body,Penn State Health,,15389
+CLM-2025-1098,2025,Karen Wright,717-555-7478,Liberty Auto Body,York Medical,,24584
+CLM-2024-1570,2024,Luis Brown,717-555-3984,Summit Auto Body,York Medical,Barrett Law,10446
+CLM-2023-1448,2023,Sarah Clark,717-555-1139,Valley Auto Body,Ephrata Medical,,6964
+CLM-2017-1464,2017,David Clark,717-555-3425,Union Auto Body,Columbia Medical,Patel & Wu,7173
+CLM-2022-1458,2022,James Lee,717-555-1680,Prime Auto Body,Lititz Medical,Doyle Associates,16239
+CLM-2023-1305,2023,Grace Garcia,717-555-4518,Keystone Auto Body,Lancaster Medical,Smith & Hale,11658
+CLM-2019-1411,2019,Luis Clark,717-555-3161,Valley Auto Body,Lancaster Medical,,3535
+CLM-2017-1079,2017,Wei Kim,717-555-4782,Ridge Auto Body,Penn State Health,,14302
+CLM-2017-1057,2017,Ana Hall,717-555-7563,Elite Auto Body,York Medical,Smith & Hale,19793
+CLM-2017-1134,2017,Kevin Patel,717-555-3273,Summit Auto Body,Lancaster Medical,,11789
+CLM-2018-1091,2018,Sarah Kim,717-555-4507,Main St Auto Body,Lititz Medical,Barrett Law,29510
+CLM-2015-1044,2015,Linda Lee,717-555-3484,Prime Auto Body,Columbia Medical,,14923
+CLM-2018-1399,2018,Kevin Smith,717-555-1576,Valley Auto Body,WellSpan,Smith & Hale,13593
+CLM-2025-1417,2025,Luis Lopez,717-555-4951,Valley Auto Body,Columbia Medical,,10708
+CLM-2016-1430,2016,Mei Lopez,717-555-4569,Keystone Auto Body,Millersville Medical,Barrett Law,9078
+CLM-2023-1525,2023,James Wright,717-555-2564,Hilltop Auto Body,Conestoga Medical,Patel & Wu,18980
+CLM-2024-1471,2024,Rosa Johnson,717-555-1523,Ridge Auto Body,Conestoga Medical,,15069
+CLM-2015-1165,2015,Sarah Nguyen,717-555-7480,Eastside Auto Body,Ephrata Medical,,25093
+CLM-2021-1127,2021,Mary Smith,717-555-6920,Main St Auto Body,York Medical,Patel & Wu,16995
+CLM-2022-1480,2022,Nina Patel,717-555-5805,Union Auto Body,York Medical,Patel & Wu,6085
+CLM-2017-1453,2017,Ivan Wright,717-555-1009,Prime Auto Body,Lancaster Medical,Smith & Hale,3823
+CLM-2015-1143,2015,Nina Wright,717-555-3524,Eastside Auto Body,Ephrata Medical,Barrett Law,7115
+CLM-2020-1379,2020,Michael Brown,717-555-6624,Keystone Auto Body,Ephrata Medical,,25000
+CLM-2024-1174,2024,Mei Smith,717-555-1571,Elite Auto Body,Susquehanna Medical,Doyle Associates,27539
+CLM-2025-1032,2025,Fatima Lopez,717-555-6767,Liberty Auto Body,Susquehanna Medical,Klein Injury Law,14123
+CLM-2025-1230,2025,Linda Clark,717-555-3549,Prime Auto Body,Lancaster Medical,,20680
+CLM-2018-1432,2018,Ana Clark,717-555-4790,Elite Auto Body,York Medical,,29188
+CLM-2017-1365,2017,Tom Lopez,717-555-8661,Union Auto Body,WellSpan,,19867
+CLM-2020-1060,2020,Karen Smith,717-555-1748,Liberty Auto Body,York Medical,Patel & Wu,2226
+CLM-2024-1394,2024,Michael Garcia,717-555-6024,Prime Auto Body,York Medical,Klein Injury Law,8372
+CLM-2024-1504,2024,Sarah Kim,717-555-8877,Union Auto Body,Millersville Medical,Klein Injury Law,24212
+CLM-2023-1272,2023,Grace Brown,717-555-9935,Liberty Auto Body,Columbia Medical,Barrett Law,26016
+CLM-2018-1113,2018,Linda Lopez,717-555-2749,Keystone Auto Body,Columbia Medical,,9547
+CLM-2020-1324,2020,David Nguyen,717-555-7774,Ridge Auto Body,Penn State Health,Smith & Hale,7290
+CLM-2015-1198,2015,Wei Lopez,717-555-4821,Ridge Auto Body,Conestoga Medical,,24089
+CLM-2020-1412,2020,Ana Clark,717-555-8736,Summit Auto Body,WellSpan,Barrett Law,22096
+CLM-2017-1068,2017,Grace Lee,717-555-3007,Main St Auto Body,Lititz Medical,Smith & Hale,22216
+CLM-2025-1142,2025,Ana Kim,717-555-9957,Penn Auto Body,Lititz Medical,Barrett Law,14150
+CLM-2025-1120,2025,Ivan Johnson,717-555-4706,Union Auto Body,Penn State Health,Patel & Wu,23783
+CLM-2020-1467,2020,Ivan Johnson,717-555-5285,Main St Auto Body,Susquehanna Medical,,28891
+CLM-2022-1106,2022,Robert Clark,717-555-5762,Main St Auto Body,Columbia Medical,Klein Injury Law,13307
+CLM-2023-1184,2023,David Brown,717-555-9960,Keystone Auto Body,Lititz Medical,,20684
+CLM-2025-1560,2025,Karen Garcia,717-555-8653,Elite Auto Body,Susquehanna Medical,Patel & Wu,3056
+CLM-2019-1037,2019,James Clark,717-555-7569,Main St Auto Body,Columbia Medical,Doyle Associates,14400
+CLM-2024-1548,2024,Kevin Lee,717-555-8310,Liberty Auto Body,WellSpan,,19256
+CLM-2022-1128,2022,Ana Nguyen,717-555-4365,Union Auto Body,Lititz Medical,Patel & Wu,8672
+CLM-2015-1000,2015,Mei Wright,717-555-2235,Prime Auto Body,Lancaster Medical,,23555
+CLM-2023-1492,2023,Grace Lopez,717-555-3656,Eastside Auto Body,Lancaster Medical,,22101
+CLM-2024-7008,2024,Fatima Clark,717-555-0144,Apex Collision Center,Harbor Pain & Spine,Moreno Law Grp,48669
+CLM-2021-1204,2021,Mary Kim,717-555-8187,Union Auto Body,WellSpan,Doyle Associates,27753
+CLM-2024-1339,2024,Luis Brown,717-555-1363,Elite Auto Body,Lititz Medical,Klein Injury Law,24906
+CLM-2021-1402,2021,Kevin Lee,717-555-9881,Valley Auto Body,Millersville Medical,Klein Injury Law,23451
+CLM-2018-1157,2018,Omar Kim,717-555-8503,Union Auto Body,York Medical,Klein Injury Law,16369
+CLM-2015-1407,2015,Mary Clark,717-555-8177,Ridge Auto Body,Susquehanna Medical,,6304
+CLM-2015-1462,2015,Wei Garcia,717-555-5158,Main St Auto Body,Conestoga Medical,Doyle Associates,3569
+CLM-2016-1144,2016,James Smith,717-555-8267,Prime Auto Body,WellSpan,,6423
+CLM-2016-1166,2016,Mary Johnson,717-555-8844,Liberty Auto Body,Columbia Medical,Barrett Law,22274
+CLM-2018-1487,2018,Ivan Wright,717-555-3968,Eastside Auto Body,Susquehanna Medical,,22639
+CLM-2025-1208,2025,David Garcia,717-555-5402,Hilltop Auto Body,Conestoga Medical,Klein Injury Law,18123
+CLM-2023-1470,2023,Robert Smith,717-555-9062,Union Auto Body,Millersville Medical,Patel & Wu,19941
+CLM-2017-1200,2017,Mary Hall,717-555-1753,Ridge Auto Body,Millersville Medical,,17633
+CLM-2023-1514,2023,Michael Lee,717-555-5567,Hilltop Auto Body,Ephrata Medical,,21114
+CLM-2020-1489,2020,Ana Garcia,717-555-9156,Valley Auto Body,York Medical,Patel & Wu,29640
+CLM-2024-1119,2024,James Garcia,717-555-1956,Keystone Auto Body,Lititz Medical,Patel & Wu,11247
+CLM-2021-1072,2021,Mary Nguyen,717-555-6245,Valley Auto Body,Millersville Medical,Patel & Wu,9079
+CLM-2024-1460,2024,Rosa Clark,717-555-8736,Ridge Auto Body,Susquehanna Medical,Doyle Associates,8552
+CLM-2015-1572,2015,Luis Brown,717-555-9305,Liberty Auto Body,Penn State Health,Doyle Associates,18030
+CLM-2023-1261,2023,Michael Lopez,717-555-1363,Prime Auto Body,WellSpan,Barrett Law,9914
+CLM-2022-1447,2022,Wei Brown,717-555-3772,Penn Auto Body,Columbia Medical,Smith & Hale,8821
+CLM-2023-1162,2023,Omar Garcia,717-555-2271,Elite Auto Body,York Medical,Klein Injury Law,11548
+CLM-2022-1326,2022,Robert Patel,717-555-6740,Ridge Auto Body,WellSpan,,21214
+CLM-2020-1401,2020,Fatima Lopez,717-555-4296,Hilltop Auto Body,Lancaster Medical,,2251
+CLM-2019-1279,2019,Nina Wright,717-555-6989,Eastside Auto Body,Penn State Health,Barrett Law,24661
+CLM-2017-1585,2017,Mei Lopez,717-555-7748,Elite Auto Body,WellSpan,Doyle Associates,12562
+CLM-2023-1360,2023,Nina Kim,717-555-9381,Main St Auto Body,Susquehanna Medical,Klein Injury Law,7742
+CLM-2023-1074,2023,James Lopez,717-555-2532,Liberty Auto Body,Conestoga Medical,,29852
+CLM-2017-1299,2017,Robert Clark,717-555-3663,Valley Auto Body,Millersville Medical,Klein Injury Law,25446
+CLM-2020-1434,2020,Robert Lopez,717-555-5871,Elite Auto Body,Conestoga Medical,,7675
+CLM-2020-1335,2020,Ivan Garcia,717-555-2641,Hilltop Auto Body,Columbia Medical,,9644
+CLM-2022-1337,2022,Fatima Lee,717-555-2873,Liberty Auto Body,Ephrata Medical,Barrett Law,28748
+CLM-2016-1331,2016,James Patel,717-555-9119,Elite Auto Body,Ephrata Medical,Klein Injury Law,21846
+CLM-2022-1282,2022,Rosa Brown,717-555-2551,Penn Auto Body,Susquehanna Medical,,16146
+CLM-2015-1132,2015,Karen Garcia,717-555-3002,Ridge Auto Body,Lititz Medical,,20755
+CLM-2016-1584,2016,Nina Garcia,717-555-4135,Elite Auto Body,WellSpan,Barrett Law,18901
+CLM-2021-1336,2021,Mei Clark,717-555-1641,Ridge Auto Body,Conestoga Medical,Patel & Wu,24600
+CLM-2018-1025,2018,Rosa Lopez,717-555-1171,Ridge Auto Body,Lititz Medical,Doyle Associates,23792
+CLM-2024-1405,2024,Michael Lee,717-555-6056,Prime Auto Body,Penn State Health,Smith & Hale,21046
+CLM-2017-1046,2017,Robert Garcia,717-555-1228,Elite Auto Body,Ephrata Medical,Klein Injury Law,10408
+CLM-2024-1064,2024,Tom Nguyen,717-555-7366,Elite Auto Body,Lancaster Medical,Barrett Law,7787
+CLM-2023-1008,2023,Mei Wright,717-555-3618,Elite Auto Body,Columbia Medical,,17764
+CLM-2017-1497,2017,Kevin Nguyen,717-555-4382,Prime Auto Body,Susquehanna Medical,,6029
+CLM-2024-1009,2024,Fatima Lee,717-555-4408,Prime Auto Body,Lititz Medical,Klein Injury Law,13238
+CLM-2021-1259,2021,Kevin Kim,717-555-7083,Elite Auto Body,Conestoga Medical,Doyle Associates,24909
+CLM-2022-1436,2022,Fatima Hall,717-555-8696,Summit Auto Body,Conestoga Medical,Smith & Hale,24947
+CLM-2024-7003,2024,Mei Lopez,717-555-0199,Apex Collision Ctr,Harbor Pain and Spine,Moreno Law Group,36755
+CLM-2021-1303,2021,Rosa Kim,717-555-4225,Keystone Auto Body,Ephrata Medical,Patel & Wu,14430
+CLM-2020-1126,2020,James Nguyen,717-555-5017,Union Auto Body,Conestoga Medical,,2874
+CLM-2024-1350,2024,Michael Johnson,717-555-2686,Keystone Auto Body,Penn State Health,,26208
+CLM-2024-1515,2024,James Hall,717-555-9769,Summit Auto Body,Conestoga Medical,Patel & Wu,22887
+CLM-2019-1345,2019,Kevin Kim,717-555-2268,Summit Auto Body,York Medical,,26148
+CLM-2018-1443,2018,Ivan Garcia,717-555-6730,Prime Auto Body,WellSpan,Klein Injury Law,25231
+CLM-2016-1243,2016,James Kim,717-555-3953,Summit Auto Body,Susquehanna Medical,Klein Injury Law,2838
+CLM-2023-1151,2023,Robert Nguyen,717-555-6847,Liberty Auto Body,Susquehanna Medical,Doyle Associates,27332
+CLM-2017-1475,2017,Mei Garcia,717-555-9071,Ridge Auto Body,Penn State Health,,14535
+CLM-2020-1368,2020,Luis Johnson,717-555-7746,Elite Auto Body,York Medical,Barrett Law,12021
+CLM-2021-1061,2021,Tom Clark,717-555-1153,Elite Auto Body,Lititz Medical,,6850
+CLM-2021-1083,2021,Tom Patel,717-555-2646,Hilltop Auto Body,Ephrata Medical,Smith & Hale,24148
+CLM-2016-1364,2016,Mei Hall,717-555-3079,Keystone Auto Body,Penn State Health,Barrett Law,13703
+CLM-2022-1568,2022,Luis Kim,717-555-9729,Elite Auto Body,Lititz Medical,Smith & Hale,29942
+CLM-2023-1206,2023,Wei Clark,717-555-7386,Union Auto Body,Lancaster Medical,Klein Injury Law,7443
+CLM-2021-1479,2021,Sarah Clark,717-555-1214,Liberty Auto Body,Susquehanna Medical,Barrett Law,5164
+CLM-2023-1580,2023,Michael Patel,717-555-9909,Valley Auto Body,Lititz Medical,Smith & Hale,18963
+CLM-2018-1300,2018,Omar Clark,717-555-6143,Elite Auto Body,Lancaster Medical,,24530
+CLM-2018-1047,2018,Wei Nguyen,717-555-2844,Keystone Auto Body,Columbia Medical,,19038
+CLM-2023-1569,2023,Sarah Hall,717-555-7444,Elite Auto Body,Lititz Medical,Barrett Law,25714
+CLM-2015-1583,2015,Grace Kim,717-555-5997,Summit Auto Body,Columbia Medical,,26982
+CLM-2022-1095,2022,Omar Nguyen,717-555-6195,Prime Auto Body,Columbia Medical,,28054
+CLM-2024-1295,2024,Ana Garcia,717-555-4280,Union Auto Body,Columbia Medical,,23909
+CLM-2025-1186,2025,James Garcia,717-555-6041,Summit Auto Body,Columbia Medical,,3937
+CLM-2023-7012,2023,Ivan Garcia,717-555-0199,Apex Collision Center,Harbor Pain & Spine,Moreno Law Group,51299
+CLM-2023-1327,2023,James Kim,717-555-4223,Hilltop Auto Body,Ephrata Medical,Barrett Law,7359
+CLM-2025-1274,2025,Tom Clark,717-555-6566,Eastside Auto Body,Penn State Health,Patel & Wu,5264
+CLM-2017-1288,2017,Kevin Wright,717-555-1225,Liberty Auto Body,Lititz Medical,Barrett Law,22830
+CLM-2023-1437,2023,Kevin Lopez,717-555-5205,Union Auto Body,York Medical,Patel & Wu,29099
+CLM-2022-1546,2022,Karen Clark,717-555-7155,Elite Auto Body,Ephrata Medical,,19306
+CLM-2025-1131,2025,Mei Hall,717-555-1036,Keystone Auto Body,Conestoga Medical,Doyle Associates,24560
+CLM-2016-1463,2016,Nina Smith,717-555-9024,Hilltop Auto Body,Lancaster Medical,,20965
+CLM-2022-1304,2022,Ivan Lopez,717-555-6376,Summit Auto Body,Lancaster Medical,,16806
+CLM-2019-1059,2019,James Brown,717-555-3834,Prime Auto Body,Lancaster Medical,Smith & Hale,10947
+CLM-2015-1440,2015,Linda Nguyen,717-555-6180,Keystone Auto Body,Susquehanna Medical,Doyle Associates,28432
+CLM-2025-1076,2025,Robert Smith,717-555-9520,Keystone Auto Body,WellSpan,Klein Injury Law,22243
+CLM-2017-1376,2017,Nina Smith,717-555-5063,Union Auto Body,Conestoga Medical,Barrett Law,14088
+CLM-2018-1179,2018,Wei Hall,717-555-4845,Keystone Auto Body,York Medical,,18646
+CLM-2024-1075,2024,Ana Clark,717-555-4079,Keystone Auto Body,WellSpan,,13829
+CLM-2016-1452,2016,Nina Johnson,717-555-6730,Prime Auto Body,Conestoga Medical,Doyle Associates,21070
+CLM-2020-1357,2020,Mei Hall,717-555-7514,Keystone Auto Body,WellSpan,Barrett Law,28217
+CLM-2022-1216,2022,Rosa Nguyen,717-555-3989,Ridge Auto Body,Susquehanna Medical,,8373
+CLM-2016-1309,2016,Wei Clark,717-555-3173,Elite Auto Body,Lititz Medical,Smith & Hale,17468
+CLM-2025-1087,2025,Mary Brown,717-555-1358,Hilltop Auto Body,WellSpan,Patel & Wu,12313
+CLM-2020-1214,2020,Kevin Johnson,717-555-9727,Penn Auto Body,Columbia Medical,,2998
+CLM-2021-1094,2021,James Lopez,717-555-8432,Hilltop Auto Body,Penn State Health,,8827
+CLM-2023-1283,2023,James Wright,717-555-9732,Summit Auto Body,WellSpan,Smith & Hale,7740
+CLM-2022-1557,2022,Luis Brown,717-555-9739,Eastside Auto Body,Lancaster Medical,Klein Injury Law,16283
+CLM-2020-1346,2020,Rosa Smith,717-555-1476,Elite Auto Body,WellSpan,Klein Injury Law,3498
+CLM-2023-1107,2023,Kevin Kim,717-555-6014,Keystone Auto Body,Lititz Medical,,23710
+CLM-2019-1026,2019,Luis Garcia,717-555-8485,Elite Auto Body,Columbia Medical,Klein Injury Law,27289
+CLM-2019-1224,2019,Ana Wright,717-555-3744,Ridge Auto Body,Conestoga Medical,Doyle Associates,23069
+CLM-2020-1500,2020,Wei Johnson,717-555-6784,Main St Auto Body,Lancaster Medical,Barrett Law,23819
+CLM-2017-1167,2017,Fatima Patel,717-555-5360,Union Auto Body,Penn State Health,Klein Injury Law,12506
+CLM-2016-1012,2016,Michael Clark,717-555-5558,Liberty Auto Body,Columbia Medical,,12283
+CLM-2022-1051,2022,Luis Brown,717-555-6185,Summit Auto Body,Penn State Health,Doyle Associates,12325
+CLM-2018-1454,2018,Mei Lee,717-555-8053,Keystone Auto Body,Conestoga Medical,,6627
+CLM-2017-1552,2017,Michael Johnson,717-555-3368,Eastside Auto Body,Millersville Medical,Patel & Wu,22260
+CLM-2022-1227,2022,Fatima Patel,717-555-2349,Penn Auto Body,Millersville Medical,Doyle Associates,17104
+CLM-2024-1020,2024,James Hall,717-555-6142,Eastside Auto Body,Columbia Medical,Doyle Associates,11116
+CLM-2016-1375,2016,David Patel,717-555-8627,Liberty Auto Body,Susquehanna Medical,,20298
+CLM-2018-1102,2018,Michael Lee,717-555-1383,Summit Auto Body,Lititz Medical,,16350
+CLM-2016-1518,2016,Kevin Hall,717-555-9639,Main St Auto Body,Columbia Medical,Smith & Hale,24510
+CLM-2022-1403,2022,Tom Garcia,717-555-6819,Main St Auto Body,Penn State Health,Klein Injury Law,23348
+CLM-2023-1129,2023,Nina Lopez,717-555-5500,Ridge Auto Body,Lititz Medical,,27638
+CLM-2022-1315,2022,Luis Hall,717-555-3302,Elite Auto Body,Susquehanna Medical,,26659
+CLM-2019-1158,2019,Fatima Clark,717-555-6947,Keystone Auto Body,Lititz Medical,Barrett Law,13104
+CLM-2021-1017,2021,Mary Hall,717-555-6238,Prime Auto Body,Penn State Health,Smith & Hale,10647
+CLM-2020-1533,2020,Karen Lopez,717-555-4553,Prime Auto Body,Ephrata Medical,,21497
+CLM-2016-1067,2016,Sarah Nguyen,717-555-3770,Elite Auto Body,Columbia Medical,Klein Injury Law,28197
+CLM-2024-7013,2024,Kevin Brown,717-555-1445,Apex Collision Center,Harbor Pain and Spine,Jorge Moreno Esq,44501
+CLM-2021-1006,2021,David Garcia,717-555-6097,Keystone Auto Body,Conestoga Medical,Barrett Law,7437
+CLM-2017-1002,2017,Rosa Lopez,717-555-4545,Main St Auto Body,Penn State Health,,23861
+CLM-2022-1491,2022,Linda Brown,717-555-6826,Elite Auto Body,Lancaster Medical,Doyle Associates,20683
+CLM-2019-1070,2019,Fatima Lee,717-555-2503,Union Auto Body,Ephrata Medical,Klein Injury Law,19773
+CLM-2017-1332,2017,Mei Smith,717-555-1818,Union Auto Body,Millersville Medical,,13461
+CLM-2023-1426,2023,Nina Kim,717-555-4102,Liberty Auto Body,Lititz Medical,,10233
+CLM-2025-1153,2025,Omar Smith,717-555-5196,Elite Auto Body,Conestoga Medical,Doyle Associates,7557
+CLM-2020-1115,2020,Ivan Johnson,717-555-4616,Valley Auto Body,Lititz Medical,,24038
+CLM-2025-1571,2025,Fatima Wright,717-555-8129,Summit Auto Body,Susquehanna Medical,Patel & Wu,29361
+CLM-2016-1287,2016,Mary Lopez,717-555-6272,Hilltop Auto Body,Ephrata Medical,Barrett Law,25600
+CLM-2020-1148,2020,Robert Smith,717-555-6251,Prime Auto Body,Millersville Medical,Barrett Law,18388
+CLM-2021-1567,2021,Luis Clark,717-555-2678,Main St Auto Body,Lancaster Medical,Smith & Hale,24506
+CLM-2021-1380,2021,Mary Hall,717-555-8483,Valley Auto Body,Conestoga Medical,,20217
+CLM-2021-1457,2021,Nina Lopez,717-555-1557,Valley Auto Body,Lititz Medical,,12889
+CLM-2017-1277,2017,Ivan Lee,717-555-6312,Elite Auto Body,Columbia Medical,Smith & Hale,20633
+CLM-2017-1563,2017,Wei Hall,717-555-2288,Union Auto Body,Penn State Health,,27918
+CLM-2015-1264,2015,Michael Johnson,717-555-2880,Elite Auto Body,Susquehanna Medical,Doyle Associates,24958
+CLM-2015-1352,2015,Karen Kim,717-555-6564,Keystone Auto Body,Susquehanna Medical,Patel & Wu,14265
+CLM-2016-1353,2016,Mei Kim,717-555-7142,Summit Auto Body,Ephrata Medical,Klein Injury Law,17324
+CLM-2023-1096,2023,Ana Patel,717-555-7095,Union Auto Body,Millersville Medical,,25532
+CLM-2015-1451,2015,Kevin Nguyen,717-555-1037,Union Auto Body,Millersville Medical,,19258
+CLM-2019-1378,2019,Omar Nguyen,717-555-4226,Ridge Auto Body,Conestoga Medical,,4293
+CLM-2017-1222,2017,Nina Clark,717-555-5475,Ridge Auto Body,Columbia Medical,,23720
+CLM-2015-1319,2015,James Johnson,717-555-8549,Valley Auto Body,Lititz Medical,,10970
+CLM-2020-1038,2020,Mary Johnson,717-555-5871,Keystone Auto Body,Penn State Health,Doyle Associates,13552
+CLM-2018-1344,2018,Rosa Johnson,717-555-5150,Prime Auto Body,Penn State Health,,7345
+CLM-2017-1244,2017,Grace Nguyen,717-555-5304,Union Auto Body,York Medical,,18493
+CLM-2020-1456,2020,Nina Nguyen,717-555-3302,Elite Auto Body,York Medical,Smith & Hale,20045
+CLM-2021-1545,2021,Kevin Brown,717-555-5809,Valley Auto Body,Ephrata Medical,,13422
+CLM-2015-1033,2015,Omar Patel,717-555-3507,Ridge Auto Body,Ephrata Medical,Smith & Hale,16941
+CLM-2015-1242,2015,Ivan Garcia,717-555-4857,Penn Auto Body,Ephrata Medical,Doyle Associates,21795
+CLM-2017-1387,2017,Michael Lopez,717-555-7824,Liberty Auto Body,Millersville Medical,,14539
+CLM-2024-1449,2024,Luis Garcia,717-555-7176,Elite Auto Body,WellSpan,,19880
+CLM-2018-1278,2018,Kevin Patel,717-555-3438,Main St Auto Body,Conestoga Medical,,6365
+CLM-2022-7001,2022,Rosa Kim,717-555-0199,APEX COLLISION CENTER LLC,Riverside Spine & Rehab,Moreno Law Group,41692
+CLM-2022-1381,2022,Mei Kim,717-555-7794,Liberty Auto Body,Ephrata Medical,Doyle Associates,20706
+CLM-2018-1564,2018,Kevin Kim,717-555-6815,Union Auto Body,Penn State Health,Patel & Wu,4913
+CLM-2020-1269,2020,Fatima Patel,717-555-8641,Eastside Auto Body,Millersville Medical,Klein Injury Law,21198
+CLM-2024-1559,2024,Mary Kim,717-555-9849,Elite Auto Body,Ephrata Medical,,26498
+CLM-2018-1509,2018,Grace Johnson,717-555-8556,Penn Auto Body,Conestoga Medical,,2743
+CLM-2018-1036,2018,Robert Lopez,717-555-2717,Elite Auto Body,Columbia Medical,,10484
+CLM-2020-1511,2020,Michael Lopez,717-555-1155,Hilltop Auto Body,Ephrata Medical,Klein Injury Law,15647
+CLM-2024-1207,2024,Mary Nguyen,717-555-4753,Valley Auto Body,Susquehanna Medical,Doyle Associates,18609
+CLM-2016-1408,2016,Ana Johnson,717-555-1104,Prime Auto Body,Penn State Health,Smith & Hale,24967
+CLM-2017-1090,2017,Karen Clark,717-555-7953,Summit Auto Body,Conestoga Medical,Doyle Associates,12929
+CLM-2015-1385,2015,Linda Smith,717-555-1915,Liberty Auto Body,Ephrata Medical,Doyle Associates,20970
+CLM-2022-1348,2022,Wei Brown,717-555-5150,Ridge Auto Body,Ephrata Medical,Doyle Associates,16483
+CLM-2017-1574,2017,Rosa Smith,717-555-4509,Hilltop Auto Body,Conestoga Medical,Smith & Hale,7795
+CLM-2025-1263,2025,Robert Clark,717-555-9237,Hilltop Auto Body,York Medical,Patel & Wu,19695
+CLM-2019-1191,2019,Michael Patel,717-555-6610,Keystone Auto Body,Columbia Medical,Patel & Wu,18830
+CLM-2025-1252,2025,James Kim,717-555-5836,Prime Auto Body,Ephrata Medical,Doyle Associates,3029
+CLM-2018-1421,2018,Fatima Johnson,717-555-9198,Main St Auto Body,WellSpan,Doyle Associates,7104
+CLM-2025-1505,2025,Rosa Clark,717-555-7087,Elite Auto Body,Susquehanna Medical,Klein Injury Law,15482
+CLM-2016-1474,2016,Mary Brown,717-555-6267,Main St Auto Body,Lancaster Medical,Doyle Associates,11817
+CLM-2024-1438,2024,Ivan Smith,717-555-7461,Liberty Auto Body,Columbia Medical,Doyle Associates,17970
+CLM-2016-1529,2016,Mary Wright,717-555-1081,Eastside Auto Body,Columbia Medical,,22476
+CLM-2016-1386,2016,Mary Kim,717-555-9808,Penn Auto Body,Columbia Medical,,18046
+CLM-2020-1093,2020,Nina Clark,717-555-4818,Union Auto Body,Conestoga Medical,,23618
+CLM-2021-1039,2021,Rosa Lee,717-555-3582,Hilltop Auto Body,Penn State Health,Barrett Law,2530
+CLM-2023-1217,2023,Rosa Kim,717-555-2134,Union Auto Body,York Medical,,15413
+CLM-2018-1146,2018,Wei Patel,717-555-4051,Penn Auto Body,WellSpan,,25134
+CLM-2015-1011,2015,Tom Smith,717-555-4542,Summit Auto Body,York Medical,Patel & Wu,16034
+CLM-2020-1236,2020,Omar Brown,717-555-6049,Summit Auto Body,Columbia Medical,Doyle Associates,15264
+CLM-2022-1524,2022,Karen Wright,717-555-3571,Ridge Auto Body,York Medical,Klein Injury Law,25168
+CLM-2019-1543,2019,Fatima Patel,717-555-2224,Keystone Auto Body,Millersville Medical,Klein Injury Law,25006
+CLM-2025-1307,2025,Michael Garcia,717-555-4065,Eastside Auto Body,Lancaster Medical,Barrett Law,29878
+CLM-2019-1114,2019,Mary Johnson,717-555-7291,Valley Auto Body,Columbia Medical,Klein Injury Law,12169
+CLM-2021-1226,2021,Rosa Wright,717-555-2705,Summit Auto Body,Lancaster Medical,,27084
+CLM-2015-1561,2015,Robert Brown,717-555-8519,Liberty Auto Body,Ephrata Medical,Barrett Law,3098
+CLM-2016-1210,2016,Linda Lee,717-555-6454,Hilltop Auto Body,Conestoga Medical,,13313
+CLM-2019-1257,2019,Sarah Nguyen,717-555-3977,Union Auto Body,York Medical,,26437
+CLM-2019-1246,2019,Ana Brown,717-555-2245,Valley Auto Body,Lititz Medical,Smith & Hale,24950
+CLM-2023-1173,2023,Tom Johnson,717-555-9304,Eastside Auto Body,Lancaster Medical,,28912
+CLM-2021-1248,2021,Robert Johnson,717-555-9292,Liberty Auto Body,York Medical,Doyle Associates,11481
+CLM-2019-1092,2019,Ivan Clark,717-555-2477,Prime Auto Body,York Medical,Doyle Associates,18685
+CLM-2023-1195,2023,James Lopez,717-555-5670,Liberty Auto Body,Columbia Medical,,28296
+CLM-2017-1442,2017,Fatima Patel,717-555-7712,Prime Auto Body,Ephrata Medical,Doyle Associates,29769
+CLM-2021-1369,2021,Fatima Patel,717-555-2915,Ridge Auto Body,Lititz Medical,Smith & Hale,24865
+CLM-2016-1089,2016,Kevin Patel,717-555-9234,Prime Auto Body,Susquehanna Medical,Barrett Law,5363
+CLM-2021-1578,2021,Omar Nguyen,717-555-9010,Liberty Auto Body,WellSpan,Barrett Law,27504
+CLM-2016-1419,2016,Mei Lopez,717-555-6678,Eastside Auto Body,Ephrata Medical,Barrett Law,5842
+CLM-2021-1292,2021,Rosa Johnson,717-555-5145,Eastside Auto Body,Millersville Medical,Smith & Hale,9153
+CLM-2021-1424,2021,Tom Hall,717-555-1822,Penn Auto Body,Ephrata Medical,Patel & Wu,25410
+CLM-2016-1232,2016,Kevin Patel,717-555-4312,Eastside Auto Body,WellSpan,Barrett Law,7057
+CLM-2016-1254,2016,Michael Lee,717-555-3765,Main St Auto Body,York Medical,Barrett Law,29716
+CLM-2022-1029,2022,Luis Patel,717-555-9470,Union Auto Body,Conestoga Medical,Barrett Law,29544
+CLM-2025-1054,2025,Sarah Brown,717-555-5856,Valley Auto Body,Lititz Medical,Patel & Wu,10041
+CLM-2018-1014,2018,Grace Hall,717-555-3788,Main St Auto Body,WellSpan,Barrett Law,28480
+CLM-2016-1573,2016,David Brown,717-555-2646,Hilltop Auto Body,Columbia Medical,Doyle Associates,19389
+CLM-2025-1582,2025,David Hall,717-555-3829,Penn Auto Body,Penn State Health,Klein Injury Law,5097
+CLM-2025-1164,2025,Nina Wright,717-555-9615,Hilltop Auto Body,Lititz Medical,Klein Injury Law,4768
+CLM-2019-1334,2019,Fatima Wright,717-555-8849,Liberty Auto Body,Susquehanna Medical,Smith & Hale,9141
+CLM-2025-1439,2025,Karen Johnson,717-555-3969,Union Auto Body,Penn State Health,Patel & Wu,22595
+CLM-2015-1231,2015,Tom Hall,717-555-8382,Valley Auto Body,Lititz Medical,Smith & Hale,14352
+CLM-2018-1531,2018,Rosa Smith,717-555-4556,Penn Auto Body,WellSpan,,12322
+CLM-2018-1256,2018,Michael Kim,717-555-9041,Hilltop Auto Body,Ephrata Medical,Smith & Hale,13806
+CLM-2022-1183,2022,David Lopez,717-555-2053,Union Auto Body,Penn State Health,Klein Injury Law,17972
+CLM-2019-1268,2019,Rosa Lopez,717-555-8049,Keystone Auto Body,Lancaster Medical,Barrett Law,28080
+CLM-2019-1125,2019,Tom Lee,717-555-3660,Summit Auto Body,Conestoga Medical,,26503
+CLM-2021-1281,2021,Mary Garcia,717-555-7932,Summit Auto Body,York Medical,,20929
+CLM-2017-1266,2017,Mary Lopez,717-555-6032,Prime Auto Body,Ephrata Medical,,8806
+CLM-2024-1537,2024,Kevin Patel,717-555-4854,Main St Auto Body,Penn State Health,Smith & Hale,21904
+CLM-2016-1485,2016,Michael Kim,717-555-5408,Prime Auto Body,Lititz Medical,Smith & Hale,21874
+CLM-2016-1397,2016,Wei Garcia,717-555-9817,Keystone Auto Body,Lancaster Medical,,21752
+CLM-2019-1389,2019,Karen Hall,717-555-1350,Elite Auto Body,York Medical,,5424
+CLM-2019-1323,2019,Sarah Lopez,717-555-1802,Prime Auto Body,Columbia Medical,Patel & Wu,28610
+CLM-2015-1528,2015,Linda Brown,717-555-6146,Hilltop Auto Body,Penn State Health,Doyle Associates,5558
+CLM-2017-1321,2017,Ivan Smith,717-555-1068,Ridge Auto Body,Ephrata Medical,Doyle Associates,20685
+CLM-2015-1088,2015,Kevin Garcia,717-555-6361,Summit Auto Body,Susquehanna Medical,,8449
+CLM-2018-1575,2018,Robert Johnson,717-555-2431,Hilltop Auto Body,WellSpan,Doyle Associates,26731
+CLM-2019-1532,2019,James Wright,717-555-3344,Main St Auto Body,Susquehanna Medical,,23837
+CLM-2019-1312,2019,Ivan Kim,717-555-9095,Liberty Auto Body,Lancaster Medical,Barrett Law,2830
+CLM-2023-1228,2023,Ivan Garcia,717-555-6683,Union Auto Body,Lancaster Medical,,17069
+CLM-2018-1135,2018,Grace Lee,717-555-3585,Summit Auto Body,WellSpan,,21426
+CLM-2024-1251,2024,Ivan Nguyen,717-555-9247,Main St Auto Body,Lancaster Medical,Patel & Wu,29337
+CLM-2016-1023,2016,Michael Wright,717-555-6974,Main St Auto Body,Millersville Medical,Doyle Associates,13513
+CLM-2020-1247,2020,Ana Smith,717-555-4150,Elite Auto Body,York Medical,Klein Injury Law,3633
+CLM-2021-1446,2021,Linda Lee,717-555-2818,Summit Auto Body,Ephrata Medical,Patel & Wu,25950
+CLM-2024-1218,2024,Ivan Wright,717-555-7880,Keystone Auto Body,WellSpan,Barrett Law,5549
+CLM-2021-1490,2021,Ivan Lee,717-555-8203,Main St Auto Body,Columbia Medical,Klein Injury Law,4598
+CLM-2019-1290,2019,Wei Smith,717-555-5747,Main St Auto Body,Penn State Health,Doyle Associates,3760
+CLM-2018-1542,2018,Ana Wright,717-555-8288,Eastside Auto Body,Millersville Medical,,14846
+CLM-2015-1418,2015,Fatima Smith,717-555-9654,Summit Auto Body,WellSpan,Smith & Hale,3928
+CLM-2022-1513,2022,Mei Nguyen,717-555-1191,Keystone Auto Body,Lancaster Medical,,29922
+CLM-2024-1284,2024,Robert Nguyen,717-555-6661,Ridge Auto Body,Penn State Health,,6429
+CLM-2015-1099,2015,Sarah Lopez,717-555-5551,Hilltop Auto Body,York Medical,Patel & Wu,24395
+CLM-2017-1233,2017,Linda Lopez,717-555-7866,Eastside Auto Body,Columbia Medical,Barrett Law,16970
+CLM-2024-1526,2024,Nina Lee,717-555-4947,Main St Auto Body,Penn State Health,Smith & Hale,2178
+CLM-2024-1053,2024,Wei Brown,717-555-1088,Union Auto Body,Conestoga Medical,Barrett Law,21089
+CLM-2015-1539,2015,Robert Nguyen,717-555-9358,Hilltop Auto Body,Millersville Medical,,8717
+CLM-2023-1481,2023,James Brown,717-555-1678,Elite Auto Body,Ephrata Medical,Barrett Law,29246
+CLM-2016-1034,2016,Kevin Garcia,717-555-1645,Elite Auto Body,Millersville Medical,Smith & Hale,21566
+CLM-2022-1161,2022,Michael Wright,717-555-7129,Penn Auto Body,Ephrata Medical,,14710
+CLM-2025-1450,2025,Luis Smith,717-555-1214,Eastside Auto Body,Lititz Medical,,13090
+CLM-2021-1556,2021,Omar Patel,717-555-5053,Union Auto Body,Conestoga Medical,Klein Injury Law,11156
+CLM-2017-1530,2017,Linda Johnson,717-555-2970,Liberty Auto Body,Ephrata Medical,Barrett Law,8776
+CLM-2019-1554,2019,Nina Kim,717-555-8651,Elite Auto Body,Millersville Medical,Doyle Associates,11169
+CLM-2024-1240,2024,Grace Nguyen,717-555-1161,Summit Auto Body,Conestoga Medical,,29008
+CLM-2017-1145,2017,Karen Kim,717-555-1548,Summit Auto Body,Millersville Medical,,18240
+CLM-2021-1116,2021,Rosa Garcia,717-555-3693,Prime Auto Body,Columbia Medical,Klein Injury Law,28794
+CLM-2025-1538,2025,Sarah Smith,717-555-1393,Union Auto Body,Lancaster Medical,Barrett Law,7920
+CLM-2019-1147,2019,Karen Nguyen,717-555-4911,Eastside Auto Body,Lancaster Medical,,26671
+CLM-2017-1431,2017,Wei Clark,717-555-4705,Elite Auto Body,Lancaster Medical,Patel & Wu,23271
+CLM-2025-1527,2025,Wei Garcia,717-555-2550,Liberty Auto Body,Lancaster Medical,Patel & Wu,14194
+CLM-2025-7009,2025,Fatima Nguyen,717-555-5518,Apex Collision Center,Riverside Spine & Rehab,Moreno Law Group,53643
+CLM-2015-1066,2015,Michael Garcia,717-555-4453,Ridge Auto Body,Lancaster Medical,,17858
+CLM-2020-1445,2020,Luis Smith,717-555-2996,Hilltop Auto Body,Penn State Health,,13069
+CLM-2021-1468,2021,Luis Brown,717-555-5289,Valley Auto Body,Penn State Health,Patel & Wu,24835
+CLM-2020-1104,2020,Michael Hall,717-555-3189,Eastside Auto Body,WellSpan,,10591
+CLM-2017-1024,2017,Luis Wright,717-555-8596,Eastside Auto Body,Lititz Medical,Smith & Hale,16878
+CLM-2018-1388,2018,Mei Kim,717-555-8669,Prime Auto Body,Conestoga Medical,Klein Injury Law,10265
+CLM-2015-1341,2015,Grace Patel,717-555-7316,Ridge Auto Body,Ephrata Medical,,8512
+CLM-2019-1048,2019,Wei Lee,717-555-9525,Liberty Auto Body,York Medical,Patel & Wu,10495
+CLM-2019-1565,2019,Karen Kim,717-555-1633,Elite Auto Body,York Medical,Klein Injury Law,2827
+CLM-2015-1209,2015,Mary Smith,717-555-9781,Prime Auto Body,York Medical,Smith & Hale,26934
+CLM-2025-1472,2025,Luis Lopez,717-555-1231,Eastside Auto Body,Lancaster Medical,,19300
+CLM-2025-1406,2025,Ivan Patel,717-555-7124,Eastside Auto Body,Ephrata Medical,Doyle Associates,19280
+CLM-2022-1359,2022,Mei Brown,717-555-8133,Elite Auto Body,WellSpan,Klein Injury Law,24898
+CLM-2020-1258,2020,Sarah Hall,717-555-3591,Hilltop Auto Body,Lititz Medical,Barrett Law,15506
+CLM-2022-1062,2022,Grace Patel,717-555-4959,Summit Auto Body,Lititz Medical,,20070
+CLM-2019-1444,2019,Luis Johnson,717-555-8865,Main St Auto Body,Lititz Medical,Doyle Associates,22139
+CLM-2024-1262,2024,David Wright,717-555-8762,Penn Auto Body,Lancaster Medical,,3350
+CLM-2025-1109,2025,James Hall,717-555-7638,Summit Auto Body,Millersville Medical,,20822
+CLM-2020-1016,2020,Luis Lopez,717-555-3796,Penn Auto Body,Columbia Medical,,6060
+CLM-2022-1535,2022,Ivan Smith,717-555-8488,Eastside Auto Body,York Medical,,22166
+CLM-2015-1110,2015,Fatima Brown,717-555-6969,Penn Auto Body,Conestoga Medical,Doyle Associates,10028
+CLM-2020-1566,2020,Luis Patel,717-555-6231,Penn Auto Body,Penn State Health,Doyle Associates,10073
+CLM-2018-1520,2018,Fatima Brown,717-555-6386,Penn Auto Body,York Medical,Smith & Hale,16181
+CLM-2018-1058,2018,Luis Brown,717-555-9190,Ridge Auto Body,WellSpan,Doyle Associates,8255
+CLM-2018-1069,2018,Mei Patel,717-555-3148,Ridge Auto Body,York Medical,Doyle Associates,7395
+CLM-2022-1084,2022,Wei Wright,717-555-9572,Elite Auto Body,Ephrata Medical,,17189
+CLM-2020-1577,2020,James Clark,717-555-2421,Union Auto Body,Ephrata Medical,Smith & Hale,14960
+CLM-2024-1141,2024,Nina Garcia,717-555-1264,Elite Auto Body,Ephrata Medical,Patel & Wu,25786
+CLM-2021-1314,2021,David Garcia,717-555-9061,Eastside Auto Body,Susquehanna Medical,Patel & Wu,14511
+CLM-2017-1255,2017,Ivan Smith,717-555-9779,Union Auto Body,Conestoga Medical,Klein Injury Law,20082
+CLM-2022-1579,2022,Ivan Clark,717-555-8085,Union Auto Body,Lititz Medical,,12069
+CLM-2021-1028,2021,Wei Brown,717-555-7857,Elite Auto Body,Millersville Medical,,21956
+CLM-2018-1245,2018,Fatima Clark,717-555-6215,Prime Auto Body,Susquehanna Medical,,13418
+CLM-2024-1086,2024,Luis Clark,717-555-9850,Penn Auto Body,WellSpan,,25081
+CLM-2019-1499,2019,Kevin Nguyen,717-555-5323,Elite Auto Body,Ephrata Medical,Barrett Law,29019
+CLM-2021-1215,2021,Ana Johnson,717-555-8737,Hilltop Auto Body,Conestoga Medical,Patel & Wu,4405
+CLM-2018-1168,2018,Omar Wright,717-555-2807,Main St Auto Body,Conestoga Medical,Patel & Wu,2690
+CLM-2022-1502,2022,Kevin Garcia,717-555-1205,Summit Auto Body,Susquehanna Medical,Patel & Wu,29399
+CLM-2023-1404,2023,Michael Garcia,717-555-2537,Hilltop Auto Body,Penn State Health,,29211
+CLM-2025-1021,2025,Nina Brown,717-555-9363,Liberty Auto Body,Conestoga Medical,Patel & Wu,26458
+CLM-2018-1553,2018,Mary Smith,717-555-3505,Main St Auto Body,Lititz Medical,,23702
+CLM-2021-1138,2021,David Brown,717-555-9290,Prime Auto Body,Lancaster Medical,Barrett Law,6999
+CLM-2016-1188,2016,Ana Smith,717-555-9110,Prime Auto Body,Susquehanna Medical,Smith & Hale,27680
+CLM-2015-1187,2015,Luis Garcia,717-555-5937,Valley Auto Body,Ephrata Medical,Smith & Hale,29645
+CLM-2016-1276,2016,Fatima Lee,717-555-8817,Elite Auto Body,Lancaster Medical,Barrett Law,6713
+CLM-2019-1433,2019,Ivan Hall,717-555-1951,Ridge Auto Body,Penn State Health,,9810
+CLM-2023-1503,2023,Mei Brown,717-555-8307,Ridge Auto Body,Lititz Medical,,27418
+CLM-2022-1249,2022,Mei Wright,717-555-4863,Union Auto Body,Penn State Health,Klein Injury Law,20051
+CLM-2018-1377,2018,Tom Clark,717-555-3371,Penn Auto Body,Millersville Medical,Patel & Wu,7996
+CLM-2021-1534,2021,Sarah Wright,717-555-7687,Eastside Auto Body,WellSpan,,8691
+CLM-2018-1333,2018,Michael Garcia,717-555-7048,Liberty Auto Body,Penn State Health,Doyle Associates,3494
+CLM-2020-1071,2020,Kevin Nguyen,717-555-7136,Ridge Auto Body,Millersville Medical,Patel & Wu,23804
+CLM-2024-1229,2024,Ana Patel,717-555-8438,Prime Auto Body,Millersville Medical,,20283
+CLM-2022-1392,2022,Robert Johnson,717-555-3189,Elite Auto Body,Ephrata Medical,Smith & Hale,14418
+CLM-2022-1238,2022,Tom Clark,717-555-3308,Liberty Auto Body,Lititz Medical,,18195
+CLM-2024-1097,2024,Robert Hall,717-555-1184,Hilltop Auto Body,Lititz Medical,Doyle Associates,11944
+CLM-2017-1519,2017,Ivan Nguyen,717-555-2771,Liberty Auto Body,Millersville Medical,Patel & Wu,11356
+CLM-2021-1413,2021,Tom Patel,717-555-3958,Elite Auto Body,Millersville Medical,Doyle Associates,9721
+CLM-2022-1040,2022,David Smith,717-555-8045,Prime Auto Body,Millersville Medical,,12630
+CLM-2020-1478,2020,Fatima Nguyen,717-555-7765,Penn Auto Body,Conestoga Medical,Barrett Law,8799
+CLM-2019-1356,2019,Mei Brown,717-555-2538,Prime Auto Body,York Medical,Klein Injury Law,5011
+CLM-2016-1507,2016,Tom Brown,717-555-9700,Eastside Auto Body,Penn State Health,Klein Injury Law,9751
+CLM-2024-1328,2024,Rosa Lopez,717-555-7996,Union Auto Body,Lititz Medical,,20992
+CLM-2017-1156,2017,Robert Clark,717-555-4622,Prime Auto Body,Columbia Medical,,20202
+CLM-2019-1367,2019,Robert Garcia,717-555-6367,Union Auto Body,Ephrata Medical,,10679
+CLM-2017-1035,2017,Luis Kim,717-555-3475,Prime Auto Body,Ephrata Medical,Patel & Wu,14821
+CLM-2019-1422,2019,David Hall,717-555-7281,Union Auto Body,York Medical,,8237
+CLM-2020-1192,2020,Fatima Lee,717-555-4284,Prime Auto Body,WellSpan,Patel & Wu,9053
+CLM-2025-1461,2025,Michael Garcia,717-555-6859,Hilltop Auto Body,Lititz Medical,Smith & Hale,8007
+CLM-2020-1027,2020,David Hall,717-555-3746,Elite Auto Body,Susquehanna Medical,,13535
+CLM-2015-1220,2015,Mei Patel,717-555-3574,Main St Auto Body,Susquehanna Medical,Patel & Wu,13309
+CLM-2022-1414,2022,Grace Lee,717-555-7120,Ridge Auto Body,Ephrata Medical,Smith & Hale,15666
+CLM-2015-1077,2015,Omar Wright,717-555-6677,Hilltop Auto Body,Susquehanna Medical,Klein Injury Law,27157

@@ -1,0 +1,1347 @@
+{
+ "claim": "CLM-2026-0915",
+ "spec": {
+  "claim": "CLM-2026-0915",
+  "claimant": "Robert Haines",
+  "sex": "M",
+  "age": "52",
+  "dob": "07/03/1974",
+  "insured": "Susan Patel",
+  "policy": "PA-AUTO-402219",
+  "state": "PA",
+  "dol": "2026-02-21",
+  "region": "lumbar",
+  "secondary": "None",
+  "location": "I-83 northbound near Exit 41, York, PA",
+  "mechanism": "struck broadside when the insured failed to yield",
+  "attorney": "Moreno Law Group",
+  "atty_name": "Jorge Moreno, Esq.",
+  "limit": "250000",
+  "demand": "250000",
+  "days": "45",
+  "received": "2026-11-16",
+  "job": "electrician",
+  "weekly": "1610.0",
+  "weeks": "22",
+  "surgery": "True",
+  "siu": "True",
+  "prior_year": "2021"
+ },
+ "documents": [
+  {
+   "document": "First notice of loss",
+   "kind": "paper",
+   "first_page": 1,
+   "last_page": 1
+  },
+  {
+   "document": "Police crash report",
+   "kind": "paper",
+   "first_page": 2,
+   "last_page": 2,
+   "officer": "Ofc. L. Brandt #2231",
+   "witness": "Omar Haddad"
+  },
+  {
+   "document": "Recorded statement",
+   "kind": "paper",
+   "first_page": 3,
+   "last_page": 3
+  },
+  {
+   "document": "Emergency Department Report (Closed Head Injury)",
+   "kind": "er",
+   "first_page": 4,
+   "last_page": 5,
+   "sample": "Closed Head Injury",
+   "specialty": "Emergency Room Reports",
+   "date": "2026-02-21",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Status post motor vehicle accident."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 52-year-old white male who is status post a high-speed motor vehicle accident in which he was ejected from the vehicle.  He denies loss of consciousness, although the EMT people report that he did have loss of consciousness.  The patient was stable en route.  Upon arrival, he complained of headache."
+    ],
+    [
+     "Past Medical History",
+     "Medical:  None.  Surgical:  None."
+    ],
+    [
+     "Cardiac",
+     "No history.  PULMONARY:  Some morning cough.  (Patient is a smoker.)"
+    ],
+    [
+     "Medications",
+     "None."
+    ],
+    [
+     "Allergies",
+     "ALLERGIC TO PENICILLIN, CAUSES SKIN RASH."
+    ],
+    [
+     "Physical Examination",
+     "VITAL SIGNS:  Blood pressure 120/80, pulse 82, respirations 20, temperature 36.8\u00b0."
+    ],
+    [
+     "Heent",
+     "Contusion over right occipital area.  Tympanic membranes benign."
+    ],
+    [
+     "Neck",
+     "Nontender."
+    ],
+    [
+     "Chest",
+     "Atraumatic, nontender."
+    ],
+    [
+     "Lungs",
+     "Clear to auscultation and percussion."
+    ],
+    [
+     "Abdomen",
+     "Flat, soft, and nontender."
+    ],
+    [
+     "Back",
+     "Atraumatic, nontender."
+    ],
+    [
+     "Pelvis",
+     "Stable"
+    ],
+    [
+     "Extremities",
+     "Contusion over right forearm.  No bone deformity or crepitus."
+    ],
+    [
+     "Rectal",
+     "Normal sphincter tone; guaiac negative."
+    ],
+    [
+     "Neurologic",
+     "Glasgow coma scale 15.  Pupils equal, round, reactive to light.  Patient moves all 4 extremities without focal deficit."
+    ],
+    [
+     "Laboratory Data",
+     "Serial hematocrits 42.4, and 40.4.  White blood count 6.3.  Ethanol:  None.  Amylase 66.  Urinalysis normal.  PT 12.6, PTT 29.  Chem-7 panel within normal limits. X-rays of cervical spine and lumbosacral spine within normal limits.  X-rays of pelvis and chest within normal limits."
+    ],
+    [
+     "Assessment",
+     "1.  Closed head injury. 2.  Rule out intra-abdominal injury."
+    ],
+    [
+     "Plan",
+     "The patient will be admitted to the trauma surgery service for continued evaluation and treatment for closed head injury as well as possible intra-abdominal injury."
+    ]
+   ]
+  },
+  {
+   "document": "History And Physical Consultation (Discharge Summary - Multiple Trauma)",
+   "kind": "consult",
+   "first_page": 6,
+   "last_page": 7,
+   "sample": "Discharge Summary - Multiple Trauma",
+   "specialty": "General Medicine",
+   "date": "2026-03-02",
+   "faxed": false,
+   "sections": [
+    [
+     "Admitting Diagnosis",
+     "Aftercare of multiple trauma from an motor vehicle accident."
+    ],
+    [
+     "Discharge Diagnoses",
+     "1.  Aftercare following surgery for injury and trauma. 2.  Decubitus ulcer, lower back. 3.  Alcohol induced persisting dementia. 4.  Anemia. 5.  Hypokalemia. 6.  Aftercare healing traumatic fracture of the lower arm. 7.  Alcohol abuse, not otherwise specified. 8.  Aftercare healing traumatic lower leg fracture. 9.  Open wound of the scalp. 10.  Cervical disk displacement with myelopathy. 11.  Epis"
+    ],
+    [
+     "Principal Procedures",
+     "None."
+    ],
+    [
+     "History Of Present Illness",
+     "As per Dr. X without any changes or corrections."
+    ],
+    [
+     "Hospital Course",
+     "This is a 52-year-old male, who is initially transferred from Medical Center after treatment for multiple fractures after a motor vehicle accident.  He had a left tibial plateau fracture, right forearm fracture with ORIF, head laceration, and initially some symptoms of head injury.  When he was initially transferred to HealthSouth, he was status post ORIF for his right forearm.  He had a brace pla"
+    ],
+    [
+     "Medications",
+     "On discharge included:1.  Calcium with vitamin D 1 tablet twice a day. 2.  Ferrous sulfate 325 mg t.i.d. 3.  Multivitamin 1 daily. 4.  He was on nicotine patch 21 mg per 24 hour. 5.  He was on Seroquel 25 mg at bedtime. 6.  He was on Xenaderm for his sacral pressure ulcer. 7.  He was on Vicodin p.r.n. for pain. 8.  Ativan 1 mg b.i.d. for anxiety and otherwise he is doing quite well. The patient wa"
+    ]
+   ]
+  },
+  {
+   "document": "Radiology Report (CT Lumbar Spine)",
+   "kind": "xray",
+   "first_page": 8,
+   "last_page": 9,
+   "sample": "CT Lumbar Spine",
+   "specialty": "Radiology",
+   "date": "2026-03-08",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "Noncontrast CT scan of the lumbar spine"
+    ],
+    [
+     "Reason For Exam",
+     "Left lower extremity muscle spasm."
+    ],
+    [
+     "Comparisons",
+     "None."
+    ],
+    [
+     "Findings",
+     "Transaxial thin slice CT images of the lumbar spine were obtained with sagittal and coronal reconstructions on emergency basis, as requested. No abnormal paraspinal masses are identified. There are sclerotic changes with anterior effusion of the sacroiliac joints bilaterally. There is marked intervertebral disk space narrowing at the L5-S1 level with intervertebral disk vacuum phenomenon and advan"
+    ],
+    [
+     "Conclusions",
+     "1. Advanced degenerative disk disease at the L5-S1 level. 2. Probable chronic asymmetric herniated disk protrusion with peripheral calcification at the L5-S1 level, laterally in the left paracentral region extending into the lateral recess causing lateral recess stenosis. 3. Mild bilateral neural foraminal stenosis at the L5-S1 level. 4. Posterior disk bulging at the L2-3, L3-4, and L4-5 levels wi"
+    ]
+   ]
+  },
+  {
+   "document": "Radiology Report (CT of Lumbar Spine w/o Contrast)",
+   "kind": "xray",
+   "first_page": 10,
+   "last_page": 10,
+   "sample": "CT of Lumbar Spine w/o Contrast",
+   "specialty": "Radiology",
+   "date": "2026-03-22",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "Lumbar spine CT without contrast."
+    ],
+    [
+     "History",
+     "Back pain after a fall."
+    ],
+    [
+     "Technique",
+     "Noncontrast axial images were acquired through the lumbar spine. Coronal and sagittal reconstruction views were also obtained."
+    ],
+    [
+     "Findings",
+     "There is no evidence for acute fracture or subluxation.  There is no spondylolysis or spondylolisthesis.  The central canal and neuroforamen are grossly patent at all levels.  There are no abnormal paraspinal masses. There is no wedge/compression deformity.  There is intervertebral disk space narrowing to a mild degree at L2-3 and L4-5. Soft tissue windows demonstrate atherosclerotic calcification"
+    ],
+    [
+     "Impression",
+     "1.  No evidence for acute fracture or subluxation. 2.  Mild degenerative changes. 3.  Probable left simple renal cyst."
+    ]
+   ]
+  },
+  {
+   "document": "Mri Report (MRI of Lumbar Spine w/o Contrast)",
+   "kind": "mri",
+   "first_page": 11,
+   "last_page": 11,
+   "sample": "MRI of Lumbar Spine w/o Contrast",
+   "specialty": "Radiology",
+   "date": "2026-04-02",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "MRI of lumbar spine without contrast."
+    ],
+    [
+     "History",
+     "A 52-year-old female with chronic back pain."
+    ],
+    [
+     "Technique",
+     "Noncontrast axial and sagittal images were acquired through the lumbar spine in varying degrees of fat and water weighting."
+    ],
+    [
+     "Findings",
+     "The visualized cord is normal in signal intensity and morphology with conus terminating in proper position.  Visualized osseous structures are normal in marrow signal intensity and morphology without evidence for fracture/contusion, compression deformity, or marrow replacement process.  There are no paraspinal masses. Disc heights, signal, and vertebral body heights are maintained throughout the l"
+    ],
+    [
+     "Impression",
+     "No acute disease in the lumbar spine."
+    ]
+   ]
+  },
+  {
+   "document": "Mri Report (Normal L-Spine MRI)",
+   "kind": "mri",
+   "first_page": 12,
+   "last_page": 12,
+   "sample": "Normal L-Spine MRI",
+   "specialty": "Radiology",
+   "date": "2026-04-10",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "Unremarkable except for mild distal vibratory sensation loss in the toes (R>L). LAB: CBC, Gen Screen, TSH, FT4, SPE, ANA were all WNL. MRI L-SPINE: Normal."
+    ],
+    [
+     "Course",
+     "Normal exam and diminished symptoms at following visit 04/10/2026."
+    ]
+   ]
+  },
+  {
+   "document": "Orthopedic Consultation (Lower back pain)",
+   "kind": "ortho",
+   "first_page": 13,
+   "last_page": 14,
+   "sample": "Lower back pain",
+   "specialty": "Orthopedic",
+   "date": "2026-04-23",
+   "faxed": false,
+   "sections": [
+    [
+     "History Of Present Illness",
+     "Patient is a 52-year-old white male complaining of continued lower back pain.  Patient has a history of chronic back pain, dating back to an accident that he states he suffered two years ago.  He states he helped a friend unload a motorcycle from a vehicle two-and-a-half days ago, after which he \"felt it\" in his lower back.  The following day (two days ago), he states he rode to Massachusetts and "
+    ],
+    [
+     "Medications",
+     "In addition to the aforementioned medications, he is on Cymbalta, pantoprazole, and a multivitamin."
+    ],
+    [
+     "Allergies",
+     "HE IS ALLERGIC TO RELAFEN (ITCHING)."
+    ],
+    [
+     "Social History",
+     "The patient is married and lives with his wife. Nursing notes were reviewed with which I agree. PHYSICAL EXAMINATION"
+    ],
+    [
+     "Vital Signs",
+     "Pulse is elevated at 105.  Temp and other vitals signs are all within normal limits."
+    ],
+    [
+     "General",
+     "Patient is a middle-aged white male who is sitting on the stretcher in no acute distress."
+    ],
+    [
+     "Back",
+     "Exam of the back shows some generalized tenderness on palpation of the musculature surrounding the lumbar spine, more so on the right than on the left.  There is a well-healed upper lumbar incision from his previous L1-L2 fusion.  There is no erythema, ecchymosis, or soft-tissue swelling.  Mobility is generally very good without obvious signs of discomfort."
+    ],
+    [
+     "Heart",
+     "Regular rate and rhythm without murmurs, rubs, or gallops."
+    ],
+    [
+     "Lungs",
+     "Clear without rales, rhonchi, or wheezes."
+    ],
+    [
+     "Musculoskeletal",
+     "With the patient supine, there is some discomfort in the lower back with bent-knee flexion of both hips as well as with straight leg abduction of the left leg.  There is some mild discomfort on internal and external rotation of the hips as well.  DTRs are 1+ at the knees and trace at the ankles. I explained to the patient that he is suffering from a chronic condition and as his PCP has made it cle"
+    ],
+    [
+     "Plan",
+     "At this point in time, I felt that it was safe for the patient to transition to heat to his back which he may use as often as possible.  Rx for Voltaren 75 mg tabs, dispensed 20, sig. one p.o. q.12h. for pain instead of Celebrex.  He may continue with his other medications as directed but not the methadone or Darvocet.  I did urge him to reschedule his pain clinic appointment as he was urged to do"
+    ]
+   ]
+  },
+  {
+   "document": "Physical therapy daily note 1",
+   "kind": "pt",
+   "first_page": 15,
+   "last_page": 15,
+   "date": "2026-04-26"
+  },
+  {
+   "document": "Physical therapy daily note 2",
+   "kind": "pt",
+   "first_page": 16,
+   "last_page": 16,
+   "date": "2026-04-30"
+  },
+  {
+   "document": "Physical therapy daily note 3",
+   "kind": "pt",
+   "first_page": 17,
+   "last_page": 17,
+   "date": "2026-05-02"
+  },
+  {
+   "document": "Physical therapy daily note 4",
+   "kind": "pt",
+   "first_page": 18,
+   "last_page": 18,
+   "date": "2026-05-05"
+  },
+  {
+   "document": "Physical therapy daily note 5",
+   "kind": "pt",
+   "first_page": 19,
+   "last_page": 19,
+   "date": "2026-05-09"
+  },
+  {
+   "document": "Physical therapy daily note 6",
+   "kind": "pt",
+   "first_page": 20,
+   "last_page": 20,
+   "date": "2026-05-11"
+  },
+  {
+   "document": "Physical therapy daily note 7",
+   "kind": "pt",
+   "first_page": 21,
+   "last_page": 21,
+   "date": "2026-05-16"
+  },
+  {
+   "document": "Physical therapy daily note 8",
+   "kind": "pt",
+   "first_page": 22,
+   "last_page": 22,
+   "date": "2026-05-21"
+  },
+  {
+   "document": "Physical therapy daily note 9",
+   "kind": "pt",
+   "first_page": 23,
+   "last_page": 23,
+   "date": "2026-05-25"
+  },
+  {
+   "document": "Physical therapy daily note 10",
+   "kind": "pt",
+   "first_page": 24,
+   "last_page": 24,
+   "date": "2026-05-29"
+  },
+  {
+   "document": "Physical therapy daily note 11",
+   "kind": "pt",
+   "first_page": 25,
+   "last_page": 25,
+   "date": "2026-06-03"
+  },
+  {
+   "document": "Physical therapy daily note 12",
+   "kind": "pt",
+   "first_page": 26,
+   "last_page": 26,
+   "date": "2026-06-06"
+  },
+  {
+   "document": "Physical therapy daily note 13",
+   "kind": "pt",
+   "first_page": 27,
+   "last_page": 27,
+   "date": "2026-06-09"
+  },
+  {
+   "document": "Physical therapy daily note 14",
+   "kind": "pt",
+   "first_page": 28,
+   "last_page": 28,
+   "date": "2026-06-12"
+  },
+  {
+   "document": "Physical therapy daily note 15",
+   "kind": "pt",
+   "first_page": 29,
+   "last_page": 29,
+   "date": "2026-06-15"
+  },
+  {
+   "document": "Physical therapy daily note 16",
+   "kind": "pt",
+   "first_page": 30,
+   "last_page": 30,
+   "date": "2026-06-19"
+  },
+  {
+   "document": "Physical therapy daily note 17",
+   "kind": "pt",
+   "first_page": 31,
+   "last_page": 31,
+   "date": "2026-06-22"
+  },
+  {
+   "document": "Physical therapy daily note 18",
+   "kind": "pt",
+   "first_page": 32,
+   "last_page": 32,
+   "date": "2026-06-25"
+  },
+  {
+   "document": "Physical therapy daily note 19",
+   "kind": "pt",
+   "first_page": 33,
+   "last_page": 33,
+   "date": "2026-06-29"
+  },
+  {
+   "document": "Physical therapy daily note 20",
+   "kind": "pt",
+   "first_page": 34,
+   "last_page": 34,
+   "date": "2026-07-03"
+  },
+  {
+   "document": "Physical therapy daily note 21",
+   "kind": "pt",
+   "first_page": 35,
+   "last_page": 35,
+   "date": "2026-07-05"
+  },
+  {
+   "document": "Physical therapy daily note 22",
+   "kind": "pt",
+   "first_page": 36,
+   "last_page": 36,
+   "date": "2026-07-08"
+  },
+  {
+   "document": "Physical therapy daily note 23",
+   "kind": "pt",
+   "first_page": 37,
+   "last_page": 37,
+   "date": "2026-07-11"
+  },
+  {
+   "document": "Physical therapy daily note 24",
+   "kind": "pt",
+   "first_page": 38,
+   "last_page": 38,
+   "date": "2026-07-13"
+  },
+  {
+   "document": "Orthopedic Consultation (Orthopedic Consult - 1)",
+   "kind": "ortho",
+   "first_page": 39,
+   "last_page": 40,
+   "sample": "Orthopedic Consult - 1",
+   "specialty": "Orthopedic",
+   "date": "2026-04-29",
+   "faxed": false,
+   "sections": [
+    [
+     "Subjective",
+     "The patient comes back to see me today.  He is a pleasant 52-year-old Caucasian male who had seen Dr. XYZ with low back pain, lumbar degenerative disc disease, lumbar spondylosis, facet and sacroiliac joint syndrome, lumbar spinal stenosis primarily bilateral recess, intermittent lower extremity radiculopathy, DJD of both knees, bilateral pes anserinus bursitis, and chronic pain syndrome.  Dr. XYZ"
+    ],
+    [
+     "Past Medical History",
+     "Essentially unchanged from my visit of 04/29/2026."
+    ],
+    [
+     "Physical Examination",
+     "General:  Reveals a pleasant Caucasian male. Vital Signs:  Height is 5 feet 5 inches.  Weight is 183 pounds.  He is afebrile."
+    ],
+    [
+     "Heent",
+     "Benign. Neck:  Shows functional range of movements with a negative Spurling's. Musculoskeletal:  Examination shows degenerative joint disease of both knees, with medial and lateral joint line tenderness, with tenderness at both pes anserine bursa.  Straight leg raises are negative bilaterally.  Posterior tibials are palpable bilaterally. Skin and Lymphatics:  Examination of the skin does not revea"
+    ],
+    [
+     "Functional Examination",
+     "Gait has a normal stance and swing phase with no antalgic component to it."
+    ],
+    [
+     "Impression",
+     "1.  Low back syndrome with lumbar degenerative disc disease, lumbar spinal stenosis, and facet joint syndrome on the right L4-5 and L5-S1. 2.  Improved, spinal right L3-S1 radiofrequency ablation. 3.  Right sacroiliac joint sprain/strain, symptomatic. 4.  Left lumbar facet joint syndrome, stable. 6.  Right thoracic facet joint syndrome, stable. 7.  Lumbar spinal stenosis, primarily lateral recess "
+    ],
+    [
+     "Recommendations",
+     "Dr. XYZ and I discussed with the patient his pathology.  He has some symptoms in his low back on the right side at the sacroiliac joint.  Dr. XYZ will plan having his come in and injecting his right sacroiliac joint under fluoroscopy.  He is also having pain in both knees.  We will plan on x-rays of both knees, AP and lateral, and plan on seeing his back on Monday or Friday for possible intraartic"
+    ]
+   ]
+  },
+  {
+   "document": "Orthopedic Consultation (Neck & Lower Back Pain - Consult)",
+   "kind": "ortho",
+   "first_page": 41,
+   "last_page": 41,
+   "sample": "Neck & Lower Back Pain - Consult",
+   "specialty": "Orthopedic",
+   "date": "2026-05-06",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Neck and lower back pain."
+    ],
+    [
+     "Vehicular Trauma History",
+     "Date of incident: 05/06/2026. The patient was the driver of a small sports utility vehicle and was wearing a seatbelt. The patient\u2019s vehicle was proceeding through an intersection and was struck by another vehicle from the left side and forced off the road into a utility pole. The other vehicle had reportedly been driven by a drunk driver and ran a traffic signal. Estimated impact speed was 80 m.p"
+    ],
+    [
+     "Neck And Lower Back Pain History",
+     "The patient relates the persistence of pain since the motor vehicle accident. Symptoms began immediately following the MVA. Because of persistent symptoms, the patient subsequently sought chiropractic treatment. Neck pain is described as severe. Neck pain remains localized and is non-radiating. There are no associated paresthesias. Back pain originates in the lumbar region and radiates down both l"
+    ]
+   ]
+  },
+  {
+   "document": "Electrodiagnostic Study Report (EMG/Nerve Conduction Study)",
+   "kind": "emg",
+   "first_page": 42,
+   "last_page": 42,
+   "sample": "EMG/Nerve Conduction Study",
+   "specialty": "Radiology",
+   "date": "2026-05-18",
+   "faxed": false,
+   "sections": [
+    [
+     "History",
+     "The patient is a 52-year-old male with a past medical history of diet-controlled diabetes, diffuse arthritis, plantar fasciitis, and muscle cramps who presents with a few-month history of numbness in both big toes and up the lateral aspect of both calves.  Symptoms worsened considerable about a month ago.  This normally occurs after being on his feet for any length of time.  He was started on amit"
+    ],
+    [
+     "Nerve Conduction Studies",
+     "Bilateral sural sensory responses are absent.  Bilateral superficial sensory responses are present, but mildly reduced.  The right radial sensory response is normal.  The right common peroneal and tibial motor responses are normal.  Bilateral H-reflexes are absent."
+    ],
+    [
+     "Needle Emg",
+     "Needle EMG was performed on the right leg and lumbosacral paraspinal muscles and the left tibialis posterior using a concentric disposable needle.  It revealed increased insertional activity in the right tibialis posterior muscle with signs of mild chronic denervation in bilateral peroneus longus muscles and the right tibialis posterior muscle.  Lumbar paraspinals were attempted, but were too pain"
+    ],
+    [
+     "Impression",
+     "This electrical study is abnormal.  It reveals the following:1.  A very mild, purely sensory length-dependent peripheral neuropathy. 2.  Mild bilateral L5 nerve root irritation.  There is no evidence of active radiculopathy. Based on the patient's history and exam, his new symptoms are consistent with mild bilateral L5 radiculopathies.  Symptoms have almost completely resolved over the last month "
+    ]
+   ]
+  },
+  {
+   "document": "Pain Management Procedure Note (Lumbar Epidural Steroid Injection - 2)",
+   "kind": "pain",
+   "first_page": 43,
+   "last_page": 43,
+   "sample": "Lumbar Epidural Steroid Injection - 2",
+   "specialty": "Pain Management",
+   "date": "2026-05-27",
+   "faxed": false,
+   "sections": [
+    [
+     "Preoperative Diagnosis",
+     "Low back pain."
+    ],
+    [
+     "Postoperative Diagnosis",
+     "Low back pain."
+    ],
+    [
+     "Procedure",
+     "Lumbar epidural steroid injection, L5-S1."
+    ],
+    [
+     "Anesthesia",
+     "Local."
+    ],
+    [
+     "Special Equipment",
+     "Fluoroscopic unit."
+    ],
+    [
+     "Details Of Procedure",
+     "The patient was taken to the Radiology Suite and was placed in the prone position where the entire back region was scrubbed, prepped, and draped in a sterile fashion with Betadine solution.  The lumbar area was then draped with sterile towels and sterile drapes.  The surgeon was gloved with sterile gloves and mask in order to create a sterile environment for the epidural injection.  The fluoroscop"
+    ]
+   ]
+  },
+  {
+   "document": "Pain Management Procedure Note (Lumbar Sympathetic Block)",
+   "kind": "pain",
+   "first_page": 44,
+   "last_page": 44,
+   "sample": "Lumbar Sympathetic Block",
+   "specialty": "Pain Management",
+   "date": "2026-06-07",
+   "faxed": false,
+   "sections": [
+    [
+     "Procedure",
+     "Bilateral lumbar sympathetic block."
+    ],
+    [
+     "Anesthesia",
+     "Local sedation."
+    ],
+    [
+     "Vital Signs",
+     "See nurse's notes."
+    ],
+    [
+     "Complications",
+     "None."
+    ],
+    [
+     "Details Of Procedure",
+     "INT was placed.  The patient was in the prone position and the back prepped with Betadine.  The patient was given sedation and monitored.  Xylocaine 1.5% for skin wheal 6 cm lateral and slightly inferior to the bilateral L2 transverse process was made.  A 20-gauge, 15 cm LSB needle was then directed using AP and lateral fluoroscopic guidance until the tip of the needle was just inside the lateral "
+    ]
+   ]
+  },
+  {
+   "document": "Pain Management Procedure Note (Lumbar Discogram)",
+   "kind": "pain",
+   "first_page": 45,
+   "last_page": 45,
+   "sample": "Lumbar Discogram",
+   "specialty": "Surgery",
+   "date": "2026-06-17",
+   "faxed": false,
+   "sections": [
+    [
+     "Preoperative Diagnosis",
+     "Low back pain."
+    ],
+    [
+     "Postoperative Diagnosis",
+     "Low back pain."
+    ],
+    [
+     "Procedure Performed",
+     "1.  Lumbar discogram L2-3. 2.  Lumbar discogram L3-4. 3.  Lumbar discogram L4-5. 4.  Lumbar discogram L5-S1."
+    ],
+    [
+     "Anesthesia",
+     "IV sedation."
+    ],
+    [
+     "Procedure In Detail",
+     "The patient was brought to the Radiology Suite and placed prone onto a radiolucent table.  The C-arm was brought into the operative field and AP, left right oblique and lateral fluoroscopic images of the L1-2 through L5-S1 levels were obtained.  We then proceeded to prepare the low back with a Betadine solution and draped sterile.  Using an oblique approach to the spine, the L5-S1 level was addres"
+    ]
+   ]
+  },
+  {
+   "document": "Progress Note (Gen Med Progress Note - 9)",
+   "kind": "soap",
+   "first_page": 46,
+   "last_page": 47,
+   "sample": "Gen Med Progress Note - 9",
+   "specialty": "SOAP / Chart / Progress Notes",
+   "date": "2026-08-17",
+   "faxed": false,
+   "sections": [
+    [
+     "Subjective",
+     "The patient is a 52-year-old white male who is here today with multiple problems.  The biggest concern he has today is his that left leg has been swollen.  It is swollen for three years to some extent, but worse for the past two to three months.  It gets better in the morning when he is up, but then through the day it begins to swell again.  Lately it is staying bigger and he somewhat uncomfortabl"
+    ],
+    [
+     "Objective",
+     "General:  The patient is a very pleasant 52-year-old white male quite obese. Vital Signs:  Blood pressure:  122/70.  Temperature:  98.6."
+    ],
+    [
+     "Heent",
+     "Head:  Normocephalic.  Ears:  TMs intact.  Eyes:  Pupils round, and equal.  Nose:  Mucosa normal.  Throat:  Mucosa normal. Lungs:  Clear. Heart:  Regular rate and rhythm. Abdomen:  Soft and obese. Extremities:  A lot of fluid in both legs, but especially the left leg is really swollen.  At least 2+ pedal edema.  The right leg just has a trace of edema.  He has pain in his low back with range of mo"
+    ],
+    [
+     "Assessment",
+     "1.  Multiple problems including left leg swelling. 2.  History of leukocytosis. 3.  Joint pain involving the left shoulder, probably impingement syndrome. 4.  Low back pain, chronic with obesity. 5.  Obesity. 6.  Frequency with urination. 7.  Tobacco abuse."
+    ],
+    [
+     "Plan",
+     "1.  I will schedule for a venous Doppler of the left leg and will have his come back in the morning for a CBC and a metabolic panel.  We will start his on Detrol 0.4 mg one daily and also started on Mobic 15 mg per day. 2.  Elevate his leg as much as possible and wear support hose if possible.  Keep his foot up during the day.  We will see his back in two weeks.  We will have the results of the Do"
+    ]
+   ]
+  },
+  {
+   "document": "Progress Note (Laminectomy & Foraminotomy Followup)",
+   "kind": "soap",
+   "first_page": 48,
+   "last_page": 49,
+   "sample": "Laminectomy & Foraminotomy Followup",
+   "specialty": "SOAP / Chart / Progress Notes",
+   "date": "2026-08-23",
+   "faxed": false,
+   "sections": [
+    [
+     "Reason For Visit",
+     "Followup status post L4-L5 laminectomy and bilateral foraminotomies, and L4-L5 posterior spinal fusion with instrumentation."
+    ],
+    [
+     "History Of Present Illness",
+     "Mr. ABC returns today for followup status post L4-L5 laminectomy and bilateral foraminotomies, and posterior spinal fusion on 08/23/2026. Preoperatively, his symptoms, those of left lower extremity are radicular pain. He had not improved immediately postoperatively.  He had a medial breech of a right L4 pedicle screw.  We took his back to the operating room same night and reinserted the screw.  Po"
+    ],
+    [
+     "Findings",
+     "On examination, Mr. ABC is a pleasant, well-developed, well-nourished male in no apparent distress.  Alert and oriented x 3.  Normocephalic, atraumatic.  Respirations are normal and nonlabored.  Afebrile to touch. Left tibialis anterior strength is 3 out of 5, extensor hallucis strength is 2 out of 5.  Gastroc-soleus strength is 3 to 4 out of 5.  This has all been changed compared to preoperativel"
+    ],
+    [
+     "Assessment And Plan",
+     "Mr. ABC is doing relatively well status post L4 and L5 laminectomy and bilateral foraminotomies, and posterior spinal fusion with instrumentation on 08/23/2026.  The case is significant for merely misdirected right L4 pedicle screw, which was reoriented with subsequent resolution of symptoms. I am uncertain with regard to the etiology of the symptoms.  However, it does appear that the radiographs "
+    ]
+   ]
+  },
+  {
+   "document": "Operative Report (Diskectomy)",
+   "kind": "surgery",
+   "first_page": 50,
+   "last_page": 51,
+   "sample": "Diskectomy",
+   "specialty": "Surgery",
+   "date": "2026-09-05",
+   "faxed": false,
+   "sections": [
+    [
+     "Preoperative Diagnosis (Es)",
+     "Recurrent herniation L4-5 disk with left radiculopathy. POSTOPERATIVE DIAGNOSIS (ES): Recurrent herniation L4-5 disk with left radiculopathy."
+    ],
+    [
+     "Procedure",
+     "Redo L4-5 diskectomy left."
+    ],
+    [
+     "Complications",
+     "None. ANTIBIOTIC (S),: Vancomycin given preoperatively."
+    ],
+    [
+     "Anesthesia",
+     "General endotracheal."
+    ],
+    [
+     "Estimated Blood Loss",
+     "10 mL."
+    ],
+    [
+     "Blood Replaced",
+     "None."
+    ],
+    [
+     "Crystalloid Given",
+     "800 mL. DRAIN (S): None."
+    ],
+    [
+     "Description Of The Operation",
+     "The patient was brought to the operating room in supine position. General endotracheal anesthesia was administered. He was turned into the prone position on the operating table and positioned in the modified knee-chest position with Andrews frame being used. Care was taken to protect pressure points. The back was shaved, scrubbed with Betadine scrub, rinsed with alcohol, and prepped with DuraPrep,"
+    ]
+   ]
+  },
+  {
+   "document": "Prior office visit (Orthopedic Consult - 4)",
+   "kind": "prior",
+   "first_page": 52,
+   "last_page": 53,
+   "sample": "Orthopedic Consult - 4",
+   "date": "2021-05-20",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Chronic low back, left buttock and leg pain."
+    ],
+    [
+     "History Of Present Illness",
+     "This is a pleasant 52-year-old gentleman post lumbar disc replacement from January 2005.  Unfortunately, the surgery and interventional procedures have not been helpful in alleviating his pain.  He has also tried acupuncture, TENS unit, physical therapy, chiropractic treatment and multiple neuropathic medications including Elavil, Topamax, Cymbalta, Neurontin, and Lexapro, which he discontinued ei"
+    ],
+    [
+     "Medications",
+     "Kadian 30 mg b.i.d. Zanaflex one-half to one tablet p.r.n. spasm, and Advil p.r.n."
+    ],
+    [
+     "Allergies",
+     "No known drug allergies."
+    ],
+    [
+     "Review Of Systems",
+     "Complete multisystem review was noted and signed in the chart."
+    ],
+    [
+     "Social History",
+     "Unchanged from prior visit."
+    ],
+    [
+     "Physical Examination",
+     "Blood pressure 123/87, pulse 89, respirations 18, and weight 220 lbs.  He is a well-developed obese male in no acute distress.  He is alert and oriented x3, and displays normal mood and affect with no evidence of acute anxiety or depression.  He ambulates with normal gait and has normal station.  He is able to heel and toe walk.  He denies any sensory changes."
+    ],
+    [
+     "Assessment & Plan",
+     "This is a pleasant 52-year-old with chronic pain plus lumbar disk replacement with radiculitis and myofascial complaints.  We discussed treatment options at length and he is willing to undergo a trial of Lyrica. He is sensitive to medications based on his past efforts and is given a prescription for 150 mg that he will start at bedtime.  We discussed the up taper schedule and he understands that h"
+    ]
+   ]
+  },
+  {
+   "document": "Prior office visit (Lumbar Spine HNP - Consult)",
+   "kind": "prior",
+   "first_page": 54,
+   "last_page": 55,
+   "sample": "Lumbar Spine HNP - Consult",
+   "date": "2021-06-27",
+   "faxed": true,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Low back pain and right lower extremity pain. The encounter reason for today's consultation is for a second opinion regarding evaluation and treatment of the aforementioned symptoms. HPI - LUMBAR SPINE: The patient is a male and 52 years old. The current problem began on or about 3 months ago. The symptoms were sudden in onset. According to the patient, the current problem is a result of a fall. T"
+    ],
+    [
+     "Past Spine History",
+     "Unremarkable."
+    ],
+    [
+     "Present Lumbar Symptoms",
+     "Pain location: lower lumbar. The patient describes the pain as sharp. The pain ranges from none to severe. The pain is severe frequently. It is present intermittently and most of the time daily. The pain is made worse by flexion, lifting, twisting, activity, riding in a car and sitting. The pain is made better by laying in the supine position, medications, bracing and rest. Sleep alteration becaus"
+    ],
+    [
+     "Present Right Leg Symptoms",
+     "Pain location: S1 dermatome (see the Pain Diagram). The patient describes the pain as sharp. The severity of the pain ranges from none to severe. The pain is severe frequently. It is present intermittently and most of the time daily. The pain is made worse by the same things that make the low back pain worse. The pain is made better by the same things that make the low back pain better. Sleep alte"
+    ],
+    [
+     "Present Left Leg Symptoms",
+     "None."
+    ],
+    [
+     "Neurologic Signs/Symptoms",
+     "The patient denies any neurologic signs/symptoms. Bowel and bladder function are reported as normal."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Male Exam & ROS)",
+   "kind": "history",
+   "first_page": 56,
+   "last_page": 56,
+   "sample": "Male Exam & ROS",
+   "date": "2020-11-22",
+   "sections": []
+  },
+  {
+   "document": "Primary care visit (Gen Med Consult - 52)",
+   "kind": "history",
+   "first_page": 57,
+   "last_page": 58,
+   "sample": "Gen Med Consult - 52",
+   "date": "2021-03-04",
+   "sections": [
+    [
+     "Chief Complaint",
+     "Anxiety, alcohol abuse, and chest pain."
+    ],
+    [
+     "History Of Present Illness",
+     "This is a pleasant 52-year-old male with multiple medical problems, basically came to the hospital yesterday complaining of chest pain.  The patient states that he complained of this chest pain, which is reproducible, pleuritic in both chest radiating to the left back and the jaw, complaining of some cough, nausea, questionable shortness of breath.  The patient describes the pain as aching, sharp "
+    ],
+    [
+     "Medications",
+     "Digoxin 0.25 mg, metoprolol 50 mg, Naprosyn 500 mg, metformin 500 mg, lovastatin 40 mg, Klor-Con 20 mEq, Advair Diskus, questionable Coreg."
+    ],
+    [
+     "Past Medical History",
+     "MI in the past and atrial fibrillation, he said that he has had one stent put in, but he is not sure.  The last cardiologist he saw was Dr. X and his primary doctor is Dr. Y."
+    ],
+    [
+     "Social History",
+     "History of alcohol use in the past. He is basically requesting for more and more pain medications.  He states that he likes Dilaudid and would like to get the morphine changed to Dilaudid.  His pain is tolerable."
+    ],
+    [
+     "Physical Examination",
+     "VITAL SIGNS:  Stable."
+    ],
+    [
+     "General",
+     "Alert and oriented x3, no apparent distress."
+    ],
+    [
+     "Heent",
+     "Extraocular muscles are intact. CVS:  S1, S2 heard."
+    ],
+    [
+     "Chest",
+     "Clear to auscultation bilaterally."
+    ],
+    [
+     "Abdomen",
+     "Soft and nontender."
+    ],
+    [
+     "Extremities",
+     "No edema or clubbing."
+    ],
+    [
+     "Neuro",
+     "Grossly intact.  Tender to palpate over the left chest, no obvious erythema or redness, or abnormal exam is found. EKG basically shows atrial fibrillation, rate controlled, nonspecific ST changes."
+    ],
+    [
+     "Assessment And Plan",
+     "1.  This is a 52-year-old male with digoxin toxicity secondary to likely intentional digoxin overuse.  Now, he has had significant block with EKG changes as stated.  Continue to follow the patient clinically at this time.  The patient has been admitted to ICU and will be changed to DOU. 2.  Chronic chest pain with a history of myocardial infarction in the past, has been ruled out with negative car"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Gen Med Consult - 1)",
+   "kind": "history",
+   "first_page": 59,
+   "last_page": 59,
+   "sample": "Gen Med Consult - 1",
+   "date": "2019-11-08",
+   "sections": [
+    [
+     "History Of Present Illness",
+     "This is the initial clinic visit for a 52-year-old man who is seen for new onset of right shoulder pain.  He states that this began approximately one week ago when he was lifting stacks of cardboard.  The motion that he describes is essentially picking up a stack of cardboard at his waist level, twisting to the right and delivering it at approximately waist level.  Sometimes he has to throw the st"
+    ],
+    [
+     "Review Of Systems",
+     "Focal lateral and posterior shoulder pain without a suggestion of any cervical radiculopathies.  He denies any chronic cardiac, pulmonary, GI, GU, neurologic, musculoskeletal, endocrine abnormalities."
+    ],
+    [
+     "Medications",
+     "Claritin for allergic rhinitis."
+    ],
+    [
+     "Allergies",
+     "None."
+    ],
+    [
+     "Physical Examination",
+     "Blood pressure 120/90, respirations 10, pulse 72, temperature 97.2.  He is sitting upright, alert and oriented, and in no acute distress.  Skin is warm and dry. Gross neurologic examination is normal.  ENT examination reveals normal oropharynx, nasopharynx, and tympanic membranes.  Neck: Full range of motion with no adenopathy or thyromegaly.  Cardiovascular:  Regular rate and rhythm.  Lungs:  Cle"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (CAD - 6-Month Followup)",
+   "kind": "history",
+   "first_page": 60,
+   "last_page": 61,
+   "sample": "CAD - 6-Month Followup",
+   "date": "2025-03-04",
+   "sections": [
+    [
+     "Reason For Visit",
+     "Six-month follow-up visit for CAD. He is a 52-year-old man who suffers from chronic anxiety and coronary artery disease and DJD. He has been having a lot of pain in his back and pain in his left knee.  He is also having trouble getting his nerves under control.  He is having stomach pains and occasional nausea.  His teeth are bad and need to be pulled. He has been having some chest pains, but over"
+    ],
+    [
+     "Medications",
+     "Lipitor 40 mg q.d. metoprolol 25 mg b.i.d. Plavix 75 mg q.d-discontinued, enalapril 10 mg b.i.d. aspirin 325 mg-reduced to 81 mg, Lorcet 10/650-given a 60 pill prescription, and Xanax 0.5 mg b.i.d-given a 60 pill prescription."
+    ],
+    [
+     "Review Of Systems",
+     "Otherwise unremarkable. PEX:  BP:  140/78.  HR:  65.  WT:  260 pounds (which is up one pound).  There is no JVD.  No carotid bruit.  Cardiac:  Regular rate and rhythm and distant heart sounds with a 1/6 murmur at the upper sternal border.  Lungs:  Clear.  Abdomen:  Mildly tender throughout the epigastrium. Extremities:  No edema. EKG:  Sinus rhythm, left axis deviation, otherwise unremarkable. Ech"
+    ],
+    [
+     "Impression",
+     "1.  CAD-Status post anterior wall MI 07/07 and was found to a have multivessel CAD.  He has a stent in his LAD and his obtuse marginal.  Fairly stable. 2.  Dyspnea-Seems to be due to his weight and the disability from his knee.  His echocardiogram shows no systolic or diastolic function. 3.  Knee pain-We well refer to Scotland Orthopedics and we will refill his prescription for Lorcet 60 pills wit"
+    ],
+    [
+     "Plan",
+     "1.  Discontinue Plavix. 2.  Aspirin reduced to 81 mg a day. 3.  Lorcet and Xanax prescriptions given. 4.  Refer over to Scotland Orthopedics. 5.  Peridex mouthwash given for his poor dentition and told he was cardiovascularly stable and have his teeth extracted."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Normal Male ROS Template - 1)",
+   "kind": "history",
+   "first_page": 62,
+   "last_page": 62,
+   "sample": "Normal Male ROS Template - 1",
+   "date": "2017-04-26",
+   "sections": [
+    [
+     "Review Of Systems",
+     "CONSTITUTIONAL:  Patient denies fevers, chills, sweats and weight changes."
+    ],
+    [
+     "Eyes",
+     "Patient denies any visual symptoms. EARS, NOSE"
+    ],
+    [
+     "And Throat",
+     "No difficulties with hearing.  No symptoms of rhinitis or sore throat."
+    ],
+    [
+     "Cardiovascular",
+     "Patient denies chest pains, palpitations, orthopnea and paroxysmal nocturnal dyspnea."
+    ],
+    [
+     "Respiratory",
+     "No dyspnea on exertion, no wheezing or cough. GI:  No nausea, vomiting, diarrhea, constipation, abdominal pain, hematochezia or melena. GU:  No urinary hesitancy or dribbling.  No nocturia or urinary frequency.  No abnormal urethral discharge."
+    ],
+    [
+     "Musculoskeletal",
+     "No myalgias or arthralgias."
+    ],
+    [
+     "Neurologic",
+     "No chronic headaches, no seizures.  Patient denies numbness, tingling or weakness."
+    ],
+    [
+     "Psychiatric",
+     "Patient denies problems with mood disturbance.  No problems with anxiety."
+    ],
+    [
+     "Endocrine",
+     "No excessive urination or excessive thirst."
+    ],
+    [
+     "Dermatologic",
+     "Patient denies any rashes or skin changes."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Gen Med Progress Note - 1)",
+   "kind": "history",
+   "first_page": 63,
+   "last_page": 63,
+   "sample": "Gen Med Progress Note - 1",
+   "date": "2023-06-03",
+   "sections": [
+    [
+     "Chief Complaint",
+     "Followup on diabetes mellitus, status post cerebrovascular accident."
+    ],
+    [
+     "Subjective",
+     "This is a 52-year-old male who has no particular complaints other than he has just discomfort on his right side.  We have done EMG studies.  He has noticed it since his stroke about five years ago.  He has been to see a neurologist.  We have tried different medications and it just does not seem to help.  He checks his blood sugars at home two to three times a day.  He kind of adjusts his own insul"
+    ],
+    [
+     "Medications",
+     "Refer to chart."
+    ],
+    [
+     "Allergies",
+     "Refer to chart."
+    ],
+    [
+     "Physical Examination",
+     "Vitals: Wt; 118 lbs, B/P; 108/72, T; 96.5, P; 80 and regular.,General:  A 52-year-old male who does not appear to be in acute distress but does look older than his stated age.  He has some missing dentition. Skin:  Dry and flaky.,CV:  Heart tones are okay, adequate carotid pulsations.  He has 2+ pedal pulse on the left and 1+ on the right. Lungs: Diminished but clear. Abdomen:  Scaphoid. Rectal:  "
+    ],
+    [
+     "Impression",
+     "1.  Diabetes mellitus. 2.  Neuropathy. 3.  Status post cerebrovascular accident."
+    ],
+    [
+     "Plan",
+     "Refill his medications x 3 months.  We will check an A1c and BMP.  I have talked to him several times about a colonoscopy, which he has refused, and so we have been doing stools for occult blood.  We will check a PSA.  Continue with yearly eye exams, foot exams, Accu-Cheks, and we will see him in three months and p.r.n."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Buttock Abscess)",
+   "kind": "history",
+   "first_page": 64,
+   "last_page": 65,
+   "sample": "Buttock Abscess",
+   "date": "2019-02-24",
+   "sections": [
+    [
+     "Chief Complaint",
+     "Buttock abscess."
+    ],
+    [
+     "History Of Present Illness",
+     "This patient is a 52-year-old African-American female who presented to the hospital with buttock pain.  She started off with a little pimple on the buttock.  She was soaking it at home without any improvement.  She came to the hospital on the first.  The patient underwent incision and drainage in the emergency department.  She was admitted to the hospitalist service with elevated blood sugars.  Sh"
+    ],
+    [
+     "Past Medical History",
+     "Diabetes type II, poorly controlled, high cholesterol."
+    ],
+    [
+     "Past Surgical History",
+     "C-section and D&C."
+    ],
+    [
+     "Allergies",
+     "NO KNOWN DRUG ALLERGIES."
+    ],
+    [
+     "Medications",
+     "Insulin, metformin, Glucotrol, and Lipitor."
+    ],
+    [
+     "Family History",
+     "Diabetes, hypertension, stroke, Parkinson disease, and heart disease."
+    ],
+    [
+     "Review Of Systems",
+     "Significant for pain in the buttock.  Otherwise negative."
+    ],
+    [
+     "Physical Examination",
+     "GENERAL:  This is an overweight African-American female not in any distress."
+    ],
+    [
+     "Vital Signs",
+     "She has been afebrile since admission.  Vital signs have been stable.  Blood sugars have been in the 200 range."
+    ],
+    [
+     "Heent",
+     "Normal to inspection."
+    ],
+    [
+     "Neck",
+     "No bruits or adenopathy."
+    ],
+    [
+     "Lungs",
+     "Clear to auscultation. CV:  Regular rate and rhythm."
+    ],
+    [
+     "Abdomen",
+     "Protuberant, soft, and nontender."
+    ],
+    [
+     "Extremities",
+     "No clubbing, cyanosis or edema."
+    ],
+    [
+     "Rectal Exam",
+     "The patient has a drained abscess on the buttock cheek.  There is some serosanguineous drainage.  There is no longer any purulent drainage.  The wound appears relatively clean.  I do not see a lot of erythema."
+    ],
+    [
+     "Assessment And Plan",
+     "Left buttock abscess, status post incision and drainage.  I do not believe surgical intervention is warranted.  I have recommended some local wound care.  Please see orders for details."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Normal Male Exam Template)",
+   "kind": "history",
+   "first_page": 66,
+   "last_page": 67,
+   "sample": "Normal Male Exam Template",
+   "date": "2019-01-09",
+   "sections": [
+    [
+     "Constitutional",
+     "The vital signs showed that the patient was afebrile; blood pressure and heart rate were within normal limits.  The patient appeared alert."
+    ],
+    [
+     "Eyes",
+     "The conjunctiva was clear.  The pupil was equal and reactive.  There was no ptosis.  The irides appeared normal. EARS"
+    ],
+    [
+     "Nose And Throat",
+     "The ears and the nose appeared normal in appearance.  Hearing was grossly intact.  The oropharynx showed that the mucosa was moist.  There was no lesion that I could see in the palate, tongue. tonsil or posterior pharynx."
+    ],
+    [
+     "Neck",
+     "The neck was supple.  The thyroid gland was not enlarged by palpation."
+    ],
+    [
+     "Respiratory",
+     "The patient's respiratory effort was normal.  Auscultation of the lung showed it to be clear with good air movement."
+    ],
+    [
+     "Cardiovascular",
+     "Auscultation of the heart revealed S1 and S2 with regular rate with no murmur noted.  The extremities showed no edema."
+    ],
+    [
+     "Gastrointestinal",
+     "The abdomen was soft, nontender with no rebound, no guarding, no enlarged liver or spleen.  Bowel sounds were present. GU:, The scrotal elements were normal.  The testes were without discrete mass.  The penis showed no lesion, no discharge."
+    ],
+    [
+     "Lymphatic",
+     "There was no appreciated node that I could feel in the groin or neck area."
+    ],
+    [
+     "Musculoskeletal",
+     "The head and neck by inspection showed no obvious deformity.  Again, the extremities showed no obvious deformity.  Range of motion appeared to be normal for the upper and lower extremities."
+    ],
+    [
+     "Skin",
+     "Inspection of the skin and subcutaneous tissues appeared to be normal.  The skin was pink, warm and dry to touch."
+    ],
+    [
+     "Neurologic",
+     "Deep tendon reflexes were symmetrical at the patellar area.  Sensation was grossly intact by touch."
+    ],
+    [
+     "Psychiatric",
+     "The patient was oriented to time, place and person.  The patient's judgment and insight appeared to be normal."
+    ]
+   ]
+  },
+  {
+   "document": "Medical billing summary",
+   "kind": "bills",
+   "first_page": 68,
+   "last_page": 69,
+   "total": 73590.0
+  },
+  {
+   "document": "Employer wage verification",
+   "kind": "wage",
+   "first_page": 70,
+   "last_page": 70,
+   "total": 35420.0
+  },
+  {
+   "document": "Correspondence",
+   "kind": "paper",
+   "first_page": 71,
+   "last_page": 74
+  },
+  {
+   "document": "Time-limited demand",
+   "kind": "demand",
+   "first_page": 75,
+   "last_page": 75
+  },
+  {
+   "document": "Demand enclosure - Emergency Department Report (Closed Head Injury) (copy)",
+   "kind": "copy",
+   "first_page": 76,
+   "last_page": 77
+  },
+  {
+   "document": "Demand enclosure - Radiology Report (CT Lumbar Spine) (copy)",
+   "kind": "copy",
+   "first_page": 78,
+   "last_page": 79
+  },
+  {
+   "document": "Demand enclosure - Radiology Report (CT of Lumbar Spine w/o Contrast) (copy)",
+   "kind": "copy",
+   "first_page": 80,
+   "last_page": 80
+  },
+  {
+   "document": "Demand enclosure - Mri Report (MRI of Lumbar Spine w/o Contrast) (copy)",
+   "kind": "copy",
+   "first_page": 81,
+   "last_page": 81
+  },
+  {
+   "document": "Demand enclosure - Mri Report (Normal L-Spine MRI) (copy)",
+   "kind": "copy",
+   "first_page": 82,
+   "last_page": 82
+  },
+  {
+   "document": "Demand enclosure - Orthopedic Consultation (Lower back pain) (copy)",
+   "kind": "copy",
+   "first_page": 83,
+   "last_page": 84
+  },
+  {
+   "document": "Demand enclosure - Orthopedic Consultation (Orthopedic Consult - 1) (copy)",
+   "kind": "copy",
+   "first_page": 85,
+   "last_page": 86
+  },
+  {
+   "document": "Demand enclosure - Orthopedic Consultation (Neck & Lower Back Pain - Consult) (copy)",
+   "kind": "copy",
+   "first_page": 87,
+   "last_page": 87
+  },
+  {
+   "document": "Demand enclosure - Operative Report (Diskectomy) (copy)",
+   "kind": "copy",
+   "first_page": 88,
+   "last_page": 89
+  },
+  {
+   "document": "Claim diary",
+   "kind": "paper",
+   "first_page": 90,
+   "last_page": 90
+  },
+  {
+   "document": "SIU referral",
+   "kind": "siu",
+   "first_page": 91,
+   "last_page": 91
+  },
+  {
+   "document": "Defense counsel memo",
+   "kind": "privileged",
+   "first_page": 92,
+   "last_page": 92
+  }
+ ]
+}

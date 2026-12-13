@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipeline Inspector</title>
+<style>
+:root{--bg:#f4f4f1;--panel:#fff;--ink:#171715;--muted:#55544e;--line:#d9d7cf;--accent:#3d5afe;--accent-bg:#eef0ff;
+--good:#0f6e56;--good-bg:#e1f5ee;--bad:#b42318;--bad-bg:#fdecea;--warn:#8a5300;--warn-bg:#fdf1dc;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{--bg:#151514;--panel:#20201e;--ink:#f1f0eb;--muted:#bdbcb4;--line:#3f3f3a;--accent:#9aa9ff;--accent-bg:#262c52;
+--good:#7fd6b4;--good-bg:#173a30;--bad:#f59a90;--bad-bg:#4a1d1d;--warn:#f2c27a;--warn-bg:#40300f}}
+*{box-sizing:border-box}body{margin:0;font:15.5px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+header{display:flex;gap:14px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap;position:sticky;top:0;z-index:5}
+header h1{font-size:18px;margin:0}header .tag{font:13px var(--mono);background:var(--accent-bg);color:var(--accent);padding:2px 8px;border-radius:6px}
+header .sp{flex:1}a{color:var(--accent)}
+select,input,button{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 10px}
+button{cursor:pointer}button.pri{background:var(--accent);border-color:var(--accent);color:#fff}button.ghost{background:transparent}
+.wrap{display:grid;grid-template-columns:300px 1fr;gap:0;min-height:calc(100vh - 52px)}
+aside{border-right:1px solid var(--line);padding:14px;display:flex;flex-direction:column;gap:14px}
+main{padding:20px 26px;min-width:0;max-width:1400px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.card h3{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.steps{list-style:none;margin:0;padding:0}.steps li{display:flex;gap:10px;align-items:center;padding:9px 10px;font-size:15px;border-radius:8px;cursor:pointer}
+.steps li:hover{background:var(--bg)}.steps li.on{background:var(--accent-bg)}
+.dot{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:11px;font-weight:600;border:1.5px solid var(--line);flex:none}
+.done .dot{background:var(--good-bg);border-color:var(--good);color:var(--good)}.run .dot{border-color:var(--accent);color:var(--accent);animation:pulse 1s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.steps .t{flex:1}.steps .s{font:13px var(--mono);color:var(--muted)}
+h2{font-size:22px;margin:0 0 6px}.lead{color:var(--muted);margin:0 0 16px;max-width:900px;font-size:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-bottom:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px}.kpi b{font-size:24px;display:block}.kpi span{color:var(--muted);font-size:13.5px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:600;font-size:13.5px}tbody tr:nth-child(even) td,table tr:nth-child(even) td{background:color-mix(in srgb,var(--bg) 55%,transparent)}
+.mono{font-family:var(--mono);font-size:13.5px}.muted{color:var(--muted)}
+.pill{display:inline-block;font-size:13px;border-radius:999px;padding:2px 10px;margin:1px 3px 1px 0;white-space:nowrap}
+.good{background:var(--good-bg);color:var(--good)}.bad{background:var(--bad-bg);color:var(--bad)}.warn{background:var(--warn-bg);color:var(--warn)}.acc{background:var(--accent-bg);color:var(--accent)}
+.pg{font:13px var(--mono);background:var(--accent-bg);color:var(--accent);border-radius:6px;padding:2px 7px;cursor:pointer;border:0;margin:1px}
+.inspector{display:grid;grid-template-columns:minmax(300px,520px) 1fr;gap:14px;align-items:start}
+.pagebox{position:relative;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff}
+.pagebox img{display:block;width:100%}.pagebox svg{position:absolute;inset:0;width:100%;height:100%}
+.chunk{border:1px solid var(--line);border-left:4px solid var(--c);border-radius:8px;padding:6px 10px;margin-bottom:8px;background:var(--panel)}
+.chunk .h{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--muted);flex-wrap:wrap}.chunk pre{white-space:pre-wrap;margin:6px 0 0;font:14px/1.55 var(--mono)}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row input[type=text]{flex:1;min-width:220px}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+.rank{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.rank ol{margin:0;padding-left:20px;font-size:14px}.rank li{margin-bottom:8px}
+.sev-critical{border-left:4px solid var(--bad)}.sev-warning{border-left:4px solid var(--warn)}.sev-restricted{border-left:4px solid var(--accent)}.sev-info{border-left:4px solid var(--line)}
+.chips button{font-size:14px;padding:5px 11px;margin:4px 6px 0 0}
+th{white-space:nowrap}.cmp{display:grid;grid-template-columns:1fr 1fr;gap:6px;font:13.5px/1.5 var(--mono)}.cmp div{background:var(--bg);border-radius:6px;padding:4px 8px;overflow-wrap:anywhere;min-width:0}
+.inspector>*,.wrap>*,.card{min-width:0}.chunk pre,td{overflow-wrap:anywhere}td.mono{white-space:nowrap;overflow-wrap:normal}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}aside{border-right:0;border-bottom:1px solid var(--line)}.inspector{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Pipeline Inspector</h1><span class="tag">developer view</span>
+  <span class="sp"></span>
+  <label class="muted">Claim <select id="claim"></select></label>
+  <label class="muted">Role <select id="role"><option value="adjuster">Adjuster</option><option value="siu">SIU</option><option value="legal">Legal</option></select></label>
+  <span id="lf" class="tag"></span>
+  <a href="/" target="_blank">Open adjuster view</a>
+</header>
+<div class="wrap">
+<aside>
+  <div class="card">
+    <h3>Upload a claim file</h3>
+    <div style="display:grid;gap:6px">
+      <input type="file" id="file" accept="application/pdf">
+      <input id="upClaim" placeholder="Claim number, e.g. CLM-2026-0731">
+      <input id="upDol" type="date" title="Date of loss">
+      <input id="upPol" placeholder="Policy number (optional)">
+      <button class="pri" onclick="doUpload()">Upload and process</button>
+      <button onclick="runSample()">Re-run pipeline on selected claim</button>
+      <span class="muted" id="upMsg">Sample file: <a href="/api/source/CLM-2026-0731">CLM-2026-0731.pdf</a> (160 pages)</span>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Pipeline</h3>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</aside>
+<main id="main"></main>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const api = async (u, b) => { const r = await fetch(u, b ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(b)} : {}); if(!r.ok) throw new Error(r.status); return r.json(); };
+const claim = () => $('#claim').value, role = () => $('#role').value;
+const pill = (t,c='acc') => `<span class="pill ${c}">${esc(t)}</span>`;
+const pg = n => `<button class="pg" onclick="inspect(${n})">p.${n}</button>`;
+const COLORS = ['#3d5afe','#e8590c','#2b8a3e','#ae3ec9','#0c8599','#c92a2a','#5f3dc4','#e67700'];
+
+const STEPS = [
+ ['extract','Extract text + OCR','Reads every page. Text pages keep each block with its position; image-only pages (scans, faxes) go through OCR, then a clean-up pass re-inserts the spaces low-resolution OCR drops. Running headers and footers are marked so they never pollute chunks.'],
+ ['classify','Classify + split into documents','Each page gets a document type from keyword rules weighted toward the title. Pages are grouped into documents at "Page 1 of N" (or fax page 01), and each page gets its service date.'],
+ ['dedupe','Find duplicates','Exact match on a SHA-256 of the page body, then near-duplicates with MinHash fingerprints and LSH banding. Copies are excluded from answers but stay linked to the original.'],
+ ['tag','Tag sensitive content','SIU and privileged documents are tagged as whole documents; health identifiers (PHI) are tagged per page. Tags drive the access rules at search time.'],
+ ['chunk','Chunk','Blocks are grouped into chunks of up to ~110 words, cut at section headings, never crossing a page or document. Table rows stay whole. An SIU mention inside a shared note becomes its own restricted chunk.'],
+ ['index','Embed + index','Every chunk is indexed three ways: BM25 (exact words), TF-IDF (phrases) and a 384-dimension sentence embedding (meaning). Use the query debugger to see how they combine.'],
+ ['rules','Apply business rules','Named, testable rules run over the parsed file: ingest quality, access, medical history, billing, claim deadlines and governance. Findings feed the adjuster view as alerts.'],
+ ['query','Query debugger','Ask a question and watch retrieval: role filter, query expansion, each ranker, fusion, relevance threshold, line selection and verification. Every question is also traced in Langfuse.'],
+ ['reval','Retrieval evaluation','34 questions with page-level ground truth. A page is relevant when its own text contains the answer evidence (OCR text for faxed pages); exact copies are collapsed onto the original, and pages a role may not see are excluded for that role. The ground truth is built from the PDF, never from the retriever.'],
+];
+let view = 'chunk', job = null, TRACE = null, PAGE = 93;
+
+function stepsUI(){
+  const done = new Set((job && job.status==='running' ? job.steps : (TRACE?.trace||[])).map(s=>s.step));
+  const secs = Object.fromEntries((job && job.status==='running' ? job.steps : (TRACE?.trace||[])).map(s=>[s.step, s.seconds]));
+  const runningIdx = job && job.status==='running' ? job.steps.length : -1;
+  $('#steps').innerHTML = STEPS.map(([k,l],i) => `<li class="${k===view?'on':''} ${done.has(k)||k==='query'||k==='reval'?'done':''} ${i===runningIdx?'run':''}" onclick="go('${k}')">
+    <span class="dot">${done.has(k)?'&#10003;':i+1}</span><span class="t">${l}</span><span class="s">${secs[k]!=null?secs[k]+'s':''}</span></li>`).join('');
+}
+function go(k){ view=k; stepsUI(); render(); }
+const sum = s => (TRACE?.trace||[]).find(x=>x.step===s)?.summary || {};
+
+async function render(){
+  const [k,label,desc] = STEPS.find(s=>s[0]===view);
+  const m = $('#main');
+  let h = `<h2>${STEPS.findIndex(s=>s[0]===view)+1}. ${label}</h2><p class="lead">${desc}</p>`;
+  const S = sum(k);
+  if(k==='extract'){
+    h += kpis([['Pages',S.pages],['Text pages',S.text_pages],['OCR pages',(S.ocr_pages||[]).length],['Unreadable',(S.unreadable||[]).length],['Text blocks',S.blocks],['Header/footer blocks',S.chrome_blocks]]);
+    h += `<div class="card"><b>OCR pages</b> ${(S.ocr_pages||[]).map(pg).join('')} <span class="muted">click one to compare raw OCR with the cleaned text</span></div><div id="insp"></div>`;
+    m.innerHTML = h; PAGE = (S.ocr_pages||[])[0] || PAGE; inspect(PAGE, true); return;
+  }
+  if(k==='classify'){
+    const docs = await api(`/api/documents/${claim()}?role=siu`);
+    const types = Object.entries(S.doc_types||{}); const max = Math.max(...types.map(t=>t[1]),1);
+    h += kpis([['Documents',S.documents],['Document types',types.length],['Pages with a service date',S.dated_pages]]);
+    h += `<div class="card"><b>Pages by type</b><table>${types.map(([t,n])=>`<tr><td style="width:180px">${t}</td><td><div class="bar"><i style="width:${n/max*100}%"></i></div></td><td class="mono" style="width:60px">${n}</td></tr>`).join('')}</table></div>
+    <div class="card" style="margin-top:12px"><b>Documents (${docs.length})</b><div style="max-height:420px;overflow:auto"><table><tr><th>#</th><th>Title</th><th>Type</th><th>Pages</th><th>Date</th><th></th></tr>${docs.map(d=>`<tr><td class="mono">${d.doc_id}</td><td>${esc(d.title)}</td><td>${pill(d.type)}</td><td>${pg(d.pages[0])}${d.pages.length>1?'<span class="muted">-'+d.pages.at(-1)+'</span>':''}</td><td class="mono">${d.date||''}</td><td>${d.duplicate?pill('duplicate','warn'):''}${d.ocr?pill('OCR','acc'):''}</td></tr>`).join('')}</table></div></div><div id="insp"></div>`;
+  }
+  if(k==='dedupe'){
+    const d = S.duplicates||[];
+    h += kpis([['Duplicate pages',d.length],['Kept for answers',(sum('extract').pages||0)-d.length]]);
+    h += `<div class="card"><b>Copy &#8594; original</b><div style="columns:3 200px">${d.map(x=>`<div>${pg(x.page)} &#8594; ${pg(x.duplicate_of)}</div>`).join('')}</div></div><div id="insp"></div>`;
+  }
+  if(k==='tag'){
+    h += kpis([['SIU pages',(S.siu||[]).length],['Privileged pages',(S.privileged||[]).length],['Pages with health info',(S.phi||[]).length]]);
+    h += `<div class="card"><b>SIU</b> ${(S.siu||[]).map(pg).join('')} &nbsp; <b>Privileged</b> ${(S.privileged||[]).map(pg).join('')}<p class="muted">Switch the role at the top: as Adjuster these pages return 403 and never enter search. A claim diary that mentions SIU shows line-level redaction: that sentence is blacked out for adjusters, the rest stays readable.</p></div><div id="insp"></div>`;
+  }
+  if(k==='chunk'){
+    const st = TRACE?.chunk_stats || {};
+    h += kpis([['Chunks',st.chunks],['Avg words',st.avg_words],['Max words',st.max_words],['Duplicate chunks (skipped)',st.excluded_duplicate_chunks],['SIU line chunks',st.restricted_line_chunks]]);
+    const hl = await api(`/api/highlights/${claim()}`);
+    h += `<div class="card"><b>Try a page</b> <span class="chips">${hl.map(x=>`<button onclick="inspect(${x.page})">p.${x.page} ${esc(x.label)}</button>`).join('')}</span></div><div id="insp"></div>`;
+    m.innerHTML = h; inspect(hl.length ? hl[0].page : PAGE); return;
+  }
+  if(k==='index'){
+    h += kpis([['Chunks indexed',S.chunks_indexed],['Vocabulary',S.vocabulary],['Rankers',(S.rankers||[]).length]]);
+    h += `<div class="card"><table><tr><th>Ranker</th><th>Finds</th><th>Misses</th></tr>
+      <tr><td>BM25</td><td>exact words, codes like 64483, names</td><td>different wording</td></tr>
+      <tr><td>TF-IDF (1-2 word phrases)</td><td>phrases such as "disc protrusion"</td><td>meaning</td></tr>
+      <tr><td>Embeddings (${esc(S.embedding_model||'')})</td><td>meaning: "seatbelt" &#8776; "restrained driver"</td><td>exact numbers</td></tr>
+      <tr><td>Reciprocal rank fusion</td><td colspan=2>score = sum of 1/(60 + rank) across rankers, so a chunk that several rankers like rises to the top</td></tr></table></div>
+      <p><button class="pri" onclick="go('query')">Open the query debugger</button></p>`;
+  }
+  if(k==='rules'){
+    const [cat, f] = await Promise.all([api('/api/rules'), api(`/api/findings/${claim()}?role=siu`)]);
+    const fired = {}; f.forEach(x=> (fired[x.rule] = fired[x.rule]||[]).push(x));
+    h += kpis([['Rules',cat.length],['Fired',Object.keys(fired).length],['Critical',f.filter(x=>x.severity==='critical').length],['Warnings',f.filter(x=>x.severity==='warning').length]]);
+    h += `<div class="card"><table><tr><th>Rule</th><th>What it enforces</th><th>Result on this file</th></tr>${cat.map(r=>`<tr class="sev-${fired[r.id]?fired[r.id][0].severity:'info'}"><td class="mono">${r.id}<br><span class="muted">${r.category}</span></td><td><b>${esc(r.name)}</b><br><span class="muted">${esc(r.description)}</span></td>
+      <td>${(fired[r.id]||[]).map(x=>`<div>${pill(x.severity, {critical:'bad',warning:'warn',restricted:'acc',info:'good'}[x.severity])} ${esc(x.message)}<div>${x.pages.slice(0,14).map(pg).join('')}${x.pages.length>14?' <span class="muted">+'+(x.pages.length-14)+'</span>':''}</div>${ruleDetail(x)}</div>`).join('') || '<span class="muted">did not fire</span>'}</td></tr>`).join('')}</table></div><div id="insp"></div>`;
+  }
+  if(k==='query'){
+    h += `<div class="card"><div class="row"><input type="text" id="q" value="What did the MRI show?"><button class="pri" onclick="debugQ()">Run</button></div>
+      <div class="chips">${['What did the MRI show?','Does the claimant have any prior back injuries?','What was billed for the epidural injections?','Was the claimant wearing a seatbelt?','When is the deadline to respond to the demand?','What is counsel\'s valuation of the case?'].map(q=>`<button onclick="$('#q').value=this.textContent;debugQ()">${esc(q)}</button>`).join('')}</div></div><div id="qout"></div><div id="insp"></div>`;
+    m.innerHTML = h; debugQ(); return;
+  }
+  if(k==='reval'){ m.innerHTML = h + '<p class="muted">Loading results...</p>'; m.innerHTML = h + await revalHTML(); return; }
+  m.innerHTML = h;
+}
+
+let REVAL = null, REVAL_SEL = 'guardrails + LLM expansion + hybrid + rerank', REVAL_CLAIM = '';
+async function revalHTML(){
+  REVAL = REVAL || await api('/api/retrieval_eval');
+  const R = REVAL, cols = ['P@1','P@3','P@5','P@10','R@1','R@3','R@5','R@10','Hit@5','MRR','nDCG@10'];
+  const best = Object.fromEntries(cols.map(c=>[c, Math.max(...R.results.map(r=>r.metrics[c]))]));
+  const lf = R.langfuse||{};
+  let h = `<div class="kpis">${[['Questions',R.questions],['Configurations',R.results.length],['Claim files',R.claims.length],['Relevant pages per question (avg)',(R.ground_truth.reduce((a,g)=>a+g.relevant_pages.length,0)/R.ground_truth.length).toFixed(1)],['Generated',R.generated]].map(([l,v])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('')}</div>
+  <div class="card"><div class="row" style="justify-content:space-between"><b>Configurations compared (page-level, top 10 pages)</b>
+    <span>${lf.dataset_url?`<a href="${lf.dataset_url}" target="_blank">Dataset + experiment runs in Langfuse</a>`:''} <button onclick="REVAL=null;rerunEval()">Re-run locally</button></span></div>
+  <div style="overflow:auto"><table><tr><th>Configuration</th>${cols.map(c=>`<th>${c}</th>`).join('')}<th>ms / query</th><th></th></tr>
+  ${R.results.map(r=>`<tr ${r.config===REVAL_SEL?'style="background:var(--accent-bg)"':''}><td><a href="#" onclick="REVAL_SEL='${r.config}';render();return false">${esc(r.config)}</a><div class="muted" style="font-size:11.5px">${r.chunking} chunks${r.llm_expansion?' + guardrails and LLM expansion ('+esc(R.llm_provider||'')+')':''}${r.rerank?' + reranker ('+(r.rerank==='minilm'||r.rerank===true?'MiniLM':'bge')+')':''}${r.production?' &middot; <b>production</b>':''}</div></td>
+    ${cols.map(c=>`<td class="mono" style="${r.metrics[c]===best[c]?'font-weight:700;color:var(--good)':''}">${r.metrics[c].toFixed(3)}</td>`).join('')}<td class="mono">${r.ms_per_query}</td>
+    <td style="white-space:nowrap">${lf.runs?.[r.config]?`<a href="${lf.runs[r.config]}" target="_blank">run</a>`:''}</td></tr>`).join('')}
+  <tr><td class="muted">best possible</td>${cols.map(c=>`<td class="mono muted">${(c.startsWith('P@')?R.precision_ceiling[c]:1).toFixed(3)}</td>`).join('')}<td></td><td></td></tr></table></div>
+  <p class="muted">P@k = relevant pages in the top k / k. R@k = relevant pages found in the top k / all relevant pages. Hit@5 = at least one relevant page in the top 5. MRR = 1 / rank of the first relevant page. nDCG@10 rewards relevant pages ranked higher. 14 of 34 questions have a single relevant page, so P@5 cannot exceed ${R.precision_ceiling['P@5']} on average; bold green marks the best value per column.</p></div>`;
+  const sel = R.results.find(r=>r.config===REVAL_SEL);
+  h += `<div class="card" style="margin-top:12px"><b>By claim file: ${esc(REVAL_SEL)}</b><table><tr><th>Claim</th><th>Questions</th><th>P@5</th><th>R@5</th><th>Hit@5</th><th>MRR</th></tr>
+    ${Object.entries(sel.by_claim).map(([c,v])=>`<tr><td>${c}</td><td class="mono">${R.ground_truth.filter(g=>g.claim===c).length}</td><td class="mono">${v['P@5']}</td><td class="mono">${v['R@5']}</td><td class="mono">${v['Hit@5']}</td><td class="mono">${v.MRR}</td></tr>`).join('')}</table></div>`;
+  // recall@k curve
+  const pick = ['bm25','bm25 + expansion','vector','bm25 + vector','hybrid','hybrid + rerank','hybrid + bge rerank','guardrails + LLM expansion + hybrid + rerank'];
+  const series = R.results.filter(r=>pick.includes(r.config)); const ks=[1,3,5,10]; const X=k=>60+ks.indexOf(k)*150, Y=v=>200-v*170;
+  const cl=['#868e96','#e8590c','#ae3ec9','#2b8a3e','#3d5afe','#c92a2a','#0c8599'];
+  h += `<div class="card" style="margin-top:12px"><b>Recall@k by configuration</b><svg viewBox="0 0 720 240" style="width:100%;max-width:760px;display:block">
+    ${[0,.25,.5,.75,1].map(v=>`<line x1="60" x2="520" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="52" y="${Y(v)+4}" text-anchor="end" font-size="13" fill="var(--muted)">${v}</text>`).join('')}
+    ${ks.map(k=>`<text x="${X(k)}" y="224" text-anchor="middle" font-size="13" fill="var(--muted)">k=${k}</text>`).join('')}
+    ${series.map((r,i)=>`<polyline fill="none" stroke="${cl[i]}" stroke-width="${r.config===REVAL_SEL?3:1.6}" points="${ks.map(k=>X(k)+','+Y(r.metrics['R@'+k])).join(' ')}"/>
+      ${ks.map(k=>`<circle cx="${X(k)}" cy="${Y(r.metrics['R@'+k])}" r="2.5" fill="${cl[i]}"/>`).join('')}
+      <text x="540" y="${30+i*26}" font-size="14" fill="${cl[i]}">&#9632; ${esc(r.config)}</text>`).join('')}</svg></div>`;
+  // per-question matrix: rank of the first relevant page
+  const cell = q => { const r=q.first_relevant_rank; const c = r===1?'good':r&&r<=5?'warn':'bad'; return `<span class="pill ${c}">${r?'#'+r:'miss'}</span>`; };
+  h += `<div class="card" style="margin-top:12px"><b>Rank of the first relevant page, per question</b> <span class="muted">#1 = top result; miss = not in the top 10</span>
+    <p class="muted">Columns: ${R.results.map((r,i)=>`<b>C${i+1}</b> ${esc(r.config)}`).join(' &middot; ')}</p>
+    <div class="row" style="margin-bottom:8px"><label>Claim <select onchange="REVAL_CLAIM=this.value;render()"><option value="">All claims</option>${R.claims.map(c=>`<option ${c===REVAL_CLAIM?'selected':''}>${c}</option>`).join('')}</select></label></div>
+    <div style="overflow:auto;max-height:620px"><table><tr><th>Question</th><th>Relevant pages</th>${R.results.map((r,i)=>`<th title="${esc(r.config)}" style="text-align:center">C${i+1}</th>`).join('')}</tr>
+    ${R.ground_truth.map((g,qi)=>(REVAL_CLAIM && g.claim!==REVAL_CLAIM)?'':`<tr><td style="min-width:300px"><a href="#" onclick="showQ(${qi});return false">${esc(g.question)}</a><div class="muted" style="font-size:13px">${g.claim} &middot; ${g.category} &middot; ${g.role}</div></td><td>${g.relevant_pages.slice(0,4).map(pg).join('')}${g.relevant_pages.length>4?'<span class="muted">+'+(g.relevant_pages.length-4)+'</span>':''}</td>
+      ${R.results.map(r=>`<td style="text-align:center">${cell(r.per_question[qi])}</td>`).join('')}</tr>`).join('')}</table></div></div>
+    <div id="qdetail"></div>
+    <div class="card" style="margin-top:12px"><b>By question category: ${esc(REVAL_SEL)}</b><table><tr><th>Category</th><th>R@5</th><th>Hit@5</th><th>MRR</th></tr>
+    ${Object.entries(R.results.find(r=>r.config===REVAL_SEL).by_category).map(([c,v])=>`<tr><td>${c}</td><td class="mono">${v['R@5']}</td><td class="mono">${v['Hit@5']}</td><td class="mono">${v.MRR}</td></tr>`).join('')}</table></div><div id="insp"></div>`;
+  return h;
+}
+function showQ(qi){
+  const g = REVAL.ground_truth[qi];
+  $('#qdetail').innerHTML = `<div class="card" style="margin-top:12px"><b>${esc(g.question)}</b> <span class="muted">evidence phrases: ${g.evidence_phrases.map(p=>pill(p,'good')).join('')}</span>
+    <table><tr><th>Configuration</th><th>Top 10 pages retrieved (green = relevant)</th><th>P@5</th><th>R@5</th></tr>${REVAL.results.map(r=>{const q=r.per_question[qi];return `<tr><td>${esc(r.config)}</td><td>${q.retrieved.map(p=>`<button class="pg" style="${g.relevant_pages.includes(p)?'background:var(--good-bg);color:var(--good)':''}" onclick="inspectIn('${g.claim}',${p})">${p}</button>`).join('')}</td><td class="mono">${q['P@5'].toFixed(2)}</td><td class="mono">${q['R@5'].toFixed(2)}</td></tr>`}).join('')}</table></div>`;
+  $('#qdetail').scrollIntoView({behavior:'smooth'});
+}
+async function rerunEval(){ $('#main').insertAdjacentHTML('afterbegin','<p class="muted">Re-running 11 configurations x 34 questions (about 2 minutes with the reranker)...</p>'); REVAL = await api('/api/retrieval_eval/run', {}); render(); }
+
+function ruleDetail(x){
+  if(x.rule==='CLM-02') return `<details><summary class="muted">statements vs evidence</summary>${x.detail.statements.map(s=>`<div>${pill('says','warn')} ${esc(s.text)} ${pg(s.page)}</div>`).join('')}${x.detail.evidence.filter(e=>e.relevance).slice(0,8).map(e=>`<div>${pill('record','good')} ${esc(e.text)} ${pg(e.page)}</div>`).join('')}</details>`;
+  if(x.rule==='BIL-02') return `<details><summary class="muted">billed vs schedule per unit</summary><table>${Object.entries(x.detail.by_code).map(([c,v])=>`<tr><td class="mono">${c}</td><td>$${v.billed_per_unit}</td><td>schedule $${v.schedule}</td><td>${(v.billed_per_unit/v.schedule).toFixed(1)}x</td></tr>`).join('')}</table></details>`;
+  if(x.rule==='CLM-01') return `<div class="muted mono">received ${x.detail.received} + ${x.detail.days} days = ${x.detail.deadline}</div>`;
+  return '';
+}
+const kpis = a => `<div class="kpis">${a.map(([l,v])=>`<div class="kpi"><b>${v??'-'}</b><span>${l}</span></div>`).join('')}</div>`;
+
+async function inspectIn(c, n){ if(claim()!==c){ $('#claim').value=c; TRACE = await api(`/api/trace/${c}`); stepsUI(); } inspect(n); }
+async function inspect(n, ocrView){
+  PAGE = n; let el = $('#insp'); if(!el) return;
+  let p;
+  try { p = await api(`/api/page/${claim()}/${n}?role=${role()}`); }
+  catch(e){ el.innerHTML = `<div class="card">${pill('403 blocked','bad')} Page ${n} is not visible to the ${role()} role. It never reaches search or answers.</div>`; return; }
+  const W = p.width, H = p.height;
+  const boxes = p.chunks.map((c,i)=>c.bboxes.map(b=>`<rect x="${b[0]}" y="${b[1]}" width="${b[2]-b[0]}" height="${b[3]-b[1]}" fill="${COLORS[i%8]}" fill-opacity=".12" stroke="${COLORS[i%8]}" stroke-width="1"/>`).join('')).join('')
+    + p.blocks.filter(b=>b.chrome).map(b=>`<rect x="${b.bbox[0]}" y="${b.bbox[1]}" width="${b.bbox[2]-b.bbox[0]}" height="${b.bbox[3]-b.bbox[1]}" fill="#888" fill-opacity=".18" stroke="#888" stroke-dasharray="3 2"/>`).join('');
+  const ocr = p.status==='ocr' ? `<div class="card" style="margin-bottom:10px"><b>OCR: raw &#8594; cleaned</b> <span class="muted">mean confidence ${p.confidence}</span><div class="cmp" style="margin-top:6px">${p.blocks.filter(b=>!b.chrome).slice(0,10).map(b=>`<div>${esc(b.raw)} <span class="muted">(${b.conf})</span></div><div>${esc(b.text)}</div>`).join('')}</div></div>` : '';
+  el.innerHTML = `<div class="card" style="margin-top:12px"><div class="row" style="margin-bottom:8px"><button class="ghost" onclick="inspect(${n-1})">&#8592;</button><b>Page ${n}</b><button class="ghost" onclick="inspect(${n+1})">&#8594;</button>
+    ${pill(p.doc_type)} ${p.status==='ocr'?pill('OCR '+p.confidence,'warn'):''} ${p.date?pill('dated '+p.date,'good'):''} ${p.duplicate_of?pill('duplicate of p.'+p.duplicate_of,'warn'):''} ${p.tags.map(t=>pill(t,t==='phi'?'warn':'bad')).join('')}
+    <span class="muted">document #${p.doc_id}: ${esc(p.title)}</span></div>
+    <div class="inspector"><div class="pagebox"><img src="/api/page_image/${claim()}/${n}?role=${role()}&dpi=110" alt="page ${n}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${boxes}</svg></div>
+    <div>${ocrView||p.status==='ocr'?ocr:''}<div class="muted" style="margin-bottom:6px">${p.chunks.length} chunk(s) on this page. Grey dashed boxes are headers/footers left out of chunks.</div>
+    ${p.chunks.map((c,i)=>`<div class="chunk" style="--c:${COLORS[i%8]}"><div class="h"><span class="mono">${esc(c.id)}</span>${pill(c.section,'acc')}<span>${c.words} words</span>${c.tags.map(t=>pill(t,t==='siu'?'bad':'warn')).join('')}</div><pre>${esc(c.text)}</pre></div>`).join('')}</div></div></div>`;
+}
+
+async function debugQ(){
+  const out = $('#qout'); out.innerHTML = '<p class="muted">Running...</p>';
+  const r = await api('/api/ask', {claim:claim(), q:$('#q').value, role:role(), debug:true});
+  const R = r.retrieval;
+  let h = '';
+  if(R){
+    h += `<div class="card" style="margin-top:12px"><b>1. Access + expansion</b><div class="row" style="margin-top:6px">${pill(R.candidates+' chunks searchable as '+role())} ${pill(R.blocked_by_role+' blocked by role','bad')} ${pill(R.duplicates_skipped+' duplicate chunks skipped','warn')}</div>
+      <div style="margin-top:6px">Question words: ${R.base_terms.map(t=>pill(t,'good')).join('')} &nbsp; expanded: ${R.expanded_terms.filter(t=>!R.base_terms.includes(t)).map(t=>pill(t)).join('')}</div></div>
+      <div class="card" style="margin-top:12px"><b>2. Rankers (top 5 each)</b><div class="rank" style="margin-top:6px">${Object.entries(R.rankers).map(([n,l])=>`<div><b class="mono">${n}</b><ol>${l.map(x=>`<li>${pg(x.page)} <span class="mono muted">${x.score}</span> ${esc(x.text)}</li>`).join('')}</ol></div>`).join('')}</div></div>
+      <div class="card" style="margin-top:12px"><b>3. Fusion + relevance threshold</b><table><tr><th>Chunk</th><th>RRF</th><th>Found by</th><th>Coverage</th><th>Kept</th><th>Text</th></tr>${R.fused.map((f,i)=>{const t=R.threshold[i]||{};return `<tr><td>${pg(f.page)}</td><td class="mono">${f.rrf}</td><td>${f.in.map(x=>pill(x)).join('')}</td><td class="mono">${t.coverage??''}</td><td>${t.kept?pill('kept','good'):pill('dropped','bad')}</td><td class="muted">${esc(f.text)}</td></tr>`}).join('')}</table></div>`;
+  } else {
+    h += `<div class="card" style="margin-top:12px">${pill('exhaustive scan','warn')} "Was there ever / any prior" questions skip top-k search and scan every one of the ${r.pages_searched} readable pages the role may see, so a single page deep in the file cannot be missed.</div>`;
+  }
+  h += `<div class="card" style="margin-top:12px"><b>${R?'4. ':''}Answer lines + verification</b> <span class="muted">${r.latency_ms} ms</span><div class="headline" style="font-weight:600;margin:6px 0">${esc(r.headline)}</div>
+    ${r.evidence.map(e=>`<div>${e.verified?pill('verified on page','good'):pill('unverified','bad')} ${esc(e.text)} ${pg(e.page)} ${e.relevance===0?pill('other prior','warn'):''}</div>`).join('')}
+    ${(r.conflicts||[]).map(c=>`<div>${pill('conflict','bad')} ${esc(c.statement.text)} ${pg(c.statement.page)}</div>`).join('')}
+    ${r.rule?`<p class="muted">Headline computed by business rule ${r.rule}.</p>`:''}
+    ${r.trace_url?`<p><a href="${r.trace_url}" target="_blank">Open this question's trace in Langfuse</a> <span class="muted">(spans: access filter, expansion, each ranker, fusion, threshold, selection; scores: citations_verified, answer_found)</span></p>`:''}</div>`;
+  out.innerHTML = h;
+}
+
+async function doUpload(){
+  const f = $('#file').files[0]; if(!f){ $('#upMsg').textContent='Choose a PDF first.'; return; }
+  const fd = new FormData(); fd.append('file', f); fd.append('claim', $('#upClaim').value || f.name.replace(/\.pdf$/i,'')); fd.append('date_of_loss', $('#upDol').value); fd.append('policy', $('#upPol').value);
+  const r = await fetch('/api/upload', {method:'POST', body:fd}); job = await r.json(); poll();
+}
+async function runSample(){ job = await api(`/api/run_sample/${claim()}`, {}); poll(); }
+async function poll(){
+  $('#upMsg').textContent = `Processing ${job.file} ...`; view='extract';
+  const tick = async () => {
+    job = await api(`/api/jobs/${job.id}`); stepsUI();
+    if(job.status==='running'){ setTimeout(tick, 700); return; }
+    if(job.status==='error'){ $('#upMsg').textContent = job.error; return; }
+    $('#upMsg').textContent = `Done in ${job.seconds}s: ${job.claim}`;
+    await loadClaims(job.claim); job = null; go('extract');
+  };
+  tick();
+}
+async function loadClaims(sel){
+  const c = await api('/api/claims');
+  $('#claim').innerHTML = c.claims.map(x=>`<option ${x.claim===sel?'selected':''}>${x.claim}</option>`).join('');
+  TRACE = await api(`/api/trace/${claim()}`); stepsUI();
+}
+(async () => {
+  await loadClaims('CLM-2026-0731');
+  api('/api/observability').then(o => { $('#lf').textContent = o.enabled ? 'Langfuse tracing on' : 'Langfuse off'; });
+  $('#claim').onchange = async () => { TRACE = await api(`/api/trace/${claim()}`); stepsUI(); render(); };
+  $('#role').onchange = render;
+  go('chunk');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claims Workspace</title>
+<style>
+:root{--bg:#f4f5f7;--panel:#fff;--ink:#1c2230;--muted:#667085;--line:#e4e7ec;--brand:#1d3d6e;--brand-bg:#e8eef8;--accent:#2563eb;
+--bad:#b42318;--bad-bg:#fef3f2;--warn:#93370d;--warn-bg:#fffaeb;--good:#067647;--good-bg:#ecfdf3}
+@media (prefers-color-scheme:dark){:root{--bg:#12151b;--panel:#1b2029;--ink:#e6e9ef;--muted:#98a2b3;--line:#2c3340;--brand:#9db9e8;--brand-bg:#1d2a40;--accent:#7aa7ff;
+--bad:#f97066;--bad-bg:#3a1815;--warn:#fdb022;--warn-bg:#3a2a0c;--good:#47cd89;--good-bg:#0f2e21}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink)}
+.top{background:var(--brand);color:#fff;display:flex;align-items:center;gap:16px;padding:10px 22px;flex-wrap:wrap}
+@media (prefers-color-scheme:dark){.top{background:#0d1626}}
+.top b{font-size:16px;letter-spacing:.01em}.top .sp{flex:1}.top select{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.top select option{color:#000}
+select,input,button,textarea{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:7px 11px}
+button{cursor:pointer}button.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+.page{max-width:1240px;margin:0 auto;padding:18px 22px}
+.claimhead{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:14px;align-items:center}
+.claimhead h1{margin:0;font-size:20px}.claimhead .k{font-size:12px;color:var(--muted)}.claimhead .v{font-weight:600}
+.deadline{background:var(--bad-bg);color:var(--bad);border-radius:10px;padding:8px 12px;text-align:center}.deadline b{font-size:22px;display:block;line-height:1.1}
+.grid{display:grid;grid-template-columns:1fr 380px;gap:16px;margin-top:16px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:16px}
+.card h2{font-size:15px;margin:0 0 10px}
+.alert{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.alert:first-of-type{border-top:0}
+.alert .ic{width:8px;border-radius:4px;flex:none}.alert.critical .ic{background:var(--bad)}.alert.warning .ic{background:var(--warn)}
+.alert .m{flex:1}.alert .why{color:var(--muted);font-size:13px}
+.cite{font-size:12px;background:var(--brand-bg);color:var(--brand);border:0;border-radius:6px;padding:1px 7px;margin:2px 2px 0 0;cursor:pointer}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:-4px 0 12px}.tabs button{border:0;background:none;padding:8px 12px;border-bottom:2px solid transparent;border-radius:0;color:var(--muted)}
+.tabs button.on{color:var(--ink);border-color:var(--accent);font-weight:600}
+.ask{display:flex;gap:8px}.ask input{flex:1}
+.sugg button{font-size:13px;background:transparent;margin:6px 6px 0 0;padding:4px 10px;color:var(--accent)}
+.msg{margin-top:14px}.q{font-weight:600}.a{margin-top:4px}.ev{border-left:3px solid var(--line);padding:4px 10px;margin:6px 0;font-size:14px}
+.ev.conflict{border-color:var(--bad)}
+.dtoggle{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);white-space:nowrap}.dtoggle input{margin:0}
+.detail-box{display:none;margin-top:10px;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;background:var(--bg)}
+#chat.detail .detail-box{display:block}.dh{font-weight:600;font-size:13px;margin-bottom:4px}
+a{color:var(--accent)}.dt .tag{margin-left:0;white-space:nowrap}
+.dt{font-size:13px}.dt th{width:130px}.dt.chunks th{width:auto}.dt.chunks td:first-child{width:24px}.dt.chunks td:nth-child(2){width:120px}.dt.chunks td:nth-child(4){width:230px}.dt.chunks td:nth-child(5){width:110px}
+.sc div{display:grid;grid-template-columns:1fr 52px 62px;gap:4px}.sc b{color:var(--ink);font-weight:600;text-align:right}.sc i{font-style:normal;text-align:right}.sc .fz{border-top:1px solid var(--line);margin-top:3px;padding-top:3px}
+.chunk{white-space:pre-wrap;max-height:9em;overflow:auto;font-size:12.5px}
+.term{display:inline-block;padding:0 6px;border-radius:5px;background:var(--brand-bg);color:var(--brand);margin:1px}.term.added{background:var(--warn-bg);color:var(--warn)}.small{font-size:13px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{color:var(--muted);font-weight:500;width:170px}
+.docs details{border-top:1px solid var(--line);padding:6px 0}.docs summary{cursor:pointer;display:flex;justify-content:space-between}
+.docs .d{display:flex;justify-content:space-between;gap:8px;padding:3px 0 3px 14px;font-size:14px}.docs .d button{background:none;border:0;color:var(--accent);padding:0;text-align:left}
+.tag{display:inline-block;font-size:11.5px;border-radius:999px;padding:1px 8px;margin-left:4px}.t-ok{background:var(--good-bg);color:var(--good)}.t-warn{background:var(--warn-bg);color:var(--warn)}.t-bad{background:var(--bad-bg);color:var(--bad)}
+#viewer{position:fixed;top:0;right:0;width:min(640px,100%);height:100%;background:var(--panel);border-left:1px solid var(--line);transform:translateX(100%);transition:.2s;z-index:9;display:flex;flex-direction:column}
+#viewer.open{transform:none}#viewer .vh{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line)}#viewer .vb{overflow:auto;padding:12px}
+.pagebox{position:relative}.pagebox img{width:100%;display:block;border:1px solid var(--line);border-radius:6px}.pagebox svg{position:absolute;inset:0;width:100%;height:100%}
+.decision textarea{width:100%;min-height:70px;margin-top:6px}
+.progress{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-top:8px}.progress i{display:block;height:100%;background:var(--accent);transition:width .4s}
+@media (max-width:980px){.grid{grid-template-columns:1fr}.claimhead{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="top"><b>Northgate Mutual &middot; Claims Workspace</b><span class="sp"></span>
+  <select id="claim" aria-label="Claim"></select>
+  <select id="role" aria-label="Signed in as"><option value="adjuster">K. Brennan &middot; Adjuster</option><option value="siu">R. Lindqvist &middot; SIU</option><option value="legal">Litigation &middot; Legal</option></select>
+</div>
+<div class="page">
+  <div class="claimhead" id="head"></div>
+  <div class="grid">
+    <div>
+      <div class="card">
+        <div class="tabs" id="tabs"></div>
+        <div id="tab"></div>
+      </div>
+    </div>
+    <div>
+      <div class="card"><h2>Needs your attention</h2><div id="alerts"></div></div>
+      <div class="card decision"><h2>Record a decision</h2>
+        <div class="small">The system never settles, denies or reduces a claim. Your decision and reason go into the claim's audit record.</div>
+        <select id="dAction" style="margin-top:8px;width:100%"><option>Respond to demand with counter-offer</option><option>Request prior records from counsel</option><option>Accept demand</option><option>Refer to litigation</option></select>
+        <textarea id="dNote" placeholder="Your reason (required)"></textarea>
+        <button class="pri" onclick="decide()">Record decision</button> <span class="small" id="dMsg"></span>
+      </div>
+      <div class="card"><h2>Add documents</h2>
+        <input type="file" id="file" accept="application/pdf" style="width:100%">
+        <button style="margin-top:8px" onclick="upload()">Upload to this claim</button>
+        <div class="small" id="upMsg">PDFs are read, checked for duplicates and filed automatically.</div>
+        <div class="progress" id="prog" hidden><i style="width:0"></i></div>
+      </div>
+    </div>
+  </div>
+</div>
+<aside id="viewer"><div class="vh"><b id="vt">Page</b><span style="flex:1"></span><button onclick="openPage(CUR-1)">&#8592;</button><button onclick="openPage(CUR+1)">&#8594;</button><button onclick="closeV()">Close</button></div><div class="vb" id="vb"></div></aside>
+<script>
+let DETAIL = (()=>{ try { return localStorage.getItem('cfi-detail')==='1'; } catch(e){ return false; } })();
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const api = async (u, b) => { const r = await fetch(u, b ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(b)} : {}); if(!r.ok) throw new Error(r.status); return r.json(); };
+const claim = () => $('#claim').value, role = () => $('#role').value;
+const cite = (n, hl='') => `<button class="cite" onclick='openPage(${n}, ${JSON.stringify(hl)})'>p.${n}</button>`;
+const fmtDate = s => s ? new Date(s+'T00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'}) : '-';
+let TAB = 'ask', CUR = 1, HEAD;
+
+// plain-language wording for rule findings
+const PLAIN = {
+  'CLM-01': f => ['Respond to the time-limited demand', f.message.replace('Time-limited demand: ','')],
+  'CLM-03': f => ['Demand equals the policy limit', 'Missing the deadline without a written response creates excess-exposure risk for the insured.'],
+  'CLM-02': f => ['Prior back injury conflicts with what the claimant said', `${f.detail.statements.length} statements deny any prior back problem; records from 2022 show a lumbar strain, therapy and a workers' comp claim.`],
+  'BIL-01': f => ['A bill was submitted twice', f.message],
+  'BIL-02': f => ['Therapy charges far above the fee schedule', f.message.replace(/\(codes[^)]*\);/,'-')],
+  'MED-02': f => ['Gap in treatment before the demand', f.message],
+  'ING-02': f => ['Pages to check by eye', f.message],
+};
+
+async function loadHead(){
+  HEAD = await api(`/api/claim/${claim()}?role=${role()}`);
+  const dl = HEAD.findings.find(f=>f.rule==='CLM-01');
+  const days = dl ? Math.round((new Date(dl.detail.deadline) - new Date(new Date().toDateString()))/864e5) : null;
+  $('#head').innerHTML = `<div><div class="k">${esc(HEAD.claim)} &middot; Bodily injury &middot; ${esc(HEAD.state||'')}</div><h1>${esc(HEAD.claimant||'Claimant')} v. ${esc(HEAD.insured||'Insured')}</h1><div class="small">${esc(HEAD.location||'')}</div></div>
+    <div><div class="k">Date of loss</div><div class="v">${fmtDate(HEAD.date_of_loss)}</div></div>
+    <div><div class="k">Policy</div><div class="v">${esc(HEAD.policy||'-')}</div><div class="small">BI ${esc((HEAD.limits['bodily injury']||'').split(' per person')[0])} per person</div></div>
+    <div><div class="k">File</div><div class="v">${HEAD.pages} pages</div><div class="small">${HEAD.documents} documents</div></div>
+    ${dl?`<div class="deadline"><b>${days} days</b>to respond to demand<br><span class="small" style="color:inherit">by ${fmtDate(dl.detail.deadline)}</span></div>`:'<div></div>'}`;
+  const show = HEAD.findings.filter(f=>['critical','warning'].includes(f.severity) && PLAIN[f.rule]);
+  $('#alerts').innerHTML = show.map(f=>{const [t,w]=PLAIN[f.rule](f); return `<div class="alert ${f.severity}"><span class="ic"></span><div class="m"><div><b>${esc(t)}</b></div><div class="why">${esc(w)}</div><div>${f.pages.slice(0,6).map(n=>cite(n)).join('')}</div></div></div>`}).join('') || '<div class="small">Nothing needs attention.</div>';
+}
+
+function tabs(){
+  $('#tabs').innerHTML = [['ask','Ask the file'],['summary','Summary'],['docs','Documents'],['timeline','Medical timeline']].map(([k,l])=>`<button class="${k===TAB?'on':''}" onclick="TAB='${k}';tabs();renderTab()">${l}</button>`).join('');
+}
+async function renderTab(){
+  const el = $('#tab');
+  if(TAB==='ask'){
+    const qs = ['Does the claimant have any prior back injuries?','What did the MRI show?','What did the IME conclude about causation?','How much is claimed for lost wages?','When is the deadline to respond to the demand?','Was the claimant wearing a seatbelt?'];
+    el.innerHTML = `<div class="ask"><input id="q" placeholder="Ask anything about this claim file" onkeydown="if(event.key==='Enter')ask()"><button class="pri" onclick="ask()">Ask</button><label class="dtoggle"><input type="checkbox" id="detail" ${DETAIL?'checked':''} onchange="setDetail(this.checked)"> View detailed results</label></div>
+      <div class="sugg">${qs.map(q=>`<button onclick="$('#q').value=this.textContent;ask()">${esc(q)}</button>`).join('')}</div><div id="chat" class="${DETAIL?'detail':''}"></div>`;
+  }
+  if(TAB==='summary'){
+    el.innerHTML = '<div class="small">Building summary...</div>';
+    const s = await api(`/api/summary/${claim()}?role=${role()}`);
+    const rows = (label, items) => `<tr><th>${label}</th><td>${(items||[]).length?items.map(i=>`<div>${esc(i.text)} ${cite(i.page,i.text)}</div>`).join(''):'<span class="small">Not found in the file</span>'}</td></tr>`;
+    const pr = s.prior_injuries;
+    el.innerHTML = `<table>${rows('Liability', s.liability)}${rows('Injuries (after loss)', s.diagnoses)}
+      <tr><th>Prior history</th><td><b>${esc(pr.headline)}</b>${pr.evidence.filter(e=>e.relevance!==0).slice(0,6).map(e=>`<div class="ev">${esc(e.text)} ${cite(e.page,e.text)}</div>`).join('')}
+        ${pr.conflicts.slice(0,4).map(c=>`<div class="ev conflict">Said: "${esc(c.statement.text)}" ${cite(c.statement.page,c.statement.text)}</div>`).join('')}<div class="small">${pr.pages_searched} pages checked</div></td></tr>
+      <tr><th>Treatment</th><td>${s.providers.map(p=>`<div>${esc(p.name)} <span class="small">${p.visits} visit date(s), ${fmtDate(p.first)} - ${fmtDate(p.last)}</span> ${cite(p.first_page)}</div>`).join('')}</td></tr>
+      <tr><th>Medical billed</th><td>${esc(s.medical_billed.text)} ${s.medical_billed.pages.slice(0,4).map(n=>cite(n)).join('')}</td></tr>
+      ${rows('Lost wages', s.lost_wages)}${rows('Demand', s.demand)}${rows('IME opinion', s.ime_opinion)}${rows('Representation', s.attorney)}
+      ${s.open_items.length?`<tr><th>Open items</th><td>${s.open_items.map(x=>`<div>${esc(x)}</div>`).join('')}</td></tr>`:''}</table>
+      <div class="small" style="margin-top:8px">Every line links to the page it came from.</div>`;
+  }
+  if(TAB==='docs'){
+    const docs = await api(`/api/documents/${claim()}?role=${role()}`);
+    const GROUP = {medical_record:'Medical records',imaging:'Imaging',medical_bill:'Bills',pharmacy:'Medical records',lab_report:'Medical records',
+      demand_letter:'Legal and demand',attorney_letter:'Legal and demand',legal_privileged:'Legal and demand',ime_report:'Medical records',
+      recorded_statement:'Investigation',police_report:'Investigation',fnol:'Investigation',photos:'Investigation',repair_estimate:'Investigation',prior_claims_report:'Investigation',siu_note:'Investigation',
+      adjuster_notes:'Claim notes and letters',correspondence:'Claim notes and letters',authorization:'Claim notes and letters',wage_loss:'Wage loss',lien:'Liens'};
+    const g = {}; docs.forEach(d=>(g[GROUP[d.type]||'Other']=g[GROUP[d.type]||'Other']||[]).push(d));
+    el.innerHTML = `<div class="docs">${Object.entries(g).map(([k,ds])=>`<details ${k==='Investigation'?'open':''}><summary><b>${k}</b><span class="small">${ds.length} documents, ${ds.reduce((a,d)=>a+d.pages.length,0)} pages</span></summary>
+      ${ds.map(d=>`<div class="d"><span>${d.restricted?'<span class="small">Restricted document</span>':`<button onclick="openPage(${d.pages[0]})">${esc(d.title)}</button>`}${d.duplicate?'<span class="tag t-warn">copy</span>':''}${d.ocr?'<span class="tag t-ok">scanned</span>':''}</span><span class="small">${d.date?fmtDate(d.date)+' &middot; ':''}p.${d.pages[0]}${d.pages.length>1?'-'+d.pages.at(-1):''}</span></div>`).join('')}</details>`).join('')}</div>`;
+  }
+  if(TAB==='timeline'){
+    const docs = (await api(`/api/documents/${claim()}?role=${role()}`)).filter(d=>d.date && !d.duplicate && !d.restricted && ['medical_record','imaging','ime_report'].includes(d.type));
+    docs.sort((a,b)=>a.date.localeCompare(b.date));
+    const dol = HEAD.date_of_loss;
+    let crossed = false;
+    el.innerHTML = `<table>${docs.map(d=>{let m=''; if(!crossed && d.date>=dol){crossed=true; m=`<tr><td colspan=2 style="background:var(--bad-bg);color:var(--bad);font-weight:600">${fmtDate(dol)} &middot; Date of loss</td></tr>`;}
+      return m+`<tr><th style="width:120px">${fmtDate(d.date)}</th><td><button class="cite" style="font-size:14px" onclick="openPage(${d.pages[0]})">${esc(d.title)}</button>${d.date<dol?'<span class="tag t-warn">before loss</span>':''}${d.ocr?'<span class="tag t-ok">scanned</span>':''}</td></tr>`}).join('')}</table>`;
+  }
+}
+
+async function ask(){
+  const q = $('#q').value.trim(); if(!q) return;
+  const box = document.createElement('div'); box.className='msg'; box.innerHTML = `<div class="q">${esc(q)}</div><div class="a small">Searching the file...</div>`;
+  $('#chat').prepend(box);
+  const r = await api('/api/ask', {claim:claim(), q, role:role(), debug:true});
+  const ev = r.evidence.filter(e=>e.relevance!==0).slice(0, r.mode==='exhaustive'?6:3);
+  box.querySelector('.a').outerHTML = `<div class="a"><div>${esc(r.headline)}</div>
+    ${ev.map(e=>`<div class="ev">${esc(e.text)} ${cite(e.page,e.text)}</div>`).join('')}
+    ${(r.conflicts||[]).slice(0,4).map(c=>`<div class="ev conflict"><b>Conflicts with:</b> "${esc(c.statement.text)}" ${cite(c.statement.page,c.statement.text)}</div>`).join('')}
+    <div class="small">${r.mode==='blocked'?'Stopped by a guardrail before any search.':r.mode==='exhaustive'?`Checked every one of ${r.pages_searched} pages.`:`Searched ${r.pages_searched} pages.`}${r.mode==='blocked'?'':' Each line links to its source page.'}</div>${details(r)}</div>`;
+}
+
+function setDetail(on){
+  DETAIL = on; $('#chat')?.classList.toggle('detail', on);
+  try { localStorage.setItem('cfi-detail', on?'1':'0'); } catch(e){}
+}
+
+// what the search actually did: the query as sent, how it was expanded, which chunks came back and which were kept
+function firstLayer(r){
+  const L = r.query_layer; if(!L) return '';
+  const g = L.guardrails.map(c=>`<tr><td>${esc(c.check)}</td><td><span class="tag ${c.result==='pass'?'t-ok':'t-bad'}">${c.result}</span></td><td>${esc(c.reason)}</td><td class="small">${esc(c.model)}${c.fallback?' <span class="tag t-warn">fallback</span>':''}${c.ms?` &middot; ${c.ms} ms`:''}${c.cached?' (cached)':''}</td></tr>`).join('');
+  const e = L.expansion;
+  const ex = !e ? '<span class="small">Not run: question was blocked.</span>' : !e.needed
+    ? `<span class="tag">not needed</span> <span class="small">${esc(e.reasons.join('; '))}. Searched as written.</span>`
+    : `<span class="tag t-warn">expanded</span> <span class="small">Why: ${esc(e.reasons.join('; '))} &middot; ${esc(e.model||'')}${e.fallback?' (Gemini timed out, local fallback)':''}${e.ms?` &middot; ${e.ms} ms`:''}${e.cached?' (cached)':''}</span>
+       ${e.error?`<div class="small" style="color:var(--bad)">Expansion failed: ${esc(e.error)}</div>`:''}
+       ${e.rewrites.length?`<div style="margin-top:4px">${e.rewrites.map(x=>`<div class="ev">${esc(x)}</div>`).join('')}</div>`:''}
+       ${e.keywords.length?`<div>${e.keywords.map(k=>`<span class="term added">${esc(k)}</span>`).join(' ')}</div>`:''}`;
+  return `<div class="dh">Layer 1: guardrails</div><table class="dt"><tr><th>Check</th><th>Result</th><th>Detail</th><th>Model</th></tr>${g}</table>
+    <div class="dh" style="margin-top:10px">Layer 1: query expansion</div><div>${ex}</div>`;
+}
+
+function details(r){
+  if(r.mode==='blocked') return `<div class="detail-box">${firstLayer(r)}</div>`;
+  if(r.mode==='exhaustive'){
+    return `<div class="detail-box">${firstLayer(r)}<div class="dh" style="margin-top:10px">How this was answered</div>
+      <table class="dt"><tr><th>Query</th><td>${esc(r.query)}</td></tr>
+      <tr><th>Method</th><td>No search ranking: a "prior history" question reads every page dated before the date of loss</td></tr>
+      <tr><th>Pages read</th><td>${r.pages_searched}</td></tr>
+      <tr><th>Pages with evidence</th><td>${(r.evidence_pages||[]).map(n=>cite(n)).join('')||'none'}</td></tr></table></div>`;
+  }
+  const d = r.retrieval; if(!d) return '';
+  const thr = Object.fromEntries((d.threshold||[]).map(t=>[t.chunk,t]));
+  const used = new Set(r.evidence.map(e=>e.page));
+  const NAMES = {bm25:'BM25 (lexical)', tfidf:'TF-IDF (lexical)', vector:'Vector (semantic)'};
+  const rows = d.fused.map((c,i)=>{
+    const t = thr[c.chunk] || {};
+    const status = t.kept===false ? '<span class="tag t-bad">dropped</span>' : used.has(c.page) ? '<span class="tag t-ok">used in answer</span>' : '<span class="tag">kept</span>';
+    return `<tr><td>${i+1}</td><td>${cite(c.page)}<div class="small">${esc(c.section||'')}</div></td>
+      <td><div class="chunk">${esc(c.full_text||c.text)}</div></td>
+      <td class="small sc">${['bm25','tfidf','vector'].filter(n=>n in (c.ranker_score||{})).map(n=>{const k=(c.ranker_rank||{})[n], v=c.ranker_score[n];
+        return `<div><span>${NAMES[n]}</span><b>${v?v.toFixed(n==='bm25'?2:3):'-'}</b><i>${k?'#'+k:'not found'}</i></div>`}).join('')}
+        <div class="fz"><span>fused (RRF)</span><b>${c.rrf.toFixed(4)}</b><i>${c.rank_before_rerank?'#'+c.rank_before_rerank:''}</i></div>
+        ${c.rerank_score!=null?`<div class="fz"><span>reranker</span><b>${c.rerank_score.toFixed(2)}</b><i>#${i+1}</i></div>`:''}</td>
+      <td>${status}<div class="small">match ${t.coverage!=null?Math.round(t.coverage*100)+'%':'-'}</div></td></tr>`;
+  }).join('');
+  const rr = d.rerank;
+  return `<div class="detail-box">${firstLayer(r)}<div class="dh" style="margin-top:10px">Layer 2: search</div>
+    <table class="dt">
+      <tr><th>Query searched</th><td>${esc(r.query)}</td></tr>
+      <tr><th>Search terms</th><td>${(d.expanded_terms||[]).map(t=>`<span class="term ${d.base_terms.includes(t)?'':'added'}">${esc(t)}</span>`).join(' ')}<div class="small">Shaded terms were added as synonyms</div></td></tr>
+      <tr><th>Searched</th><td>${d.candidates} chunks &middot; ${d.blocked_by_role} hidden for your role &middot; ${d.duplicates_skipped} duplicate copies skipped</td></tr>
+      <tr><th>Reranker</th><td>${rr?`${esc(rr.model)}${rr.fallback?' <span class="tag t-warn">local fallback</span>':''} &middot; re-scored the top ${rr.depth} chunks, blended in at weight ${rr.weight} &middot; ${rr.ms} ms${rr.cached?' (cached)':''}`:'off'}</td></tr>
+      <tr><th>Time</th><td>${r.latency_ms} ms${r.trace_url?` &middot; <a href="${r.trace_url}" target="_blank">open trace in Langfuse</a>`:''}</td></tr></table>
+    <div class="dh" style="margin-top:10px">Chunks retrieved (${d.fused.length})</div>
+    <table class="dt chunks"><tr><th>#</th><th>Page</th><th>Chunk text</th><th>Scores and rank per method</th><th>Result</th></tr>${rows}</table>
+    <div class="small">BM25: keyword score, no upper limit. TF-IDF and Vector: similarity from 0 to 1. Each method's rank turns into 1/(60+rank) and the three are added up (RRF, reciprocal rank fusion) to give the final order. The reranker then reads the question with each of the top 10 chunks; its order is blended with the search order (reranker at half weight), which tested better than letting it override.<br>Match = share of the question's words found on the page; below 40% the chunk is dropped.</div></div>`;
+}
+
+async function openPage(n, hl){
+  if(n<1 || n>(HEAD?.pages||9999)) return;
+  CUR = n; $('#viewer').classList.add('open'); $('#vt').textContent = `Page ${n}`;
+  let p;
+  try { p = await api(`/api/page/${claim()}/${n}?role=${role()}`); }
+  catch(e){ $('#vb').innerHTML = '<p>This page is restricted for your role.</p>'; return; }
+  $('#vt').textContent = `Page ${n} - ${p.title}`;
+  let marks = '';
+  if(hl){ const key = hl.split(' (date of service')[0].replace(/^Rule CLM-01.*/,'').slice(0,40).toLowerCase();
+    const norm = s => s.replace(/\s*\|\s*/g,' ').replace(/\s+/g,' ').toLowerCase();
+    p.blocks.filter(b=>key && norm(b.text).includes(norm(key).slice(0,34))).forEach(b=>{ marks += `<rect x="${b.bbox[0]-3}" y="${b.bbox[1]-2}" width="${b.bbox[2]-b.bbox[0]+6}" height="${b.bbox[3]-b.bbox[1]+4}" fill="#facc15" fill-opacity=".35" stroke="#ca8a04"/>`; }); }
+  $('#vb').innerHTML = `<div class="small" style="margin-bottom:6px">${p.date?'Dated '+fmtDate(p.date)+' &middot; ':''}${p.status==='ocr'?'Scanned page, read by OCR &middot; ':''}${p.duplicate_of?'Copy of page '+p.duplicate_of+' &middot; ':''}Identifiers masked</div>
+    <div class="pagebox"><img src="/api/page_image/${claim()}/${n}?role=${role()}&dpi=120" alt="Page ${n}"><svg viewBox="0 0 ${p.width} ${p.height}" preserveAspectRatio="none">${marks}</svg></div>`;
+}
+function closeV(){ $('#viewer').classList.remove('open'); }
+
+async function decide(){
+  const note = $('#dNote').value.trim(); if(!note){ $('#dMsg').textContent='Add your reason first.'; return; }
+  await api('/api/decision', {claim:claim(), action:$('#dAction').value, note, role:role()});
+  $('#dMsg').textContent = 'Recorded in the audit trail.'; $('#dNote').value='';
+}
+async function upload(){
+  const f = $('#file').files[0]; if(!f){ $('#upMsg').textContent='Choose a PDF first.'; return; }
+  const fd = new FormData(); fd.append('file', f); fd.append('claim', claim());
+  let job = await (await fetch('/api/upload', {method:'POST', body:fd})).json();
+  const bar = $('#prog'); bar.hidden = false;
+  const labels = ['Reading pages','Sorting documents','Checking for duplicates','Protecting sensitive pages','Preparing search','Indexing','Checking claim rules'];
+  const tick = async () => { job = await api(`/api/jobs/${job.id}`);
+    bar.firstElementChild.style.width = (job.steps.length/7*100)+'%';
+    $('#upMsg').textContent = job.status==='running' ? labels[Math.min(job.steps.length,6)]+'...' : job.status==='done' ? 'Filed. The summary and alerts are up to date.' : (job.error||'');
+    if(job.status==='running') setTimeout(tick, 700); else if(job.status==='done'){ loadHead(); renderTab(); } };
+  tick();
+}
+
+(async () => {
+  const c = await api('/api/claims');
+  $('#claim').innerHTML = c.claims.map(x=>`<option ${x.claim==='CLM-2026-0731'?'selected':''}>${x.claim}</option>`).join('');
+  $('#claim').onchange = $('#role').onchange = async () => { closeV(); await loadHead(); renderTab(); };
+  tabs(); await loadHead(); renderTab();
+})();
+</script>
+</body>
+</html>

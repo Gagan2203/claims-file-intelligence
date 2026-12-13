@@ -1,0 +1,1188 @@
+{
+ "claim": "CLM-2026-0902",
+ "spec": {
+  "claim": "CLM-2026-0902",
+  "claimant": "Angela Ruiz",
+  "sex": "F",
+  "age": "38",
+  "dob": "02/14/1988",
+  "insured": "Mark Delaney",
+  "policy": "PA-AUTO-311852",
+  "state": "PA",
+  "dol": "2026-04-09",
+  "region": "cervical",
+  "secondary": "shoulder",
+  "location": "Route 22 and Colonial Rd, Harrisburg, PA",
+  "mechanism": "rear-ended while stopped in traffic",
+  "attorney": "Carver & Lutz, P.C.",
+  "atty_name": "Dana Lutz, Esq.",
+  "limit": "50000",
+  "demand": "50000",
+  "days": "30",
+  "received": "2026-11-30",
+  "job": "dental hygienist",
+  "weekly": "1240.0",
+  "weeks": "9",
+  "surgery": "False",
+  "siu": "False",
+  "prior_year": "2023"
+ },
+ "documents": [
+  {
+   "document": "First notice of loss",
+   "kind": "paper",
+   "first_page": 1,
+   "last_page": 1
+  },
+  {
+   "document": "Police crash report",
+   "kind": "paper",
+   "first_page": 2,
+   "last_page": 2,
+   "officer": "Cpl. D. Fairfax #3307",
+   "witness": "Omar Haddad"
+  },
+  {
+   "document": "Recorded statement",
+   "kind": "paper",
+   "first_page": 3,
+   "last_page": 3
+  },
+  {
+   "document": "Emergency Department Report (Closed Head Injury)",
+   "kind": "er",
+   "first_page": 4,
+   "last_page": 5,
+   "sample": "Closed Head Injury",
+   "specialty": "Emergency Room Reports",
+   "date": "2026-04-09",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Status post motor vehicle accident."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 38-year-old white female who is status post a high-speed motor vehicle accident in which she was ejected from the vehicle.  She denies loss of consciousness, although the EMT people report that she did have loss of consciousness.  The patient was stable en route.  Upon arrival, she complained of headache."
+    ],
+    [
+     "Past Medical History",
+     "Medical:  None.  Surgical:  None."
+    ],
+    [
+     "Cardiac",
+     "No history.  PULMONARY:  Some morning cough.  (Patient is a smoker.)"
+    ],
+    [
+     "Medications",
+     "None."
+    ],
+    [
+     "Allergies",
+     "ALLERGIC TO PENICILLIN, CAUSES SKIN RASH."
+    ],
+    [
+     "Physical Examination",
+     "VITAL SIGNS:  Blood pressure 120/80, pulse 82, respirations 20, temperature 36.8\u00b0."
+    ],
+    [
+     "Heent",
+     "Contusion over right occipital area.  Tympanic membranes benign."
+    ],
+    [
+     "Neck",
+     "Nontender."
+    ],
+    [
+     "Chest",
+     "Atraumatic, nontender."
+    ],
+    [
+     "Lungs",
+     "Clear to auscultation and percussion."
+    ],
+    [
+     "Abdomen",
+     "Flat, soft, and nontender."
+    ],
+    [
+     "Back",
+     "Atraumatic, nontender."
+    ],
+    [
+     "Pelvis",
+     "Stable"
+    ],
+    [
+     "Extremities",
+     "Contusion over right forearm.  No bone deformity or crepitus."
+    ],
+    [
+     "Rectal",
+     "Normal sphincter tone; guaiac negative."
+    ],
+    [
+     "Neurologic",
+     "Glasgow coma scale 15.  Pupils equal, round, reactive to light.  Patient moves all 4 extremities without focal deficit."
+    ],
+    [
+     "Laboratory Data",
+     "Serial hematocrits 42.4, and 40.4.  White blood count 6.3.  Ethanol:  None.  Amylase 66.  Urinalysis normal.  PT 12.6, PTT 29.  Chem-7 panel within normal limits. X-rays of cervical spine and lumbosacral spine within normal limits.  X-rays of pelvis and chest within normal limits."
+    ],
+    [
+     "Assessment",
+     "1.  Closed head injury. 2.  Rule out intra-abdominal injury."
+    ],
+    [
+     "Plan",
+     "The patient will be admitted to the trauma surgery service for continued evaluation and treatment for closed head injury as well as possible intra-abdominal injury."
+    ]
+   ]
+  },
+  {
+   "document": "History And Physical Consultation (Discharge Summary - Multiple Trauma)",
+   "kind": "consult",
+   "first_page": 6,
+   "last_page": 7,
+   "sample": "Discharge Summary - Multiple Trauma",
+   "specialty": "General Medicine",
+   "date": "2026-04-20",
+   "faxed": false,
+   "sections": [
+    [
+     "Admitting Diagnosis",
+     "Aftercare of multiple trauma from an motor vehicle accident."
+    ],
+    [
+     "Discharge Diagnoses",
+     "1.  Aftercare following surgery for injury and trauma. 2.  Decubitus ulcer, lower back. 3.  Alcohol induced persisting dementia. 4.  Anemia. 5.  Hypokalemia. 6.  Aftercare healing traumatic fracture of the lower arm. 7.  Alcohol abuse, not otherwise specified. 8.  Aftercare healing traumatic lower leg fracture. 9.  Open wound of the scalp. 10.  Cervical disk displacement with myelopathy. 11.  Epis"
+    ],
+    [
+     "Principal Procedures",
+     "None."
+    ],
+    [
+     "History Of Present Illness",
+     "As per Dr. X without any changes or corrections."
+    ],
+    [
+     "Hospital Course",
+     "This is a 38-year-old female, who is initially transferred from Medical Center after treatment for multiple fractures after a motor vehicle accident.  She had a left tibial plateau fracture, right forearm fracture with ORIF, head laceration, and initially some symptoms of head injury.  When she was initially transferred to HealthSouth, she was status post ORIF for her right forearm.  She had a bra"
+    ],
+    [
+     "Medications",
+     "On discharge included:1.  Calcium with vitamin D 1 tablet twice a day. 2.  Ferrous sulfate 325 mg t.i.d. 3.  Multivitamin 1 daily. 4.  She was on nicotine patch 21 mg per 24 hour. 5.  She was on Seroquel 25 mg at bedtime. 6.  She was on Xenaderm for her sacral pressure ulcer. 7.  She was on Vicodin p.r.n. for pain. 8.  Ativan 1 mg b.i.d. for anxiety and otherwise she is doing quite well. The patie"
+    ]
+   ]
+  },
+  {
+   "document": "Radiology Report (X-RAY - Neck Soft Tissues)",
+   "kind": "xray",
+   "first_page": 8,
+   "last_page": 8,
+   "sample": "X-RAY - Neck Soft Tissues",
+   "specialty": "Radiology",
+   "date": "2026-05-01",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "Two views of the soft tissues of the neck."
+    ],
+    [
+     "History",
+     "Patient has swelling of the left side of her neck."
+    ],
+    [
+     "Technique",
+     "Frontal and lateral views of the soft tissues of the neck were evaluated. There were no soft tissues of the neck radiographs for comparison. However, there was an ultrasound of the neck performed on the same day."
+    ],
+    [
+     "Findings",
+     "Frontal and lateral views of the soft tissues of the neck were evaluated and reveal there is an asymmetry seen to the left-sided soft tissues of the patient's neck which appear somewhat enlarged when compared to patient's right side. However the trachea appears to be normal caliber and contour.  Lateral views show a patent airway. The adenoids and tonsils appear normal caliber without evidence of "
+    ],
+    [
+     "Impression",
+     "1. Patent airway. No evidence of any soft tissue swelling involving the patient's adenoids/tonsils, epiglottis or aryepiglottic folds. No evidence of any prevertebral soft tissue swelling. 2. Slight asymmetry seen to the soft tissues of the left side of the patient's neck which appears somewhat larger when compared to the right side."
+    ]
+   ]
+  },
+  {
+   "document": "Radiology Report (CT Head and C Spine)",
+   "kind": "xray",
+   "first_page": 9,
+   "last_page": 9,
+   "sample": "CT Head and C Spine",
+   "specialty": "Radiology",
+   "date": "2026-05-07",
+   "faxed": false,
+   "sections": [
+    [
+     "Reason For Exam",
+     "Motor vehicle collision. CT HEAD WITHOUT CONTRAST"
+    ],
+    [
+     "Technique",
+     "Noncontrast axial CT images of the head were obtained."
+    ],
+    [
+     "Findings",
+     "There is no acute intracranial hemorrhage, mass effect, midline shift, or extra-axial fluid collection.  The ventricles and cortical sulci are normal in shape and configuration.  The gray/white matter junctions are well preserved.  There is no calvarial fracture.  The visualized paranasal sinuses and mastoid air cells are clear."
+    ],
+    [
+     "Impression",
+     "Negative for acute intracranial disease. CT CERVICAL SPINE"
+    ],
+    [
+     "Technique",
+     "Noncontrast axial CT images of the cervical spine were obtained.  Sagittal and coronal images were obtained."
+    ],
+    [
+     "Findings",
+     "Straightening of the normal cervical lordosis is compatible with patient position versus muscle spasms.  No fracture or subluxation is seen.  Anterior and posterior osteophyte formation is seen at C5-C6.  No abnormal anterior cervical soft tissue swelling is seen.  No spinal compression is noted.  The atlanto-dens interval is normal.  There is a large retention cyst versus polyp within the right m"
+    ],
+    [
+     "Impression",
+     "1.  Straightening of the normal cervical lordosis compatible with patient positioning versus muscle spasms. 2.  Degenerative disk and joint disease at C5-C6. 3.  Retention cyst versus polyp of the right maxillary sinus."
+    ]
+   ]
+  },
+  {
+   "document": "Mri Report (MRI Cervical Spine - Chiropractic Specific)",
+   "kind": "mri",
+   "first_page": 10,
+   "last_page": 11,
+   "sample": "MRI Cervical Spine - Chiropractic Specific",
+   "specialty": "Radiology",
+   "date": "2026-05-16",
+   "faxed": false,
+   "sections": [
+    [
+     "Findings",
+     "Normal foramen magnum. Normal brainstem-cervical cord junction. There is no tonsillar ectopia. Normal clivus and craniovertebral junction. Normal anterior atlantoaxial articulation. C2-3: There is disc desiccation but no loss of disc space height, disc displacement, endplate spondylosis or uncovertebral joint arthrosis. Normal central canal and intervertebral neural foramina. C3-4: There is disc d"
+    ],
+    [
+     "Impression",
+     "Multilevel degenerative disc disease with uncovertebral joint arthrosis with foraminal compromise as described above. C3-4 posterior central disc herniation of the protrusion type but no cord impingement. C4-5 right posterior lateral disc osteophyte complex with right-sided uncovertebral and apophyseal joint arthrosis with probable radicular impingement upon the right C5 nerve root. C5-6 degenerat"
+    ]
+   ]
+  },
+  {
+   "document": "Mri Report (MRI C-spine)",
+   "kind": "mri",
+   "first_page": 12,
+   "last_page": 12,
+   "sample": "MRI C-spine",
+   "specialty": "Radiology",
+   "date": "2026-05-29",
+   "faxed": false,
+   "sections": [
+    [
+     "Meds",
+     "none. PMH: 1)Bronchitis twice in past year (last 2 months ago). FHX: Father with HTN and h/o strokes at ages 45 and 80; now 38 years old. Mother has DM and is age 38. SHX: Denies Tobacco/ETOH/illicit drug use."
+    ],
+    [
+     "Exam",
+     "BP112/76 HR52 RR16 36.8C,MS: unremarkable. CN: unremarkable. Motor: 5/5 strength throughout except for slowing of right hand fine motor movement. There was mildly increased muscle tone in the RUE and RLE. Sensory: decreased PP below T2 level on left and some dysesthesias below L1 on the left. Coord: positive rebound in RUE. Station/Gait: unremarkable. Reflexes: 3+/3 throughout all four extremities"
+    ],
+    [
+     "Course",
+     "GS, CBC, PT, PTT, ESR, Serum SSA/SSB/dsDNA, B12 were all normal. MRI C-spine, 7/145/93, showed an area of decreased T1 and increased T2 signal at the C4-6 levels within the right lateral spinal cord. The lesion appeared intramedullary and eccentric, and peripherally enhanced with gadolinium. Lumbar puncture, 05/29/2026, revealed the following CSF analysis results: RBC 0, WBC 1 (lymphocyte), Protei"
+    ]
+   ]
+  },
+  {
+   "document": "Mri Report (MRI Shoulder - 4)",
+   "kind": "mri",
+   "first_page": 13,
+   "last_page": 13,
+   "sample": "MRI Shoulder - 4",
+   "specialty": "Radiology",
+   "date": "2026-06-09",
+   "faxed": false,
+   "sections": [
+    [
+     "Exam",
+     "MRI LEFT SHOULDER"
+    ],
+    [
+     "Clinical",
+     "This is a 38-year-old male with pain in the shoulder. Evaluate for rotator cuff tear."
+    ],
+    [
+     "Findings",
+     "Examination was performed on 06/09/2026. There is marked supraspinatus tendinosis and extensive tearing of the substance of the tendon and articular surface, extending into the myotendinous junction as well. There is still a small rim of tendon along the bursal surface, although there may be a small tear at the level of the rotator interval. There is no retracted tendon or muscular atrophy (series"
+    ],
+    [
+     "Impression",
+     "There is extensive supraspinatus tendinosis and partial tearing as described. There is no retracted tendon or muscular atrophy, but there may be a small tear along the anterior edge of the tendon at the level of the rotator interval, and this associated partial tearing of the superior most fibers of the subscapularis tendon.  There is also a high-grade partial tear of the long biceps tendon as it "
+    ]
+   ]
+  },
+  {
+   "document": "Orthopedic Consultation (Cervical Spondylosis - Neuro Consult)",
+   "kind": "ortho",
+   "first_page": 14,
+   "last_page": 15,
+   "sample": "Cervical Spondylosis - Neuro Consult",
+   "specialty": "Orthopedic",
+   "date": "2026-06-16",
+   "faxed": false,
+   "sections": [
+    [
+     "Reason For Neurological Consultation",
+     "Cervical spondylosis and kyphotic deformity.  The patient was seen in conjunction with medical resident Dr. X. I personally obtained the history, performed examination, and generated the impression and plan."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 38-year-old African-American female whose symptoms first started some one and a half years ago with pain in the left shoulder and some neck pain.  This has subsequently resolved.  She started vigorous workouts in November 2005.  In March of this year, she suddenly could not feel her right foot on the bathroom floor and subsequently went to her primary care physician.  By her repor"
+    ],
+    [
+     "Past Medical History",
+     "1.  Ocular migraines. 2.  Myomectomy. 3.  Infertility. 4.  Hyperglycemia. 5.  Asthma. 6.  Hypercholesterolemia."
+    ],
+    [
+     "Medications",
+     "Lipitor, Pulmicort, Allegra, Xopenex, Patanol, Duac topical gel, Loprox cream, and Rhinocort."
+    ],
+    [
+     "Allergies",
+     "Penicillin and aspirin. Family history, social history, and review of systems are discussed above as well as documented in the new patient information sheet.  Of note, she does not drink or smoke.  She is married with two adopted children.  She is a paralegal specialist.  She used to exercise vigorously, but of late has been advised to stop exercising and is currently only walking."
+    ],
+    [
+     "Review Of Systems",
+     "She does complain of mild blurred vision, but these have occurred before and seem associated with headaches."
+    ],
+    [
+     "Physical Examination",
+     "On examination, blood pressure 138/82, pulse 90, respiratory rate 14, and weight 176.5 pounds.  Pain scale is 0.  A full general and neurological examination was personally performed and is documented on the chart.  Of note, she has a normal general examination.  Neurological examination reveals normal cognition and cranial nerve examination including normal jaw jerk.  She has mild postural tremor"
+    ],
+    [
+     "Pertinent Data",
+     "MRI of the brain from 06/16/2026 and MRI of the C-spine from 06/16/2026 and 06/16/2026 were personally reviewed.  MRI of the brain is broadly within normal limits.  MRI of the C-spine reveals large central disc herniation at C6-C7 with evidence of mild cord compression and abnormal signal in the cord suggesting cord edema.  There is also a fairly large disc at C3-C4 with cord deformity and partial"
+    ],
+    [
+     "Impression And Plan",
+     "The patient is a 38-year-old female with cervical spondylosis with a large C6-C7 herniated disc with mild cord compression and signal change at that level.  She has a small disc at C3-C4 with less severe and only subtle cord compression.  History and examination are consistent with signs of a myelopathy. Results were discussed with the patient and her mother.  I am concerned about progressive symp"
+    ]
+   ]
+  },
+  {
+   "document": "Physical therapy daily note 1",
+   "kind": "pt",
+   "first_page": 16,
+   "last_page": 16,
+   "date": "2026-06-20"
+  },
+  {
+   "document": "Physical therapy daily note 2",
+   "kind": "pt",
+   "first_page": 17,
+   "last_page": 17,
+   "date": "2026-06-22"
+  },
+  {
+   "document": "Physical therapy daily note 3",
+   "kind": "pt",
+   "first_page": 18,
+   "last_page": 18,
+   "date": "2026-06-26"
+  },
+  {
+   "document": "Physical therapy daily note 4",
+   "kind": "pt",
+   "first_page": 19,
+   "last_page": 19,
+   "date": "2026-06-30"
+  },
+  {
+   "document": "Physical therapy daily note 5",
+   "kind": "pt",
+   "first_page": 20,
+   "last_page": 20,
+   "date": "2026-07-04"
+  },
+  {
+   "document": "Physical therapy daily note 6",
+   "kind": "pt",
+   "first_page": 21,
+   "last_page": 21,
+   "date": "2026-07-09"
+  },
+  {
+   "document": "Physical therapy daily note 7",
+   "kind": "pt",
+   "first_page": 22,
+   "last_page": 22,
+   "date": "2026-07-13"
+  },
+  {
+   "document": "Physical therapy daily note 8",
+   "kind": "pt",
+   "first_page": 23,
+   "last_page": 23,
+   "date": "2026-07-17"
+  },
+  {
+   "document": "Physical therapy daily note 9",
+   "kind": "pt",
+   "first_page": 24,
+   "last_page": 24,
+   "date": "2026-07-22"
+  },
+  {
+   "document": "Physical therapy daily note 10",
+   "kind": "pt",
+   "first_page": 25,
+   "last_page": 25,
+   "date": "2026-07-24"
+  },
+  {
+   "document": "Physical therapy daily note 11",
+   "kind": "pt",
+   "first_page": 26,
+   "last_page": 26,
+   "date": "2026-07-28"
+  },
+  {
+   "document": "Physical therapy daily note 12",
+   "kind": "pt",
+   "first_page": 27,
+   "last_page": 27,
+   "date": "2026-07-30"
+  },
+  {
+   "document": "Physical therapy daily note 13",
+   "kind": "pt",
+   "first_page": 28,
+   "last_page": 28,
+   "date": "2026-08-04"
+  },
+  {
+   "document": "Physical therapy daily note 14",
+   "kind": "pt",
+   "first_page": 29,
+   "last_page": 29,
+   "date": "2026-08-06"
+  },
+  {
+   "document": "Physical therapy daily note 15",
+   "kind": "pt",
+   "first_page": 30,
+   "last_page": 30,
+   "date": "2026-08-09"
+  },
+  {
+   "document": "Physical therapy daily note 16",
+   "kind": "pt",
+   "first_page": 31,
+   "last_page": 31,
+   "date": "2026-08-11"
+  },
+  {
+   "document": "Physical therapy daily note 17",
+   "kind": "pt",
+   "first_page": 32,
+   "last_page": 32,
+   "date": "2026-08-16"
+  },
+  {
+   "document": "Physical therapy daily note 18",
+   "kind": "pt",
+   "first_page": 33,
+   "last_page": 33,
+   "date": "2026-08-19"
+  },
+  {
+   "document": "Physical therapy daily note 19",
+   "kind": "pt",
+   "first_page": 34,
+   "last_page": 34,
+   "date": "2026-08-24"
+  },
+  {
+   "document": "Physical therapy daily note 20",
+   "kind": "pt",
+   "first_page": 35,
+   "last_page": 35,
+   "date": "2026-08-29"
+  },
+  {
+   "document": "Orthopedic Consultation (Rotator cuff syndrome - H&P)",
+   "kind": "ortho",
+   "first_page": 36,
+   "last_page": 37,
+   "sample": "Rotator cuff syndrome - H&P",
+   "specialty": "Orthopedic",
+   "date": "2026-06-22",
+   "faxed": false,
+   "sections": [
+    [
+     "Chief Complaint",
+     "This 38-year-old female presents today with shoulder pain right.  Location:  She indicates the problem location is the right shoulder diffusely.  Quality:  Quality of the pain is described by the patient as aching, throbbing and tolerable.  Patient relates pain on a scale from 0 to 10 as 5/10.  Severity:  The severity has worsened over the past 3 months.  Timing (onset/frequency):  Onset was gradu"
+    ],
+    [
+     "Allergies",
+     "No known medical allergies."
+    ],
+    [
+     "Medication History",
+     "None."
+    ],
+    [
+     "Past Medical History",
+     "Childhood Illnesses: (+) strep throat (+) mumps (+) chickenpox"
+    ],
+    [
+     "Past Surgical History",
+     "No previous surgeries."
+    ],
+    [
+     "Family History",
+     "Patient admits a family history of arthritis associated with mother."
+    ],
+    [
+     "Social History",
+     "Patient denies smoking, alcohol abuse, illicit drug use and STDs."
+    ],
+    [
+     "Review Of Systems",
+     "Musculoskeletal: (+) joint or musculoskeletal symptoms (+) stiffness in AM. Psychiatric: (-) psychiatric or emotional difficulties. Eyes: (-) visual disturbance or change. Neurological: (-) neurological symptoms or problems Endocrine: (-) endocrine-related symptoms. Allergic / Immunologic: (-) allergic or immunologic symptoms. Ears, Nose, Mouth, Throat: (-) symptoms involving ear, nose, mouth, or "
+    ],
+    [
+     "Impression",
+     "Rotator cuff syndrome, right."
+    ],
+    [
+     "Plan",
+     "Diagnosis of a rotator cuff tendinitis and shoulder impingement were discussed.  I noted that this is a very common condition resulting in significant difficulties with use of the arm.  Several treatment options and their potential benefits were described.  Nonsteroidal anti-inflammatories can be helpful but typically are slow acting.  Cortisone shots can be very effective and are quite safe.  Oft"
+    ],
+    [
+     "Prescriptions",
+     "Vioxx Dosage:  25 mg tablet Sig:  TID Dispense:  60 Refills:  0 Allow Generic:  Yes"
+    ],
+    [
+     "Patient Instructions",
+     "Patient was instructed to restrict activity.  Patient was given instructions on RICE therapy."
+    ]
+   ]
+  },
+  {
+   "document": "Electrodiagnostic Study Report (EMG/Nerve Conduction Study - 5)",
+   "kind": "emg",
+   "first_page": 38,
+   "last_page": 38,
+   "sample": "EMG/Nerve Conduction Study - 5",
+   "specialty": "Radiology",
+   "date": "2026-06-27",
+   "faxed": false,
+   "sections": [
+    [
+     "Nerve Conduction Studies",
+     "The right median palmar sensory distal latencies are minimally prolonged with minimally attenuated evoked response amplitude.  Bilateral tibial motor nerves could not be obtained (technical).  The remaining nerves tested revealed normal distal latencies, evoked response amplitudes, conduction velocities, F-waves, and H. reflexes."
+    ],
+    [
+     "Needle Emg",
+     "Needle EMG was performed on the right arm and leg and lumbosacral and cervical paraspinal muscles and the left FDI.  It revealed 2+ spontaneous activity in the right APB and FDI and 1+ spontaneous activity in lower cervical paraspinals, lower and middle lumbosacral paraspinals, right extensor digitorum communis muscle, and right pronator teres.  There was evidence of chronic denervation in the rig"
+    ],
+    [
+     "Impression",
+     "This electrical study is abnormal.  It reveals the following:1.  An active right C8/T1 radiculopathy.  Electrical abnormalities are moderate. 2.  An active right C6/C7 radiculopathy.  Electrical abnormalities are mild. 3.  Evidence of chronic left C8/T1 denervation.  No active denervation. 4.  Mild right lumbosacral radiculopathies.  This could not be further localized because of normal EMG testin"
+    ]
+   ]
+  },
+  {
+   "document": "Pain Management Procedure Note (Cervical Epidural Steroid Injection - 1)",
+   "kind": "pain",
+   "first_page": 39,
+   "last_page": 39,
+   "sample": "Cervical Epidural Steroid Injection - 1",
+   "specialty": "Pain Management",
+   "date": "2026-07-08",
+   "faxed": false,
+   "sections": [
+    [
+     "Operation Performed",
+     "Cervical epidural steroid injection C7-T1."
+    ],
+    [
+     "Anesthesia",
+     "Local and Versed 2 mg IV."
+    ],
+    [
+     "Complications",
+     "None."
+    ],
+    [
+     "Description Of Procedure",
+     "The patient was placed in the seated position with the neck flexed the forehead was placed on a cervical rest.  The head and cervical spine were restrained.  The patient was monitored with a blood pressure cuff, EKG and pulse oximetry.  The skin was prepped and draped in sterile classical fashion.  Excess cleansing solution was removed from the skin.  Local anesthesia was injected at C7-T1.  An 18"
+    ]
+   ]
+  },
+  {
+   "document": "Pain Management Procedure Note (Cervical Selective Nerve Root Block)",
+   "kind": "pain",
+   "first_page": 40,
+   "last_page": 40,
+   "sample": "Cervical Selective Nerve Root Block",
+   "specialty": "Pain Management",
+   "date": "2026-07-15",
+   "faxed": false,
+   "sections": [
+    [
+     "Preprocedure Preparation",
+     "After being explained the risks and benefits of the procedure, the patient signed the standard informed consent form.  The patient was placed in the prone position and standard ASA monitors applied.  Intravenous access was established and IV sedation was used.  For further details of IV sedation and infusion, please refer to anesthesia notes.  The patient was able to respond appropriately througho"
+    ],
+    [
+     "Procedure Details",
+     "The patient was laid supine.  Oblique placement was achieved by placing pillow below the shoulder and turning the head.  The C# neural foramina was identified by counting down from the C2-3 foramen.  The external carotid artery was marked off by palpation.  The neck was aseptically prepared.  1% lidocaine was used for local infiltration and subsequently a 25-gauge spinal needle was passed down to "
+    ],
+    [
+     "Postprocedure Evaluation",
+     "After a 30-minute recovery period, during which no complications were noted, the patient was discharged home.  Pulse oximetry was carried out on room air in recovery and all oxygen saturations were above 95% with no respiratory distress observed."
+    ]
+   ]
+  },
+  {
+   "document": "Pain Management Procedure Note (Cervical Medial Branch Blocks)",
+   "kind": "pain",
+   "first_page": 41,
+   "last_page": 41,
+   "sample": "Cervical Medial Branch Blocks",
+   "specialty": "Pain Management",
+   "date": "2026-07-26",
+   "faxed": false,
+   "sections": [
+    [
+     "Preoperative Diagnosis",
+     "Cervical spondylosis."
+    ],
+    [
+     "Postoperative Diagnosis",
+     "Cervical spondylosis."
+    ],
+    [
+     "Operation Performed",
+     "Cervical Medial Branch Blocks under fluoroscopic control."
+    ],
+    [
+     "Anesthesia",
+     "Local and IV."
+    ],
+    [
+     "Complications",
+     "None."
+    ],
+    [
+     "Description Of Procedure",
+     "After proper consent was obtained, the patient was taken to the fluoroscopy suite and place on a fluoroscopy table in a prone position with a chest roll in place.  The neck was placed in a flexed position.  The patient was monitored with blood pressure cuff, EKG, and pulse oximetry and given oxygen via nasal cannula.  The patient was lightly sedated.  The skin was prepped and draped in a sterile c"
+    ]
+   ]
+  },
+  {
+   "document": "Progress Note (Radiofrequency Thermocoagulation - 3)",
+   "kind": "soap",
+   "first_page": 42,
+   "last_page": 43,
+   "sample": "Radiofrequency Thermocoagulation - 3",
+   "specialty": "Pain Management",
+   "date": "2026-09-25",
+   "faxed": false,
+   "sections": [
+    [
+     "Preoperative Diagnosis",
+     "Cervical spondylosis."
+    ],
+    [
+     "Postoperative Diagnosis",
+     "Cervical spondylosis."
+    ],
+    [
+     "Operation Performed",
+     "Radiofrequency thermocoagulation (RFTC), medial branch posterior sensory rami of cervical at ***."
+    ],
+    [
+     "Surgeon",
+     "Ralph Menard, M.D."
+    ],
+    [
+     "Anesthesia",
+     "Local and IV."
+    ],
+    [
+     "Complications",
+     "None."
+    ],
+    [
+     "Description Of Procedure",
+     "After proper consent was obtained, the patient was taken to the fluoroscopy suite and placed on a fluoroscopy table in a prone position with a chest roll in place.  The neck was placed in a flexed position.  The patient was monitored with blood pressure cuff, EKG, and pulse oximetry and given oxygen via nasal cannula.  The patient was lightly sedated.  The skin was prepped and draped in a sterile "
+    ]
+   ]
+  },
+  {
+   "document": "Progress Note (Cervical Spinal Stenosis)",
+   "kind": "soap",
+   "first_page": 44,
+   "last_page": 45,
+   "sample": "Cervical Spinal Stenosis",
+   "specialty": "SOAP / Chart / Progress Notes",
+   "date": "2026-10-04",
+   "faxed": false,
+   "sections": [
+    [
+     "Reason For Visit",
+     "Followup cervical spinal stenosis."
+    ],
+    [
+     "History Of Present Illness",
+     "Ms. ABC returns today for followup regarding her cervical spinal stenosis.  I have last seen her on 10/04/2026.  Her symptoms of right greater than left upper extremity pain, weakness, paresthesias had been worsening after an incident on 10/04/2026, when she thought she had exacerbated her conditions while lifting several objects. I referred her to obtain a cervical spine MRI. She returns today st"
+    ],
+    [
+     "Review Of Systems",
+     "Negative for fevers, chills, chest pain, and shortness of breath."
+    ],
+    [
+     "Findings",
+     "On examination, Ms. ABC is a very pleasant well-developed, well-nourished female in no apparent distress.  Alert and oriented x3.  Normocephalic and atraumatic.  Afebrile to touch. She ambulates with a normal gait. Motor strength is 4 plus out of 5 in the bilateral deltoids, biceps, triceps muscle groups, 4 out of 5 in the bilateral hand intrinsic muscle groups, grip strength 4 out of 5, 4 plus ou"
+    ],
+    [
+     "Assessment And Plan",
+     "Ms. ABC's history, physical examination, and radiographic findings are compatible with C4-5, C5-6 cervical spinal stenosis with associated right greater than left upper extremity radiculopathy including weakness. I spent a significant amount of time today with the patient discussing the diagnosis, prognosis, natural history, nonoperative, and operative treatment options. I laid out the options as "
+    ]
+   ]
+  },
+  {
+   "document": "Prior office visit (Gen Med SOAP - 6)",
+   "kind": "prior",
+   "first_page": 46,
+   "last_page": 47,
+   "sample": "Gen Med SOAP - 6",
+   "date": "2023-10-07",
+   "faxed": false,
+   "sections": [
+    [
+     "Subjective",
+     "The patient is in with several medical problems.  She complains her mouth being sore since last week and also some \"trouble with my eyes.\"  She states that they feel \"funny\" but she is seeing okay.  She denies any more diarrhea or abdominal pain.  Bowels are working okay.  She denies nausea or diarrhea.  Eating is okay.  She is emptying her bladder okay.  She denies dysuria.  Her back is hurting w"
+    ],
+    [
+     "Current Medications",
+     "Metronidazole 250 mg q.i.d. Lortab 5/500 b.i.d. Allegra 180 mg daily, Levothroid 100 mcg daily, Lasix 20 mg daily, Flomax 0.4 mg at h.s. aspirin 81 mg daily, Celexa 40 mg daily, verapamil SR 180 mg one and a half tablet daily, Zetia 10 mg daily, Feosol b.i.d."
+    ],
+    [
+     "Allergies",
+     "Lamisil, Equagesic, Bactrim, Dilatrate, cyclobenzaprine."
+    ],
+    [
+     "Objective",
+     "General:  She is a well-developed, well-nourished, elderly female in no acute distress. Vital Signs:  Her age is 66.  Temperature:  97.7.  Blood pressure:  134/80.  Pulse:  88.  Weight:  201 pounds."
+    ],
+    [
+     "Heent",
+     "Head was normocephalic.  Examination of the throat reveals it to be clear.  She does have a few slight red patches on her upper inner lip consistent with yeast dermatitis. Neck:  Supple without adenopathy or thyromegaly. Lungs:  Clear. Heart:  Regular rate and rhythm. Extremities:  She has full range of motion of her shoulders but some tenderness to the trapezius over the right shoulder.  Back has"
+    ],
+    [
+     "Assessment",
+     "1.  Clostridium difficile enteritis, improved. 2.  Right shoulder pain. 3.  Chronic low back pain. 4.  Yeast thrush. 5.  Coronary artery disease. 6.  Urinary retention, which is doing better."
+    ],
+    [
+     "Plan",
+     "I put her on Diflucan 200 mg daily for seven days.  We will have her stop her metronidazole little earlier at her request.  She can drop it down to t.i.d. until Friday of this week and then finish Friday\u2019s dose and then stop the metronidazole and that will be more than a 10-day course.  I ordered physical therapy to evaluate and treat her right shoulder and neck as indicated x 6 visits and she may"
+    ]
+   ]
+  },
+  {
+   "document": "Prior office visit (Neck & Lower Back Pain - Consult)",
+   "kind": "prior",
+   "first_page": 48,
+   "last_page": 48,
+   "sample": "Neck & Lower Back Pain - Consult",
+   "date": "2023-03-27",
+   "faxed": true,
+   "sections": [
+    [
+     "Chief Complaint",
+     "Neck and lower back pain."
+    ],
+    [
+     "Vehicular Trauma History",
+     "Date of incident: 03/27/2023. The patient was the driver of a small sports utility vehicle and was wearing a seatbelt. The patient\u2019s vehicle was proceeding through an intersection and was struck by another vehicle from the left side and forced off the road into a utility pole. The other vehicle had reportedly been driven by a drunk driver and ran a traffic signal. Estimated impact speed was 80 m.p"
+    ],
+    [
+     "Neck And Lower Back Pain History",
+     "The patient relates the persistence of pain since the motor vehicle accident. Symptoms began immediately following the MVA. Because of persistent symptoms, the patient subsequently sought chiropractic treatment. Neck pain is described as severe. Neck pain remains localized and is non-radiating. There are no associated paresthesias. Back pain originates in the lumbar region and radiates down both l"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Gen Med Progress Note - 3)",
+   "kind": "history",
+   "first_page": 49,
+   "last_page": 49,
+   "sample": "Gen Med Progress Note - 3",
+   "date": "2020-03-20",
+   "sections": [
+    [
+     "Chief Complaint",
+     "Followup on diabetes mellitus, hypercholesterolemia, and sinusitis."
+    ],
+    [
+     "Subjective",
+     "A 38-year-old female who was diagnosed with diabetes mellitus last fall.  She has been checking her Accu-Cheks generally once a day, and they range from 82 to a high of 132.  She feels well.  She walks 1-2 miles most days.  If the weather is bad, they go to a local mall.  Otherwise they walk outside.  She does complain of some sinus congestion and drainage for the last several days.  She is up-to-"
+    ],
+    [
+     "Medications",
+     "Refer to chart."
+    ],
+    [
+     "Allergies",
+     "Refer to chart."
+    ],
+    [
+     "Physical Examination",
+     "Vitals: Wt:  185 B/P: 142/70.  When she checks it at the mall and other places, it is usually about 120/56. T: 96.5 P:  84 and regular. General: A 38-year-old female who does not appear to be in acute distress."
+    ],
+    [
+     "Heent",
+     "She has frontal and maxillary sinus tenderness on the right to palpation.  The right TM is slightly dull."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Normal ENT Exam - 1)",
+   "kind": "history",
+   "first_page": 50,
+   "last_page": 50,
+   "sample": "Normal ENT Exam - 1",
+   "date": "2024-04-21",
+   "sections": [
+    [
+     "Ears/Nose",
+     "The auricles are normal to palpation and inspection without any surrounding lymphadenitis.  There are no signs of acute trauma.  The nose is normal to palpation and inspection externally without evidence of acute trauma.  Otoscopic examination of the auditory canals and tympanic membranes reveals the auditory canals without signs of mass lesion, inflammation or swelling.  The tympanic membranes ar"
+    ],
+    [
+     "Lips/Teeth/Gums",
+     "The lips are without infection, mass lesion or traumatic lesions.  The teeth are intact without obvious signs of infection.  The gingivae are normal to palpation and inspection."
+    ],
+    [
+     "Oropharynx",
+     "The oral mucosa is normal.  The salivary glands are without swelling.  The hard and soft palates are intact.  The tongue is without masses or swelling with normal movement.  The tonsils are without inflammation.  The posterior pharynx is without mass lesion with good patent oropharyngeal airway."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Gen Med Consult - 11)",
+   "kind": "history",
+   "first_page": 51,
+   "last_page": 52,
+   "sample": "Gen Med Consult - 11",
+   "date": "2025-07-24",
+   "sections": [
+    [
+     "Chief Complaint",
+     "1.  Infection. 2.  Pelvic pain. 3.  Mood swings. 4.  Painful sex."
+    ],
+    [
+     "History Of Present Illness",
+     "The patient is a 38-year-old female who is here today with the above-noted complaints.  She states that she has been having a lot of swelling and infection in her inner thigh area with the folliculitis she has had in the past.  She is requesting antibiotics.  She has been squeezing them and some of them are very bruised and irritated.  She also states that she is having significant pelvic pain and"
+    ],
+    [
+     "Past Medical History",
+     "Significant for cleft palate."
+    ],
+    [
+     "Allergies",
+     "She is allergic to Lortab."
+    ],
+    [
+     "Current Medications",
+     "None."
+    ],
+    [
+     "Review Of Systems",
+     "Please see history of present illness. Psychiatric:  She has had some suicidal thoughts, but no plans.  She denies being suicidal at the current time. Cardiopulmonary:  She has not had any chest pain or shortness of breath. GI:  Denies any nausea or vomiting. Neurological:  No numbness, weakness or tingling."
+    ],
+    [
+     "Physical Examination",
+     "General:  The patient is a well-developed, well-nourished, 38-year-old female who is in no acute distress. Vital signs:  Weight:  160 pounds.  Blood pressure:  100/60.  Pulse:  62. Psychiatric:  I did spend over 25 minutes face-to-face with the patient talking about the situation she was in and the medication and her discontinuing use of that. Extremities:  Her inner thighs are covered with multip"
+    ],
+    [
+     "Assessment",
+     "1.  Folliculitis. 2.  Pelvic pain. 3.  Mood swings. 4.  Dyspareunia."
+    ],
+    [
+     "Plan",
+     "1.  I would like her to go to the lab and get a CBC, chem-12, TSH and UA. 2.  We will put her on cephalexin 500 mg three times a day. 3.  We will send her back to see Dr. XYZ regarding the pelvic pain per her request. 4.  We will get her an appointment with a psychiatrist for evaluation and treatment. 5.  She is to call if she has any further problems or concerns.  Otherwise I will see her back fo"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (SOAP - Numbness & Tingling)",
+   "kind": "history",
+   "first_page": 53,
+   "last_page": 53,
+   "sample": "SOAP - Numbness & Tingling",
+   "date": "2022-02-10",
+   "sections": [
+    [
+     "Subjective",
+     "This patient presents to the office today because of some problems with her right hand.  It has been going tingling and getting numb periodically over several weeks.  She just recently moved her keyboard down at work.  She is hoping that will help.  She is worried about carpal tunnel.  She does a lot of repetitive type activities.  It is worse at night.  If she sleeps on it a certain way, she will"
+    ],
+    [
+     "Objective",
+     "Weight 213.2 pounds, blood pressure 142/84, pulse 92, respirations 16.  General:  The patient is nontoxic and in no acute distress.  Musculoskeletal:  The right hand was examined.  It appears to be within normal limits and the appearance is similar to the left hand.  She has good and equal grip strength noted bilaterally.  She has negative Tinel's bilaterally.  She has a positive Phalen's test.  T"
+    ],
+    [
+     "Assessment",
+     "Numbness and tingling in the right upper extremity, intermittent and related to the positioning of the wrist.  I suspect carpal tunnel syndrome."
+    ],
+    [
+     "Plan",
+     "The patient is going to use Anaprox double strength one pill every 12 hours with food as well as a cock-up wrist splint.  We are going to try this for two weeks and if the condition is still present, then we are going to proceed with EMG test at that time.  She is going to let me know.  While she is here, I am going to also get her the blood test she needs for her diabetes.  I am noting that her b"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Dietary Consult - Hyperlipidemia)",
+   "kind": "history",
+   "first_page": 54,
+   "last_page": 54,
+   "sample": "Dietary Consult - Hyperlipidemia",
+   "date": "2023-02-22",
+   "sections": [
+    [
+     "Subjective",
+     "This is a followup dietary consultation for hyperlipidemia, hypertension, and possible metabolic syndrome.  The patient reports that she has worked hard for a number of weeks following the meal plan prescribed, but felt like she was gaining weight and not losing weight on it.  She is not sure that she was following it accurately.  She is trying to walk 1-1/2 to 2 miles every other day, but is incr"
+    ],
+    [
+     "Objective",
+     "Weight is 275 pounds.  Food records were reviewed."
+    ],
+    [
+     "Assessment",
+     "The patient experienced a weight gain of 2 pounds since our last consultation which was two months ago.  I did carefully review her food records and evaluated calories consumed.  While she was carefully tracking the volume of protein and carbohydrates, she was getting some excess calories from the fatty proteins selected.  Thus we rearranged her meal plan a little bit and talked about how to track"
+    ],
+    [
+     "Plan",
+     "A new 1500 calorie meal plan was developed based on 35% of the calories coming from protein, 40% of the calories from carbohydrate, and 25% of the calories from fat.  This translates in to 10 servings at 15 grams a piece of carbohydrates throughout the day dividing them in to groups of two servings per meal and per snack.  This also translates in to 2 ounces of protein at breakfast, 6 ounces at lu"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Discharge Summary - 19)",
+   "kind": "history",
+   "first_page": 55,
+   "last_page": 57,
+   "sample": "Discharge Summary - 19",
+   "date": "2023-05-11",
+   "sections": [
+    [
+     "Primary Discharge Diagnoses",
+     "1.  Urinary tract infection. 2.  Gastroenteritis with nausea and vomiting. 3.  Upper gastrointestinal bleed likely secondary to gastritis. 4.  Right hip osteoarthritic pain."
+    ],
+    [
+     "Secondary Discharge Diagnoses",
+     "1.  Hypertension. 2.  Gastroesophageal reflux disease. 3.  Chronic atrial fibrillation. 4.  Osteoporosis. 5.  Valvular heart disease."
+    ],
+    [
+     "Hospital Course Summary",
+     "The patient is 38-year-old Caucasian female with a past medical history of hypertension, chronic atrial fibrillation, gastroesophageal reflux disease, osteoporosis and chronic right hip pain after total hip arthroplasty was admitted to our hospital for complaints of nausea and vomiting and urinary tract infection.  Over the course of her hospitalization, the patient was started on antibiotic regim"
+    ],
+    [
+     "Past Medical History",
+     "Can be referred to the H&P dictated in the chart."
+    ],
+    [
+     "Past Surgical History",
+     "Can be referred to the H&P dictated in the chart."
+    ],
+    [
+     "Vital Signs",
+     "At the time of discharge temperature 36.6 degree Celsius, pulse rate of 77 per minute, respiratory rate 20 per minute, blood pressure 115/63, and oxygen saturation of 94% on room air."
+    ],
+    [
+     "General",
+     "The patient is a thin built Caucasian female with no pallor, cyanosis or icterus.  She is alert and oriented x3."
+    ],
+    [
+     "Heent",
+     "No carotid bruits, JVD, lymphadenopathy or thyromegaly.  Pupils are equally reactive to light and accommodation."
+    ],
+    [
+     "Back And Extremity",
+     "Bilateral pitting edema and peripheral pulses are palpable.  The patient has right hip brace/immobilizer."
+    ],
+    [
+     "Heart",
+     "Irregularly irregular heart rhythm, grade 2-3/6 systolic ejection murmur best heard over the aortic area and normal S1 and S2."
+    ],
+    [
+     "Chest",
+     "Auscultation revealed bibasilar crackles."
+    ],
+    [
+     "Abdomen",
+     "Soft, nontender, no organomegaly and bowel sounds are present. CNS:  Nonfocal."
+    ],
+    [
+     "Laboratory Studies",
+     "WBC 6.5, hemoglobin 12.5, hematocrit 38.9, platelet count 177,000, INR 1.2, sodium 141, potassium 3.6 and serum creatinine of 0.8.  Liver function tests were normal.  The patient's troponin was elevated at 0.05 at the time or presentation, but it trended down to 0.04 on the third set.  Urinalysis revealed trace protein, trace blood, and 10-20 WBCs.  Blood culture showed no growth till date.  Urine"
+    ],
+    [
+     "Discharge Medications",
+     "1.  Aspirin 81 mg orally once daily. 2.  Calcium with vitamin D two tablets orally once daily. 3.  Nexium 40 mg orally once daily. 4.  Multivitamins with minerals one capsule once daily. 5.  Zoloft 25 mg orally once daily. 6.  Norco 325/10 mg every 6-8 hours as needed for pain. 7.  Systane ophthalmic solution two drops in both eyes every two hours as needed. 8.  Herbal __________ by mouth everyday"
+    ],
+    [
+     "Allergies",
+     "Penicillin."
+    ],
+    [
+     "Prognosis",
+     "Improved."
+    ],
+    [
+     "Assessment And Discharge Plan",
+     "The patient is a 38-year-old Caucasian female with a past medical history of chronic right hip pain, osteoporosis, hypertension, depression, and chronic atrial fibrillation admitted for evaluation and management of severe nausea and vomiting and urinary tract infection. PROBLEM #1:"
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Tethered Cord Evaluation)",
+   "kind": "history",
+   "first_page": 58,
+   "last_page": 58,
+   "sample": "Tethered Cord Evaluation",
+   "date": "2020-09-06",
+   "sections": [
+    [
+     "Reason For Visit",
+     "The patient referred by Dr. X for evaluation of her possible tethered cord."
+    ],
+    [
+     "History Of Present Illness",
+     "Briefly, she is a 38-year-old right handed female who is in 9th grade, who underwent a lipomyomeningocele repair at 3 days of age and then again at 3-1/2 years of age.  The last surgery was in 03/95.  She did well; however, in the past several months has had some leg pain in both legs out laterally, worsening at night and requiring Advil, Motrin as well as Tylenol PM. Denies any new bowel or bladd"
+    ],
+    [
+     "Medications",
+     "Singulair for occasional asthma."
+    ],
+    [
+     "Findings",
+     "She is awake, alert, and oriented x 3.  Pupils equal and reactive.  EOMs are full.  Motor is 5 out of 5.  She was able to toe and heel walk without any difficulties as well as tendon reflexes were 2 plus.  There is no evidence of clonus.  There is diminished sensation from L4 to S1, having proprioception."
+    ],
+    [
+     "Assessment And Plan",
+     "Possible tethered cord.  I had a thorough discussion with the patient and her parents.  I have recommended a repeat MRI scan.  The prescription was given today.  MRI of the lumbar spine was just completed.  I would like to see her back in clinic.  We did discuss the possible symptoms of this tethering."
+    ]
+   ]
+  },
+  {
+   "document": "Primary care visit (Cataract - Second Opinion)",
+   "kind": "history",
+   "first_page": 59,
+   "last_page": 59,
+   "sample": "Cataract - Second Opinion",
+   "date": "2020-08-11",
+   "sections": [
+    [
+     "Subjective",
+     "The patient seeks evaluation for a second opinion concerning cataract extraction.  She tells me cataract extraction has been recommended in each eye; however, she is nervous to have surgery.  Past ocular surgery history is significant for neurovascular age-related macular degeneration.  She states she has had laser four times to the macula on the right and two times to the left, she sees Dr. X for"
+    ],
+    [
+     "Objective",
+     "On examination, visual acuity with correction measures 20/400 OU.  Manifest refraction does not improve this.  There is no afferent pupillary defect.  Visual fields are grossly full to hand motions.  Intraocular pressure measures 17 mm in each eye.  Slit-lamp examination is significant for clear corneas OU.  There is early nuclear sclerosis in both eyes.  There is a sheet like 1-2+ posterior subca"
+    ],
+    [
+     "Assessment/Plan",
+     "Advanced neurovascular age-related macular degeneration OU, this is ultimately visually limiting.  Cataracts are present in both eyes.  I doubt cataract removal will help increase visual acuity; however, I did discuss with the patient, especially in the left, cataract surgery will help Dr. X better visualize the macula for future laser treatment so that her current vision can be maintained.  This "
+    ]
+   ]
+  },
+  {
+   "document": "Medical billing summary",
+   "kind": "bills",
+   "first_page": 60,
+   "last_page": 61,
+   "total": 35480.0
+  },
+  {
+   "document": "Employer wage verification",
+   "kind": "wage",
+   "first_page": 62,
+   "last_page": 62,
+   "total": 11160.0
+  },
+  {
+   "document": "Correspondence",
+   "kind": "paper",
+   "first_page": 63,
+   "last_page": 66
+  },
+  {
+   "document": "Time-limited demand",
+   "kind": "demand",
+   "first_page": 67,
+   "last_page": 67
+  },
+  {
+   "document": "Demand enclosure - Emergency Department Report (Closed Head Injury) (copy)",
+   "kind": "copy",
+   "first_page": 68,
+   "last_page": 69
+  },
+  {
+   "document": "Demand enclosure - Radiology Report (X-RAY - Neck Soft Tissues) (copy)",
+   "kind": "copy",
+   "first_page": 70,
+   "last_page": 70
+  },
+  {
+   "document": "Demand enclosure - Radiology Report (CT Head and C Spine) (copy)",
+   "kind": "copy",
+   "first_page": 71,
+   "last_page": 71
+  },
+  {
+   "document": "Demand enclosure - Mri Report (MRI Cervical Spine - Chiropractic Specific) (copy)",
+   "kind": "copy",
+   "first_page": 72,
+   "last_page": 73
+  },
+  {
+   "document": "Demand enclosure - Mri Report (MRI C-spine) (copy)",
+   "kind": "copy",
+   "first_page": 74,
+   "last_page": 74
+  },
+  {
+   "document": "Demand enclosure - Mri Report (MRI Shoulder - 4) (copy)",
+   "kind": "copy",
+   "first_page": 75,
+   "last_page": 75
+  },
+  {
+   "document": "Demand enclosure - Orthopedic Consultation (Cervical Spondylosis - Neuro Consult) (copy)",
+   "kind": "copy",
+   "first_page": 76,
+   "last_page": 77
+  },
+  {
+   "document": "Demand enclosure - Orthopedic Consultation (Rotator cuff syndrome - H&P) (copy)",
+   "kind": "copy",
+   "first_page": 78,
+   "last_page": 79
+  },
+  {
+   "document": "Claim diary",
+   "kind": "paper",
+   "first_page": 80,
+   "last_page": 80
+  },
+  {
+   "document": "Defense counsel memo",
+   "kind": "privileged",
+   "first_page": 81,
+   "last_page": 81
+  }
+ ]
+}

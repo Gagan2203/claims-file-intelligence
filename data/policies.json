@@ -1,0 +1,188 @@
+{
+  "forms": [
+    {
+      "form": "NG-AUTO",
+      "edition": "01-2019",
+      "state": "ALL",
+      "effective": "2019-01-01",
+      "expires": "2022-05-31",
+      "clauses": {
+        "medical payments": "Coverage C pays reasonable medical expenses up to $5,000 per person.",
+        "rental reimbursement": "Not covered unless the Rental Reimbursement endorsement is shown on the declarations.",
+        "bodily injury": "We pay damages for bodily injury for which an insured becomes legally responsible because of an auto accident, up to the limit on the declarations."
+      }
+    },
+    {
+      "form": "NG-AUTO",
+      "edition": "06-2022",
+      "state": "ALL",
+      "effective": "2022-06-01",
+      "expires": null,
+      "clauses": {
+        "medical payments": "Coverage C pays reasonable medical expenses up to $10,000 per person, incurred within 3 years of the accident.",
+        "rental reimbursement": "Not covered unless the Rental Reimbursement endorsement is shown on the declarations.",
+        "bodily injury": "We pay damages for bodily injury for which an insured becomes legally responsible because of an auto accident, up to the limit on the declarations. Damages include prejudgment interest awarded against the insured."
+      }
+    }
+  ],
+  "endorsements": [
+    {
+      "code": "NG-PA-AE",
+      "edition": "03-2023",
+      "state": "PA",
+      "effective": "2023-03-01",
+      "modifies": "medical payments",
+      "text": "Pennsylvania amendment: first party medical benefits are provided under the PA Motor Vehicle Financial Responsibility Law; Coverage C limit is $5,000 per person."
+    },
+    {
+      "code": "NG-RR",
+      "edition": "06-2022",
+      "state": "ALL",
+      "effective": "2022-06-01",
+      "modifies": "rental reimbursement",
+      "text": "Rental reimbursement: we pay up to $40 per day, maximum $1,200, while the covered auto is out of use due to a covered loss."
+    },
+    {
+      "code": "NG-FL-HAIL",
+      "edition": "01-2024",
+      "state": "FL",
+      "effective": "2024-01-01",
+      "modifies": "comprehensive",
+      "text": "Florida windstorm and hail deductible: 2% of vehicle actual cash value applies to hail losses."
+    }
+  ],
+  "policies": [
+    {
+      "policy": "PA-AUTO-118230",
+      "state": "PA",
+      "form": "NG-AUTO",
+      "term_start": "2025-07-01",
+      "term_end": "2026-06-30",
+      "endorsements": [
+        "NG-PA-AE"
+      ],
+      "limits": {
+        "bodily injury": "$100,000 per person / $300,000 per accident"
+      }
+    },
+    {
+      "policy": "FL-AUTO-220871",
+      "state": "FL",
+      "form": "NG-AUTO",
+      "term_start": "2026-01-15",
+      "term_end": "2027-01-14",
+      "endorsements": [
+        "NG-RR",
+        "NG-FL-HAIL"
+      ],
+      "limits": {
+        "bodily injury": "$50,000 per person / $100,000 per accident"
+      }
+    },
+    {
+      "policy": "PA-AUTO-204417",
+      "state": "PA",
+      "form": "NG-AUTO",
+      "term_start": "2025-11-01",
+      "term_end": "2026-10-31",
+      "endorsements": [
+        "NG-PA-AE"
+      ],
+      "limits": {
+        "bodily injury": "$100,000 per person / $300,000 per accident"
+      }
+    },
+    {
+      "policy": "PA-AUTO-311852",
+      "state": "PA",
+      "form": "NG-AUTO",
+      "term_start": "2025-12-10",
+      "term_end": "2026-12-10",
+      "endorsements": [
+        "NG-PA-AE"
+      ],
+      "limits": {
+        "bodily injury": "$50,000 per person / $100,000 per accident"
+      }
+    },
+    {
+      "policy": "PA-AUTO-402219",
+      "state": "PA",
+      "form": "NG-AUTO",
+      "term_start": "2025-10-24",
+      "term_end": "2026-10-24",
+      "endorsements": [
+        "NG-PA-AE"
+      ],
+      "limits": {
+        "bodily injury": "$250,000 per person / $500,000 per accident"
+      }
+    },
+    {
+      "policy": "PA-AUTO-118755",
+      "state": "PA",
+      "form": "NG-AUTO",
+      "term_start": "2026-02-03",
+      "term_end": "2027-02-03",
+      "endorsements": [
+        "NG-PA-AE"
+      ],
+      "limits": {
+        "bodily injury": "$100,000 per person / $200,000 per accident"
+      }
+    }
+  ],
+  "claims": [
+    {
+      "claim": "CLM-2026-0417",
+      "policy": "PA-AUTO-118230",
+      "date_of_loss": "2026-03-02"
+    },
+    {
+      "claim": "CLM-2026-0522",
+      "policy": "FL-AUTO-220871",
+      "date_of_loss": "2026-08-14"
+    },
+    {
+      "claim": "CLM-2026-0731",
+      "policy": "PA-AUTO-204417",
+      "date_of_loss": "2026-05-18"
+    },
+    {
+      "claim": "CLM-2026-0902",
+      "policy": "PA-AUTO-311852",
+      "date_of_loss": "2026-04-09"
+    },
+    {
+      "claim": "CLM-2026-0915",
+      "policy": "PA-AUTO-402219",
+      "date_of_loss": "2026-02-21"
+    },
+    {
+      "claim": "CLM-2026-0933",
+      "policy": "PA-AUTO-118755",
+      "date_of_loss": "2026-06-03"
+    }
+  ],
+  "fee_schedule": {
+    "97110": 48.0,
+    "97140": 44.0,
+    "97112": 50.0,
+    "72148": 1150.0,
+    "64483": 1900.0,
+    "99204": 260.0,
+    "99214": 170.0,
+    "99215": 230.0,
+    "A0427": 900.0,
+    "72141": 1150.0,
+    "73721": 1100.0,
+    "99244": 290.0,
+    "95886": 620.0,
+    "63030": 14200.0,
+    "27447": 15800.0,
+    "99238": 140.0,
+    "99213": 110.0,
+    "72040": 140.0,
+    "99284": 980.0
+  }
+}

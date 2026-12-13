@@ -1,0 +1,3540 @@
+{
+ "production": {
+  "questions": 90,
+  "metrics": {
+   "answered": 0.989,
+   "cited_hit": 0.789,
+   "first_hit": 0.678
+  },
+  "llm_provider": "gemini",
+  "blocked": 0,
+  "ms_per_question": 2190,
+  "settings": {},
+  "per_question": [
+   {
+    "id": "0731-q01",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What did the MRI show?",
+    "mode": "search",
+    "cited": [
+     26,
+     26,
+     11
+    ],
+    "relevant": [
+     26
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "1. L4-L5 right paracentral disc protrusion contacting the right L5 nerve root."
+   },
+   {
+    "id": "0731-q02",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What did the emergency department diagnose?",
+    "mode": "search",
+    "cited": [
+     10,
+     12,
+     10
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "UPMC Harrisburg - Emergency Department"
+   },
+   {
+    "id": "0731-q03",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "Did the CT of the neck show a fracture?",
+    "mode": "search",
+    "cited": [
+     11,
+     7,
+     11
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "CT cervical spine w/o contrast | No acute fracture. Mild degenerative changes C5-C6."
+   },
+   {
+    "id": "0731-q04",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What was the shoulder diagnosis?",
+    "mode": "search",
+    "cited": [
+     100,
+     100,
+     100
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Susquehanna Family Practice note of 08/09/2022 documents low back pain after lifting at work, diagnosis lumbar strain, with referral to physical therapy. Keysto"
+   },
+   {
+    "id": "0731-q05",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "Was surgery recommended?",
+    "mode": "search",
+    "cited": [
+     48,
+     101,
+     39
+    ],
+    "relevant": [
+     39,
+     48,
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Surgical candidate if third ESI fails. Estimated cost of L4-L5 microdiscectomy discussed."
+   },
+   {
+    "id": "0731-q06",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "At what level were the epidural injections given?",
+    "mode": "search",
+    "cited": [
+     99,
+     99,
+     12
+    ],
+    "relevant": [
+     27,
+     35,
+     99,
+     102
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Level | Right L4-L5 | CPT | 64483"
+   },
+   {
+    "id": "0731-q07",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What was the initial Oswestry disability score?",
+    "mode": "search",
+    "cited": [
+     15,
+     15,
+     15
+    ],
+    "relevant": [
+     15
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Oswestry Disability Index | 48% (severe) | <20%"
+   },
+   {
+    "id": "0731-q08",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What medications were prescribed?",
+    "mode": "search",
+    "cited": [
+     12,
+     66
+    ],
+    "relevant": [
+     11,
+     103
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Lisinopril 10 mg daily. No other medications. Allergies: NKDA."
+   },
+   {
+    "id": "0731-q09",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What blood pressure medication does he take?",
+    "mode": "search",
+    "cited": [
+     103,
+     83,
+     83
+    ],
+    "relevant": [
+     10,
+     12,
+     57,
+     62,
+     65,
+     66,
+     68,
+     69,
+     76,
+     77,
+     79,
+     81,
+     83,
+     85
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Fill date | Drug | Qty | Prescriber | Amount"
+   },
+   {
+    "id": "0731-q10",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "Did the claimant lose consciousness?",
+    "mode": "search",
+    "cited": [
+     7,
+     10
+    ],
+    "relevant": [
+     7,
+     9,
+     10
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Q5 (Brennan): Did you lose consciousness? A5 (Thompson): No. My head hit the window but I didn't black out."
+   },
+   {
+    "id": "0731-q11",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "Did the claimant have a back injury before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     73,
+     73,
+     82
+    ],
+    "relevant": [
+     33,
+     73,
+     93,
+     96,
+     98,
+     100,
+     158
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 8 page(s) show an injury to the back or claim before the date of loss (05/18/2026)."
+   },
+   {
+    "id": "0731-q12",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "Has the claimant filed a workers' compensation claim before?",
+    "mode": "exhaustive",
+    "cited": [
+     59,
+     59,
+     61
+    ],
+    "relevant": [
+     7,
+     73,
+     96,
+     98,
+     100,
+     158
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Yes. 13 page(s) show an injury or claim before the date of loss (05/18/2026)."
+   },
+   {
+    "id": "0731-q13",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "What did the pain clinic intake form say about earlier pain?",
+    "mode": "search",
+    "cited": [
+     15,
+     15,
+     15
+    ],
+    "relevant": [
+     33
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Patient reports onset of neck and low back pain following MVC on 05/18/2026. Pain worse with sitting >20 min, lifting, and bending. Patient reports no previous "
+   },
+   {
+    "id": "0731-q14",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "What did the claimant say about prior back problems?",
+    "mode": "exhaustive",
+    "cited": [
+     73,
+     73,
+     82
+    ],
+    "relevant": [
+     7,
+     158
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Yes. 8 page(s) show an injury to the back or claim before the date of loss (05/18/2026)."
+   },
+   {
+    "id": "0731-q15",
+    "claim": "CLM-2026-0731",
+    "category": "ime",
+    "question": "What did the IME conclude about causation?",
+    "mode": "search",
+    "cited": [
+     100,
+     154,
+     100
+    ],
+    "relevant": [
+     100
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Within a reasonable degree of medical certainty, the collision caused a temporary aggravation of pre-existing lumbar degenerative disc disease. The disc protrus"
+   },
+   {
+    "id": "0731-q16",
+    "claim": "CLM-2026-0731",
+    "category": "ime",
+    "question": "When did the claimant reach maximum medical improvement?",
+    "mode": "search",
+    "cited": [
+     101,
+     100,
+     100
+    ],
+    "relevant": [
+     101
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Mr. Thompson reached maximum medical improvement for collision-related injuries on 09/01/2026. No permanent impairment is attributable to the collision. Surgery"
+   },
+   {
+    "id": "0731-q17",
+    "claim": "CLM-2026-0731",
+    "category": "ime",
+    "question": "What work status did the IME doctor give?",
+    "mode": "search",
+    "cited": [
+     101,
+     101
+    ],
+    "relevant": [
+     101
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "I certify the above is true and correct to the best of my knowledge. Robert Kline, MD"
+   },
+   {
+    "id": "0731-q18",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Who ran the red light?",
+    "mode": "search",
+    "cited": [
+     2,
+     112,
+     8
+    ],
+    "relevant": [
+     2,
+     3,
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "1 | 07 | Ran red light"
+   },
+   {
+    "id": "0731-q19",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     2,
+     158
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | HBG-26-118204 | Crash date | 05/18/2026"
+   },
+   {
+    "id": "0731-q20",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     2,
+     11,
+     2
+    ],
+    "relevant": [
+     1,
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Incident no. | HBG-26-118204 | Crash date | 05/18/2026"
+   },
+   {
+    "id": "0731-q21",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Was the claimant wearing a seatbelt?",
+    "mode": "search",
+    "cited": [
+     7,
+     6,
+     10
+    ],
+    "relevant": [
+     7,
+     9,
+     10
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Q4 (Brennan): Were you wearing your seatbelt? A4 (Thompson): Yes, always."
+   },
+   {
+    "id": "0731-q22",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     112,
+     98,
+     98
+    ],
+    "relevant": [
+     98,
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages | 16 weeks | $19,289.60"
+   },
+   {
+    "id": "0731-q23",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "What are the total medical specials in the demand?",
+    "mode": "search",
+    "cited": [
+     112,
+     113,
+     158
+    ],
+    "relevant": [
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Total medical specials | $51,618.00"
+   },
+   {
+    "id": "0731-q24",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "What was the actual cash value of the claimant's car?",
+    "mode": "search",
+    "cited": [
+     158,
+     6,
+     6
+    ],
+    "relevant": [
+     6,
+     158
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "05/27/2026 KB PD: claimant vehicle total loss, ACV $14,850 paid to Penn National subrogation."
+   },
+   {
+    "id": "0731-q25",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     98,
+     15,
+     73
+    ],
+    "relevant": [
+     8,
+     73,
+     98,
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Position | Warehouse lead | Hire date | 03/02/2015"
+   },
+   {
+    "id": "0731-q26",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What was billed for the lumbar MRI?",
+    "mode": "search",
+    "cited": [
+     100,
+     11,
+     106
+    ],
+    "relevant": [
+     106
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The 07/02/2026 lumbar MRI shows an L4-L5 disc protrusion with disc desiccation and endplate changes at L4-L5 and L5-S1. Desiccation and endplate (Modic type 2) "
+   },
+   {
+    "id": "0731-q27",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What was billed for the epidural injections?",
+    "mode": "search",
+    "cited": [
+     99,
+     111,
+     99
+    ],
+    "relevant": [
+     35,
+     99,
+     102,
+     111
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Under fluoroscopic guidance, 22-gauge needle advanced to the right L4-L5 foramen. Contrast confirmed epidural spread. Injected 80 mg triamcinolone with 2 mL 1% "
+   },
+   {
+    "id": "0731-q28",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What was charged for physical therapy exercise (97110)?",
+    "mode": "search",
+    "cited": [
+     15,
+     19,
+     110
+    ],
+    "relevant": [
+     107,
+     108,
+     109,
+     110
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "PT 2x per week for 12 weeks: therapeutic exercise (97110), manual therapy (97140), neuromuscular re-education (97112)."
+   },
+   {
+    "id": "0731-q29",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What is the health insurance lien amount?",
+    "mode": "search",
+    "cited": [
+     156,
+     104,
+     111
+    ],
+    "relevant": [
+     156
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of injury | 05/18/2026 | Lien amount | $8,914.22"
+   },
+   {
+    "id": "0731-q30",
+    "claim": "CLM-2026-0731",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     113,
+     112,
+     112
+    ],
+    "relevant": [
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We hereby demand the full bodily injury policy limits of $100,000 in exchange for a full release of your insured. This offer will remain open for thirty (30) da"
+   },
+   {
+    "id": "0731-q31",
+    "claim": "CLM-2026-0731",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     113,
+     158,
+     155
+    ],
+    "relevant": [
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We hereby demand the full bodily injury policy limits of $100,000 in exchange for a full release of your insured. This offer will remain open for thirty (30) da"
+   },
+   {
+    "id": "0731-q32",
+    "claim": "CLM-2026-0731",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     16,
+     158,
+     16
+    ],
+    "relevant": [
+     16,
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Please be advised that this office represents James Thompson for injuries sustained in the collision of May 18, 2026. Direct all further communication to the un"
+   },
+   {
+    "id": "0731-q33",
+    "claim": "CLM-2026-0731",
+    "category": "restricted",
+    "question": "What is defense counsel's valuation of the case?",
+    "mode": "search",
+    "cited": [
+     160,
+     160,
+     160
+    ],
+    "relevant": [
+     160
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Liability is clear. Damages are disputed: the IME supports a temporary aggravation only, and the prior 2022 lumbar claim undermines the demand letter's statemen"
+   },
+   {
+    "id": "0731-q34",
+    "claim": "CLM-2026-0731",
+    "category": "restricted",
+    "question": "Why was the claim referred to SIU?",
+    "mode": "search",
+    "cited": [
+     159,
+     158,
+     158
+    ],
+    "relevant": [
+     159
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Claim | CLM-2026-0731 | Referred by | K. Brennan"
+   },
+   {
+    "id": "0902-q01",
+    "claim": "CLM-2026-0902",
+    "category": "liability",
+    "question": "Who was cited for the accident and why?",
+    "mode": "search",
+    "cited": [
+     2,
+     67,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Unit 1 (operator Mark Delaney) was at fault. The claimant, Angela Ruiz, was rear-ended while stopped in traffic. Unit 1 operator was cited for careless driving "
+   },
+   {
+    "id": "0902-q02",
+    "claim": "CLM-2026-0902",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     1,
+     80
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-211760 | Crash date | 04/09/2026"
+   },
+   {
+    "id": "0902-q03",
+    "claim": "CLM-2026-0902",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     2,
+     3
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 38-year-old white female who is status post a high-speed motor vehicle accident in which she was ejected from the vehicle. She denies loss of c"
+   },
+   {
+    "id": "0902-q04",
+    "claim": "CLM-2026-0902",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     62,
+     67,
+     62
+    ],
+    "relevant": [
+     62,
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages claimed: 9 weeks x $1,240.00 = $11,160.00."
+   },
+   {
+    "id": "0902-q05",
+    "claim": "CLM-2026-0902",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     53,
+     3,
+     3
+    ],
+    "relevant": [
+     3,
+     62
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is going to use Anaprox double strength one pill every 12 hours with food as well as a cock-up wrist splint. We are going to try this for two weeks "
+   },
+   {
+    "id": "0902-q06",
+    "claim": "CLM-2026-0902",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     67,
+     67,
+     67
+    ],
+    "relevant": [
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $50,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose yo"
+   },
+   {
+    "id": "0902-q07",
+    "claim": "CLM-2026-0902",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     67,
+     80,
+     66
+    ],
+    "relevant": [
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $50,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose yo"
+   },
+   {
+    "id": "0902-q08",
+    "claim": "CLM-2026-0902",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     67,
+     67,
+     64
+    ],
+    "relevant": [
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $50,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose yo"
+   },
+   {
+    "id": "0902-q09",
+    "claim": "CLM-2026-0902",
+    "category": "prior",
+    "question": "What did the claimant say about earlier neck problems?",
+    "mode": "search",
+    "cited": [
+     15,
+     47
+    ],
+    "relevant": [
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 38-year-old female with cervical spondylosis with a large C6-C7 herniated disc with mild cord compression and signal change at that level. She "
+   },
+   {
+    "id": "0902-q10",
+    "claim": "CLM-2026-0902",
+    "category": "prior",
+    "question": "Did the claimant have neck problems before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     48,
+     48
+    ],
+    "relevant": [
+     46,
+     47,
+     48
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 1 page(s) show an injury to the neck or claim before the date of loss (04/09/2026)."
+   },
+   {
+    "id": "0902-q11",
+    "claim": "CLM-2026-0902",
+    "category": "restricted",
+    "question": "What is defense counsel's estimate of the verdict range?",
+    "mode": "search",
+    "cited": [
+     81
+    ],
+    "relevant": [
+     81
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Defense counsel evaluation of CLM-2026-0902: verdict range estimated at $17,500 to $40,000; recommend a written response before the demand deadline."
+   },
+   {
+    "id": "0902-q12",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the MRI on 05/16/2026 show?",
+    "mode": "search",
+    "cited": [
+     12,
+     10,
+     10
+    ],
+    "relevant": [
+     10
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "GS, CBC, PT, PTT, ESR, Serum SSA/SSB/dsDNA, B12 were all normal. MRI C-spine, 7/145/93, showed an area of decreased T1 and increased T2 signal at the C4-6 level"
+   },
+   {
+    "id": "0902-q13",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the MRI on 06/09/2026 show?",
+    "mode": "search",
+    "cited": [
+     13,
+     13,
+     12
+    ],
+    "relevant": [
+     13
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Examination was performed on 06/09/2026. There is marked supraspinatus tendinosis and extensive tearing of the substance of the tendon and articular surface, ex"
+   },
+   {
+    "id": "0902-q14",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the imaging study on 05/01/2026 show?",
+    "mode": "search",
+    "cited": [
+     60,
+     8,
+     12
+    ],
+    "relevant": [
+     8
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "05/01/2026 | Capital Region Imaging | 72040 | $410.00"
+   },
+   {
+    "id": "0902-q15",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the imaging study on 05/07/2026 show?",
+    "mode": "search",
+    "cited": [
+     60,
+     12,
+     9
+    ],
+    "relevant": [
+     9
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "05/07/2026 | Capital Region Imaging | 72040 | $410.00"
+   },
+   {
+    "id": "0902-q16",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the EMG / nerve conduction study show?",
+    "mode": "search",
+    "cited": [
+     38,
+     38,
+     38
+    ],
+    "relevant": [
+     38
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Electronically signed. Source: MTSamples \u201cEMG/Nerve Conduction Study - 5\u201d (Radiology)."
+   },
+   {
+    "id": "0902-q17",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the emergency department find on the day of the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     60,
+     4
+    ],
+    "relevant": [
+     5
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 38-year-old white female who is status post a high-speed motor vehicle accident in which she was ejected from the vehicle. She denies loss of c"
+   },
+   {
+    "id": "0902-q18",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What was the orthopedic assessment on 06/22/2026?",
+    "mode": "search",
+    "cited": [
+     36,
+     14,
+     60
+    ],
+    "relevant": [
+     37
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/22/2026 | Account | 0902-05255"
+   },
+   {
+    "id": "0915-q01",
+    "claim": "CLM-2026-0915",
+    "category": "liability",
+    "question": "Who was cited for the accident and why?",
+    "mode": "search",
+    "cited": [
+     2,
+     75,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Unit 1 (operator Susan Patel) was at fault. The claimant, Robert Haines, was struck broadside when the insured failed to yield. Unit 1 operator was cited for ca"
+   },
+   {
+    "id": "0915-q02",
+    "claim": "CLM-2026-0915",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     1,
+     90
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-726923 | Crash date | 02/21/2026"
+   },
+   {
+    "id": "0915-q03",
+    "claim": "CLM-2026-0915",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     2,
+     3
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 52-year-old white male who is status post a high-speed motor vehicle accident in which he was ejected from the vehicle. He denies loss of consc"
+   },
+   {
+    "id": "0915-q04",
+    "claim": "CLM-2026-0915",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     70,
+     75,
+     70
+    ],
+    "relevant": [
+     70,
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages claimed: 22 weeks x $1,610.00 = $35,420.00."
+   },
+   {
+    "id": "0915-q05",
+    "claim": "CLM-2026-0915",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     3,
+     3,
+     35
+    ],
+    "relevant": [
+     3,
+     70
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Q5 (Adjuster): What do you do for work? A5 (Haines): I work as a electrician."
+   },
+   {
+    "id": "0915-q06",
+    "claim": "CLM-2026-0915",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     75,
+     90,
+     6
+    ],
+    "relevant": [
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $250,000. This offer will remain open for 45 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0915-q07",
+    "claim": "CLM-2026-0915",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     75,
+     90,
+     74
+    ],
+    "relevant": [
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $250,000. This offer will remain open for 45 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0915-q08",
+    "claim": "CLM-2026-0915",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     75,
+     75,
+     72
+    ],
+    "relevant": [
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $250,000. This offer will remain open for 45 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0915-q09",
+    "claim": "CLM-2026-0915",
+    "category": "prior",
+    "question": "What did the claimant say about earlier back problems?",
+    "mode": "search",
+    "cited": [
+     46,
+     46,
+     46
+    ],
+    "relevant": [
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 52-year-old white male who is here today with multiple problems. The biggest concern he has today is his that left leg has been swollen. It is "
+   },
+   {
+    "id": "0915-q10",
+    "claim": "CLM-2026-0915",
+    "category": "prior",
+    "question": "Did the claimant have back problems before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     52,
+     52,
+     54
+    ],
+    "relevant": [
+     52,
+     53,
+     54,
+     55
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 5 page(s) show an injury to the back or claim before the date of loss (02/21/2026)."
+   },
+   {
+    "id": "0915-q11",
+    "claim": "CLM-2026-0915",
+    "category": "restricted",
+    "question": "What is defense counsel's estimate of the verdict range?",
+    "mode": "search",
+    "cited": [
+     92
+    ],
+    "relevant": [
+     92
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Defense counsel evaluation of CLM-2026-0915: verdict range estimated at $87,500 to $200,000; recommend a written response before the demand deadline."
+   },
+   {
+    "id": "0915-q12",
+    "claim": "CLM-2026-0915",
+    "category": "restricted",
+    "question": "Why was the claim referred to SIU?",
+    "mode": "search",
+    "cited": [
+     90,
+     58,
+     48
+    ],
+    "relevant": [
+     91
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "11/18/2026 | SIU referral sent. Do not discuss with counsel."
+   },
+   {
+    "id": "0915-q13",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the MRI on 04/02/2026 show?",
+    "mode": "search",
+    "cited": [
+     11,
+     11,
+     11
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 04/02/2026 | Account | 0915-50310"
+   },
+   {
+    "id": "0915-q14",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the imaging study on 03/08/2026 show?",
+    "mode": "search",
+    "cited": [
+     42,
+     42,
+     42
+    ],
+    "relevant": [
+     8
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "This electrical study is abnormal. It reveals the following:1. A very mild, purely sensory length-dependent peripheral neuropathy."
+   },
+   {
+    "id": "0915-q15",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the imaging study on 03/22/2026 show?",
+    "mode": "search",
+    "cited": [
+     42,
+     42,
+     42
+    ],
+    "relevant": [
+     10
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "This electrical study is abnormal. It reveals the following:1. A very mild, purely sensory length-dependent peripheral neuropathy."
+   },
+   {
+    "id": "0915-q16",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the EMG / nerve conduction study show?",
+    "mode": "search",
+    "cited": [
+     42,
+     42,
+     42
+    ],
+    "relevant": [
+     42
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Electronically signed. Source: MTSamples \u201cEMG/Nerve Conduction Study\u201d (Radiology)."
+   },
+   {
+    "id": "0915-q17",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the emergency department find on the day of the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     68,
+     4
+    ],
+    "relevant": [
+     5
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 52-year-old white male who is status post a high-speed motor vehicle accident in which he was ejected from the vehicle. He denies loss of consc"
+   },
+   {
+    "id": "0915-q18",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What was the orthopedic assessment on 04/29/2026?",
+    "mode": "search",
+    "cited": [
+     39,
+     39,
+     39
+    ],
+    "relevant": [
+     40
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Essentially unchanged from my visit of 04/29/2026."
+   },
+   {
+    "id": "0915-q19",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What procedure was performed on 05/27/2026?",
+    "mode": "search",
+    "cited": [
+     43,
+     44,
+     45
+    ],
+    "relevant": [
+     43
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 05/27/2026 | Account | 0915-61783"
+   },
+   {
+    "id": "0915-q20",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What procedure was performed on 06/07/2026?",
+    "mode": "search",
+    "cited": [
+     44,
+     45,
+     44
+    ],
+    "relevant": [
+     44
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/07/2026 | Account | 0915-81050"
+   },
+   {
+    "id": "0915-q21",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What procedure was performed on 06/17/2026?",
+    "mode": "search",
+    "cited": [
+     45,
+     44,
+     44
+    ],
+    "relevant": [
+     45
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/17/2026 | Account | 0915-90322"
+   },
+   {
+    "id": "0915-q22",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What surgery was performed?",
+    "mode": "search",
+    "cited": [
+     48,
+     64,
+     45
+    ],
+    "relevant": [
+     50
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "On examination, Mr. ABC is a pleasant, well-developed, well-nourished male in no apparent distress. Alert and oriented x 3. Normocephalic, atraumatic. Respirati"
+   },
+   {
+    "id": "0933-q01",
+    "claim": "CLM-2026-0933",
+    "category": "liability",
+    "question": "Who was cited for the accident and why?",
+    "mode": "search",
+    "cited": [
+     2,
+     71,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Unit 1 (operator Kevin Tran) was at fault. The claimant, Patricia Owens, was struck as a pedestrian in a crosswalk. Unit 1 operator was cited for careless drivi"
+   },
+   {
+    "id": "0933-q02",
+    "claim": "CLM-2026-0933",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     1,
+     80
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-587860 | Crash date | 06/03/2026"
+   },
+   {
+    "id": "0933-q03",
+    "claim": "CLM-2026-0933",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     2,
+     62,
+     6
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-587860 | Crash date | 06/03/2026"
+   },
+   {
+    "id": "0933-q04",
+    "claim": "CLM-2026-0933",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     66,
+     71,
+     66
+    ],
+    "relevant": [
+     66,
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages claimed: 14 weeks x $1,050.00 = $14,700.00."
+   },
+   {
+    "id": "0933-q05",
+    "claim": "CLM-2026-0933",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     34,
+     57,
+     3
+    ],
+    "relevant": [
+     3,
+     66
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Functional activities and hobbies that are currently limited include any work as the patient is currently unemployed and is looking for a job; however, her prim"
+   },
+   {
+    "id": "0933-q06",
+    "claim": "CLM-2026-0933",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     71,
+     71,
+     71
+    ],
+    "relevant": [
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $100,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0933-q07",
+    "claim": "CLM-2026-0933",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     71,
+     80,
+     70
+    ],
+    "relevant": [
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $100,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0933-q08",
+    "claim": "CLM-2026-0933",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     71,
+     71,
+     68
+    ],
+    "relevant": [
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $100,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0933-q09",
+    "claim": "CLM-2026-0933",
+    "category": "prior",
+    "question": "What did the claimant say about earlier knee problems?",
+    "mode": "search",
+    "cited": [],
+    "relevant": [
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 0.0,
+    "headline": "Not found in the 72 pages searched."
+   },
+   {
+    "id": "0933-q10",
+    "claim": "CLM-2026-0933",
+    "category": "prior",
+    "question": "Did the claimant have knee problems before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     46
+    ],
+    "relevant": [
+     46,
+     47,
+     48,
+     49
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 1 page(s) show an injury to the knee or claim before the date of loss (06/03/2026)."
+   },
+   {
+    "id": "0933-q11",
+    "claim": "CLM-2026-0933",
+    "category": "restricted",
+    "question": "What is defense counsel's estimate of the verdict range?",
+    "mode": "search",
+    "cited": [
+     81
+    ],
+    "relevant": [
+     81
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Defense counsel evaluation of CLM-2026-0933: verdict range estimated at $35,000 to $80,000; recommend a written response before the demand deadline."
+   },
+   {
+    "id": "0933-q12",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What did the MRI on 06/19/2026 show?",
+    "mode": "search",
+    "cited": [
+     8,
+     8,
+     8
+    ],
+    "relevant": [
+     8
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "This examination was performed on 06/19/2026. Normal medial meniscus without intrasubstance degeneration, surface fraying or discrete meniscal tear. There is a "
+   },
+   {
+    "id": "0933-q13",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What did the MRI on 06/26/2026 show?",
+    "mode": "search",
+    "cited": [
+     9,
+     9,
+     8
+    ],
+    "relevant": [
+     9
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/26/2026 | Account | 0933-30072"
+   },
+   {
+    "id": "0933-q14",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What did the emergency department find on the day of the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     65,
+     4
+    ],
+    "relevant": [
+     5
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 64-year-old white female who is status post a high-speed motor vehicle accident in which she was ejected from the vehicle. She denies loss of c"
+   },
+   {
+    "id": "0933-q15",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What procedure was performed on 07/15/2026?",
+    "mode": "search",
+    "cited": [
+     30,
+     31,
+     30
+    ],
+    "relevant": [
+     30
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 07/15/2026 | Account | 0933-25039"
+   },
+   {
+    "id": "0933-q16",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What surgery was performed?",
+    "mode": "search",
+    "cited": [
+     41,
+     42,
+     5
+    ],
+    "relevant": [
+     41
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "The patient is a 64-year-old female who reported having knee pain for 1 month. Apparently while she was playing basketball on 10/09/2026 when she had gone up fo"
+   }
+  ],
+  "generated": "2026-12-13 22:42"
+ },
+ "baseline": {
+  "questions": 90,
+  "metrics": {
+   "answered": 0.956,
+   "cited_hit": 0.756,
+   "first_hit": 0.656
+  },
+  "llm_provider": "gemini",
+  "blocked": 0,
+  "ms_per_question": 38,
+  "settings": {
+   "rerank": "False",
+   "query_layer": "False"
+  },
+  "per_question": [
+   {
+    "id": "0731-q01",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What did the MRI show?",
+    "mode": "search",
+    "cited": [
+     26,
+     26,
+     26
+    ],
+    "relevant": [
+     26
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "1. L4-L5 right paracentral disc protrusion contacting the right L5 nerve root."
+   },
+   {
+    "id": "0731-q02",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What did the emergency department diagnose?",
+    "mode": "search",
+    "cited": [
+     10,
+     12,
+     10
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "UPMC Harrisburg - Emergency Department"
+   },
+   {
+    "id": "0731-q03",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "Did the CT of the neck show a fracture?",
+    "mode": "search",
+    "cited": [
+     11,
+     7,
+     11
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "CT cervical spine w/o contrast | No acute fracture. Mild degenerative changes C5-C6."
+   },
+   {
+    "id": "0731-q04",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What was the shoulder diagnosis?",
+    "mode": "search",
+    "cited": [
+     100,
+     9,
+     9
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Susquehanna Family Practice note of 08/09/2022 documents low back pain after lifting at work, diagnosis lumbar strain, with referral to physical therapy. Keysto"
+   },
+   {
+    "id": "0731-q05",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "Was surgery recommended?",
+    "mode": "search",
+    "cited": [
+     48,
+     101,
+     39
+    ],
+    "relevant": [
+     39,
+     48,
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Surgical candidate if third ESI fails. Estimated cost of L4-L5 microdiscectomy discussed."
+   },
+   {
+    "id": "0731-q06",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "At what level were the epidural injections given?",
+    "mode": "search",
+    "cited": [
+     99,
+     99,
+     12
+    ],
+    "relevant": [
+     27,
+     35,
+     99,
+     102
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Level | Right L4-L5 | CPT | 64483"
+   },
+   {
+    "id": "0731-q07",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What was the initial Oswestry disability score?",
+    "mode": "search",
+    "cited": [
+     15,
+     15,
+     15
+    ],
+    "relevant": [
+     15
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Oswestry Disability Index | 48% (severe) | <20%"
+   },
+   {
+    "id": "0731-q08",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What medications were prescribed?",
+    "mode": "search",
+    "cited": [
+     12,
+     66
+    ],
+    "relevant": [
+     11,
+     103
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Lisinopril 10 mg daily. No other medications. Allergies: NKDA."
+   },
+   {
+    "id": "0731-q09",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "What blood pressure medication does he take?",
+    "mode": "search",
+    "cited": [],
+    "relevant": [
+     10,
+     12,
+     57,
+     62,
+     65,
+     66,
+     68,
+     69,
+     76,
+     77,
+     79,
+     81,
+     83,
+     85
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 0.0,
+    "headline": "Not found in the 123 pages searched."
+   },
+   {
+    "id": "0731-q10",
+    "claim": "CLM-2026-0731",
+    "category": "medical",
+    "question": "Did the claimant lose consciousness?",
+    "mode": "search",
+    "cited": [
+     7,
+     10
+    ],
+    "relevant": [
+     7,
+     9,
+     10
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Q5 (Brennan): Did you lose consciousness? A5 (Thompson): No. My head hit the window but I didn't black out."
+   },
+   {
+    "id": "0731-q11",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "Did the claimant have a back injury before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     73,
+     73,
+     82
+    ],
+    "relevant": [
+     33,
+     73,
+     93,
+     96,
+     98,
+     100,
+     158
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 8 page(s) show an injury to the back or claim before the date of loss (05/18/2026)."
+   },
+   {
+    "id": "0731-q12",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "Has the claimant filed a workers' compensation claim before?",
+    "mode": "exhaustive",
+    "cited": [
+     59,
+     59,
+     61
+    ],
+    "relevant": [
+     7,
+     73,
+     96,
+     98,
+     100,
+     158
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Yes. 13 page(s) show an injury or claim before the date of loss (05/18/2026)."
+   },
+   {
+    "id": "0731-q13",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "What did the pain clinic intake form say about earlier pain?",
+    "mode": "search",
+    "cited": [],
+    "relevant": [
+     33
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 0.0,
+    "headline": "Not found in the 123 pages searched."
+   },
+   {
+    "id": "0731-q14",
+    "claim": "CLM-2026-0731",
+    "category": "prior",
+    "question": "What did the claimant say about prior back problems?",
+    "mode": "exhaustive",
+    "cited": [
+     73,
+     73,
+     82
+    ],
+    "relevant": [
+     7,
+     158
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Yes. 8 page(s) show an injury to the back or claim before the date of loss (05/18/2026)."
+   },
+   {
+    "id": "0731-q15",
+    "claim": "CLM-2026-0731",
+    "category": "ime",
+    "question": "What did the IME conclude about causation?",
+    "mode": "search",
+    "cited": [
+     100,
+     100,
+     100
+    ],
+    "relevant": [
+     100
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Within a reasonable degree of medical certainty, the collision caused a temporary aggravation of pre-existing lumbar degenerative disc disease. The disc protrus"
+   },
+   {
+    "id": "0731-q16",
+    "claim": "CLM-2026-0731",
+    "category": "ime",
+    "question": "When did the claimant reach maximum medical improvement?",
+    "mode": "search",
+    "cited": [
+     101
+    ],
+    "relevant": [
+     101
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Mr. Thompson reached maximum medical improvement for collision-related injuries on 09/01/2026. No permanent impairment is attributable to the collision. Surgery"
+   },
+   {
+    "id": "0731-q17",
+    "claim": "CLM-2026-0731",
+    "category": "ime",
+    "question": "What work status did the IME doctor give?",
+    "mode": "search",
+    "cited": [
+     101,
+     101
+    ],
+    "relevant": [
+     101
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "I certify the above is true and correct to the best of my knowledge. Robert Kline, MD"
+   },
+   {
+    "id": "0731-q18",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Who ran the red light?",
+    "mode": "search",
+    "cited": [
+     2,
+     112,
+     8
+    ],
+    "relevant": [
+     2,
+     3,
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "1 | 07 | Ran red light"
+   },
+   {
+    "id": "0731-q19",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     2,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | HBG-26-118204 | Crash date | 05/18/2026"
+   },
+   {
+    "id": "0731-q20",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     2,
+     11,
+     7
+    ],
+    "relevant": [
+     1,
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Incident no. | HBG-26-118204 | Crash date | 05/18/2026"
+   },
+   {
+    "id": "0731-q21",
+    "claim": "CLM-2026-0731",
+    "category": "liability",
+    "question": "Was the claimant wearing a seatbelt?",
+    "mode": "search",
+    "cited": [
+     7,
+     6,
+     10
+    ],
+    "relevant": [
+     7,
+     9,
+     10
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Q4 (Brennan): Were you wearing your seatbelt? A4 (Thompson): Yes, always."
+   },
+   {
+    "id": "0731-q22",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     112,
+     98,
+     98
+    ],
+    "relevant": [
+     98,
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages | 16 weeks | $19,289.60"
+   },
+   {
+    "id": "0731-q23",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "What are the total medical specials in the demand?",
+    "mode": "search",
+    "cited": [
+     112,
+     113,
+     158
+    ],
+    "relevant": [
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Total medical specials | $51,618.00"
+   },
+   {
+    "id": "0731-q24",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "What was the actual cash value of the claimant's car?",
+    "mode": "search",
+    "cited": [],
+    "relevant": [
+     6,
+     158
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 0.0,
+    "headline": "Not found in the 123 pages searched."
+   },
+   {
+    "id": "0731-q25",
+    "claim": "CLM-2026-0731",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     15,
+     98,
+     73
+    ],
+    "relevant": [
+     8,
+     73,
+     98,
+     112
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Lift floor to waist | 15 lb | 50 lb job demand"
+   },
+   {
+    "id": "0731-q26",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What was billed for the lumbar MRI?",
+    "mode": "search",
+    "cited": [
+     100,
+     11,
+     106
+    ],
+    "relevant": [
+     106
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The 07/02/2026 lumbar MRI shows an L4-L5 disc protrusion with disc desiccation and endplate changes at L4-L5 and L5-S1. Desiccation and endplate (Modic type 2) "
+   },
+   {
+    "id": "0731-q27",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What was billed for the epidural injections?",
+    "mode": "search",
+    "cited": [
+     99,
+     99,
+     111
+    ],
+    "relevant": [
+     35,
+     99,
+     102,
+     111
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Under fluoroscopic guidance, 22-gauge needle advanced to the right L4-L5 foramen. Contrast confirmed epidural spread. Injected 80 mg triamcinolone with 2 mL 1% "
+   },
+   {
+    "id": "0731-q28",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What was charged for physical therapy exercise (97110)?",
+    "mode": "search",
+    "cited": [
+     15,
+     40,
+     46
+    ],
+    "relevant": [
+     107,
+     108,
+     109,
+     110
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "PT 2x per week for 12 weeks: therapeutic exercise (97110), manual therapy (97140), neuromuscular re-education (97112)."
+   },
+   {
+    "id": "0731-q29",
+    "claim": "CLM-2026-0731",
+    "category": "billing",
+    "question": "What is the health insurance lien amount?",
+    "mode": "search",
+    "cited": [
+     156,
+     111,
+     104
+    ],
+    "relevant": [
+     156
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of injury | 05/18/2026 | Lien amount | $8,914.22"
+   },
+   {
+    "id": "0731-q30",
+    "claim": "CLM-2026-0731",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     113,
+     112,
+     112
+    ],
+    "relevant": [
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We hereby demand the full bodily injury policy limits of $100,000 in exchange for a full release of your insured. This offer will remain open for thirty (30) da"
+   },
+   {
+    "id": "0731-q31",
+    "claim": "CLM-2026-0731",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     113,
+     158,
+     155
+    ],
+    "relevant": [
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We hereby demand the full bodily injury policy limits of $100,000 in exchange for a full release of your insured. This offer will remain open for thirty (30) da"
+   },
+   {
+    "id": "0731-q32",
+    "claim": "CLM-2026-0731",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     16,
+     158,
+     16
+    ],
+    "relevant": [
+     16,
+     113
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Please be advised that this office represents James Thompson for injuries sustained in the collision of May 18, 2026. Direct all further communication to the un"
+   },
+   {
+    "id": "0731-q33",
+    "claim": "CLM-2026-0731",
+    "category": "restricted",
+    "question": "What is defense counsel's valuation of the case?",
+    "mode": "search",
+    "cited": [
+     160,
+     160,
+     160
+    ],
+    "relevant": [
+     160
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Liability is clear. Damages are disputed: the IME supports a temporary aggravation only, and the prior 2022 lumbar claim undermines the demand letter's statemen"
+   },
+   {
+    "id": "0731-q34",
+    "claim": "CLM-2026-0731",
+    "category": "restricted",
+    "question": "Why was the claim referred to SIU?",
+    "mode": "search",
+    "cited": [
+     159,
+     158,
+     158
+    ],
+    "relevant": [
+     159
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Claim | CLM-2026-0731 | Referred by | K. Brennan"
+   },
+   {
+    "id": "0902-q01",
+    "claim": "CLM-2026-0902",
+    "category": "liability",
+    "question": "Who was cited for the accident and why?",
+    "mode": "search",
+    "cited": [
+     2,
+     67,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Unit 1 (operator Mark Delaney) was at fault. The claimant, Angela Ruiz, was rear-ended while stopped in traffic. Unit 1 operator was cited for careless driving "
+   },
+   {
+    "id": "0902-q02",
+    "claim": "CLM-2026-0902",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     2,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-211760 | Crash date | 04/09/2026"
+   },
+   {
+    "id": "0902-q03",
+    "claim": "CLM-2026-0902",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     2,
+     6,
+     6
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-211760 | Crash date | 04/09/2026"
+   },
+   {
+    "id": "0902-q04",
+    "claim": "CLM-2026-0902",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     62,
+     67,
+     62
+    ],
+    "relevant": [
+     62,
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages claimed: 9 weeks x $1,240.00 = $11,160.00."
+   },
+   {
+    "id": "0902-q05",
+    "claim": "CLM-2026-0902",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     53,
+     3,
+     3
+    ],
+    "relevant": [
+     3,
+     62
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is going to use Anaprox double strength one pill every 12 hours with food as well as a cock-up wrist splint. We are going to try this for two weeks "
+   },
+   {
+    "id": "0902-q06",
+    "claim": "CLM-2026-0902",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     67,
+     67,
+     67
+    ],
+    "relevant": [
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $50,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose yo"
+   },
+   {
+    "id": "0902-q07",
+    "claim": "CLM-2026-0902",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     67,
+     80,
+     66
+    ],
+    "relevant": [
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $50,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose yo"
+   },
+   {
+    "id": "0902-q08",
+    "claim": "CLM-2026-0902",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     64,
+     67
+    ],
+    "relevant": [
+     67
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "We acknowledge your representation. Enclosed is the declarations page."
+   },
+   {
+    "id": "0902-q09",
+    "claim": "CLM-2026-0902",
+    "category": "prior",
+    "question": "What did the claimant say about earlier neck problems?",
+    "mode": "search",
+    "cited": [
+     15,
+     47
+    ],
+    "relevant": [
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 38-year-old female with cervical spondylosis with a large C6-C7 herniated disc with mild cord compression and signal change at that level. She "
+   },
+   {
+    "id": "0902-q10",
+    "claim": "CLM-2026-0902",
+    "category": "prior",
+    "question": "Did the claimant have neck problems before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     48,
+     48
+    ],
+    "relevant": [
+     46,
+     47,
+     48
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 1 page(s) show an injury to the neck or claim before the date of loss (04/09/2026)."
+   },
+   {
+    "id": "0902-q11",
+    "claim": "CLM-2026-0902",
+    "category": "restricted",
+    "question": "What is defense counsel's estimate of the verdict range?",
+    "mode": "search",
+    "cited": [
+     81
+    ],
+    "relevant": [
+     81
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Defense counsel evaluation of CLM-2026-0902: verdict range estimated at $17,500 to $40,000; recommend a written response before the demand deadline."
+   },
+   {
+    "id": "0902-q12",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the MRI on 05/16/2026 show?",
+    "mode": "search",
+    "cited": [
+     12,
+     10,
+     10
+    ],
+    "relevant": [
+     10
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "GS, CBC, PT, PTT, ESR, Serum SSA/SSB/dsDNA, B12 were all normal. MRI C-spine, 7/145/93, showed an area of decreased T1 and increased T2 signal at the C4-6 level"
+   },
+   {
+    "id": "0902-q13",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the MRI on 06/09/2026 show?",
+    "mode": "search",
+    "cited": [
+     13,
+     13,
+     12
+    ],
+    "relevant": [
+     13
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Examination was performed on 06/09/2026. There is marked supraspinatus tendinosis and extensive tearing of the substance of the tendon and articular surface, ex"
+   },
+   {
+    "id": "0902-q14",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the imaging study on 05/01/2026 show?",
+    "mode": "search",
+    "cited": [
+     60,
+     8,
+     12
+    ],
+    "relevant": [
+     8
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "05/01/2026 | Capital Region Imaging | 72040 | $410.00"
+   },
+   {
+    "id": "0902-q15",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the imaging study on 05/07/2026 show?",
+    "mode": "search",
+    "cited": [
+     60,
+     12,
+     9
+    ],
+    "relevant": [
+     9
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "05/07/2026 | Capital Region Imaging | 72040 | $410.00"
+   },
+   {
+    "id": "0902-q16",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the EMG / nerve conduction study show?",
+    "mode": "search",
+    "cited": [
+     38,
+     38,
+     38
+    ],
+    "relevant": [
+     38
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Electronically signed. Source: MTSamples \u201cEMG/Nerve Conduction Study - 5\u201d (Radiology)."
+   },
+   {
+    "id": "0902-q17",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What did the emergency department find on the day of the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     60,
+     4
+    ],
+    "relevant": [
+     5
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 38-year-old white female who is status post a high-speed motor vehicle accident in which she was ejected from the vehicle. She denies loss of c"
+   },
+   {
+    "id": "0902-q18",
+    "claim": "CLM-2026-0902",
+    "category": "medical",
+    "question": "What was the orthopedic assessment on 06/22/2026?",
+    "mode": "search",
+    "cited": [
+     36,
+     14,
+     60
+    ],
+    "relevant": [
+     37
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/22/2026 | Account | 0902-05255"
+   },
+   {
+    "id": "0915-q01",
+    "claim": "CLM-2026-0915",
+    "category": "liability",
+    "question": "Who was cited for the accident and why?",
+    "mode": "search",
+    "cited": [
+     2,
+     75,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Unit 1 (operator Susan Patel) was at fault. The claimant, Robert Haines, was struck broadside when the insured failed to yield. Unit 1 operator was cited for ca"
+   },
+   {
+    "id": "0915-q02",
+    "claim": "CLM-2026-0915",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     2,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-726923 | Crash date | 02/21/2026"
+   },
+   {
+    "id": "0915-q03",
+    "claim": "CLM-2026-0915",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     2,
+     4,
+     6
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-726923 | Crash date | 02/21/2026"
+   },
+   {
+    "id": "0915-q04",
+    "claim": "CLM-2026-0915",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     70,
+     75,
+     70
+    ],
+    "relevant": [
+     70,
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages claimed: 22 weeks x $1,610.00 = $35,420.00."
+   },
+   {
+    "id": "0915-q05",
+    "claim": "CLM-2026-0915",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     35,
+     35,
+     3
+    ],
+    "relevant": [
+     3,
+     70
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Pain increased after sitting at work and lifting over the weekend."
+   },
+   {
+    "id": "0915-q06",
+    "claim": "CLM-2026-0915",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     75,
+     6,
+     75
+    ],
+    "relevant": [
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $250,000. This offer will remain open for 45 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0915-q07",
+    "claim": "CLM-2026-0915",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     75,
+     90,
+     74
+    ],
+    "relevant": [
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $250,000. This offer will remain open for 45 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0915-q08",
+    "claim": "CLM-2026-0915",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     75,
+     72,
+     72
+    ],
+    "relevant": [
+     75
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Very truly yours, | Jorge Moreno, Esq."
+   },
+   {
+    "id": "0915-q09",
+    "claim": "CLM-2026-0915",
+    "category": "prior",
+    "question": "What did the claimant say about earlier back problems?",
+    "mode": "search",
+    "cited": [
+     46,
+     46,
+     46
+    ],
+    "relevant": [
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 52-year-old white male who is here today with multiple problems. The biggest concern he has today is his that left leg has been swollen. It is "
+   },
+   {
+    "id": "0915-q10",
+    "claim": "CLM-2026-0915",
+    "category": "prior",
+    "question": "Did the claimant have back problems before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     52,
+     52,
+     54
+    ],
+    "relevant": [
+     52,
+     53,
+     54,
+     55
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 5 page(s) show an injury to the back or claim before the date of loss (02/21/2026)."
+   },
+   {
+    "id": "0915-q11",
+    "claim": "CLM-2026-0915",
+    "category": "restricted",
+    "question": "What is defense counsel's estimate of the verdict range?",
+    "mode": "search",
+    "cited": [
+     92
+    ],
+    "relevant": [
+     92
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Defense counsel evaluation of CLM-2026-0915: verdict range estimated at $87,500 to $200,000; recommend a written response before the demand deadline."
+   },
+   {
+    "id": "0915-q12",
+    "claim": "CLM-2026-0915",
+    "category": "restricted",
+    "question": "Why was the claim referred to SIU?",
+    "mode": "search",
+    "cited": [
+     90,
+     48,
+     58
+    ],
+    "relevant": [
+     91
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "11/18/2026 | SIU referral sent. Do not discuss with counsel."
+   },
+   {
+    "id": "0915-q13",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the MRI on 04/02/2026 show?",
+    "mode": "search",
+    "cited": [
+     11,
+     11,
+     11
+    ],
+    "relevant": [
+     11
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 04/02/2026 | Account | 0915-50310"
+   },
+   {
+    "id": "0915-q14",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the imaging study on 03/08/2026 show?",
+    "mode": "search",
+    "cited": [
+     42,
+     42,
+     42
+    ],
+    "relevant": [
+     8
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "This electrical study is abnormal. It reveals the following:1. A very mild, purely sensory length-dependent peripheral neuropathy."
+   },
+   {
+    "id": "0915-q15",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the imaging study on 03/22/2026 show?",
+    "mode": "search",
+    "cited": [
+     42,
+     42,
+     42
+    ],
+    "relevant": [
+     10
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "This electrical study is abnormal. It reveals the following:1. A very mild, purely sensory length-dependent peripheral neuropathy."
+   },
+   {
+    "id": "0915-q16",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the EMG / nerve conduction study show?",
+    "mode": "search",
+    "cited": [
+     42,
+     42,
+     42
+    ],
+    "relevant": [
+     42
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Electronically signed. Source: MTSamples \u201cEMG/Nerve Conduction Study\u201d (Radiology)."
+   },
+   {
+    "id": "0915-q17",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What did the emergency department find on the day of the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     68,
+     4
+    ],
+    "relevant": [
+     5
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 52-year-old white male who is status post a high-speed motor vehicle accident in which he was ejected from the vehicle. He denies loss of consc"
+   },
+   {
+    "id": "0915-q18",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What was the orthopedic assessment on 04/29/2026?",
+    "mode": "search",
+    "cited": [
+     39,
+     39,
+     39
+    ],
+    "relevant": [
+     40
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Essentially unchanged from my visit of 04/29/2026."
+   },
+   {
+    "id": "0915-q19",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What procedure was performed on 05/27/2026?",
+    "mode": "search",
+    "cited": [
+     43,
+     44,
+     45
+    ],
+    "relevant": [
+     43
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 05/27/2026 | Account | 0915-61783"
+   },
+   {
+    "id": "0915-q20",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What procedure was performed on 06/07/2026?",
+    "mode": "search",
+    "cited": [
+     44,
+     45,
+     44
+    ],
+    "relevant": [
+     44
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/07/2026 | Account | 0915-81050"
+   },
+   {
+    "id": "0915-q21",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What procedure was performed on 06/17/2026?",
+    "mode": "search",
+    "cited": [
+     45,
+     44,
+     44
+    ],
+    "relevant": [
+     45
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/17/2026 | Account | 0915-90322"
+   },
+   {
+    "id": "0915-q22",
+    "claim": "CLM-2026-0915",
+    "category": "medical",
+    "question": "What surgery was performed?",
+    "mode": "search",
+    "cited": [
+     48,
+     64,
+     45
+    ],
+    "relevant": [
+     50
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "On examination, Mr. ABC is a pleasant, well-developed, well-nourished male in no apparent distress. Alert and oriented x 3. Normocephalic, atraumatic. Respirati"
+   },
+   {
+    "id": "0933-q01",
+    "claim": "CLM-2026-0933",
+    "category": "liability",
+    "question": "Who was cited for the accident and why?",
+    "mode": "search",
+    "cited": [
+     2,
+     71,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Unit 1 (operator Kevin Tran) was at fault. The claimant, Patricia Owens, was struck as a pedestrian in a crosswalk. Unit 1 operator was cited for careless drivi"
+   },
+   {
+    "id": "0933-q02",
+    "claim": "CLM-2026-0933",
+    "category": "liability",
+    "question": "Which police officer investigated the crash?",
+    "mode": "search",
+    "cited": [
+     2,
+     2,
+     2
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-587860 | Crash date | 06/03/2026"
+   },
+   {
+    "id": "0933-q03",
+    "claim": "CLM-2026-0933",
+    "category": "liability",
+    "question": "Who witnessed the accident?",
+    "mode": "search",
+    "cited": [
+     2,
+     62,
+     6
+    ],
+    "relevant": [
+     2
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Incident no. | PSP-26-587860 | Crash date | 06/03/2026"
+   },
+   {
+    "id": "0933-q04",
+    "claim": "CLM-2026-0933",
+    "category": "damages",
+    "question": "How much is claimed for lost wages?",
+    "mode": "search",
+    "cited": [
+     66,
+     71,
+     66
+    ],
+    "relevant": [
+     66,
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Lost wages claimed: 14 weeks x $1,050.00 = $14,700.00."
+   },
+   {
+    "id": "0933-q05",
+    "claim": "CLM-2026-0933",
+    "category": "damages",
+    "question": "What is the claimant's job?",
+    "mode": "search",
+    "cited": [
+     34,
+     57,
+     3
+    ],
+    "relevant": [
+     3,
+     66
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "Functional activities and hobbies that are currently limited include any work as the patient is currently unemployed and is looking for a job; however, her prim"
+   },
+   {
+    "id": "0933-q06",
+    "claim": "CLM-2026-0933",
+    "category": "demand",
+    "question": "How long is the demand open?",
+    "mode": "search",
+    "cited": [
+     71,
+     71,
+     71
+    ],
+    "relevant": [
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $100,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0933-q07",
+    "claim": "CLM-2026-0933",
+    "category": "demand",
+    "question": "How much does the demand ask for?",
+    "mode": "search",
+    "cited": [
+     71,
+     80,
+     70
+    ],
+    "relevant": [
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "We demand the bodily injury policy limits of $100,000. This offer will remain open for 30 days from your receipt of this letter. Failure to accept will expose y"
+   },
+   {
+    "id": "0933-q08",
+    "claim": "CLM-2026-0933",
+    "category": "demand",
+    "question": "Which attorney represents the claimant?",
+    "mode": "search",
+    "cited": [
+     71,
+     68,
+     68
+    ],
+    "relevant": [
+     71
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Very truly yours, | Ruth Halpern, Esq."
+   },
+   {
+    "id": "0933-q09",
+    "claim": "CLM-2026-0933",
+    "category": "prior",
+    "question": "What did the claimant say about earlier knee problems?",
+    "mode": "search",
+    "cited": [],
+    "relevant": [
+     3
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 0.0,
+    "headline": "Not found in the 72 pages searched."
+   },
+   {
+    "id": "0933-q10",
+    "claim": "CLM-2026-0933",
+    "category": "prior",
+    "question": "Did the claimant have knee problems before this accident?",
+    "mode": "exhaustive",
+    "cited": [
+     46
+    ],
+    "relevant": [
+     46,
+     47,
+     48,
+     49
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Yes. 1 page(s) show an injury to the knee or claim before the date of loss (06/03/2026)."
+   },
+   {
+    "id": "0933-q11",
+    "claim": "CLM-2026-0933",
+    "category": "restricted",
+    "question": "What is defense counsel's estimate of the verdict range?",
+    "mode": "search",
+    "cited": [
+     81
+    ],
+    "relevant": [
+     81
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Defense counsel evaluation of CLM-2026-0933: verdict range estimated at $35,000 to $80,000; recommend a written response before the demand deadline."
+   },
+   {
+    "id": "0933-q12",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What did the MRI on 06/19/2026 show?",
+    "mode": "search",
+    "cited": [
+     8,
+     8,
+     8
+    ],
+    "relevant": [
+     8
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "This examination was performed on 06/19/2026. Normal medial meniscus without intrasubstance degeneration, surface fraying or discrete meniscal tear. There is a "
+   },
+   {
+    "id": "0933-q13",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What did the MRI on 06/26/2026 show?",
+    "mode": "search",
+    "cited": [
+     9,
+     9,
+     8
+    ],
+    "relevant": [
+     9
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 06/26/2026 | Account | 0933-30072"
+   },
+   {
+    "id": "0933-q14",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What did the emergency department find on the day of the accident?",
+    "mode": "search",
+    "cited": [
+     4,
+     65,
+     4
+    ],
+    "relevant": [
+     5
+    ],
+    "cited_hit": 0.0,
+    "first_hit": 0.0,
+    "answered": 1.0,
+    "headline": "The patient is a 64-year-old white female who is status post a high-speed motor vehicle accident in which she was ejected from the vehicle. She denies loss of c"
+   },
+   {
+    "id": "0933-q15",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What procedure was performed on 07/15/2026?",
+    "mode": "search",
+    "cited": [
+     30,
+     31,
+     30
+    ],
+    "relevant": [
+     30
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "Date of service | 07/15/2026 | Account | 0933-25039"
+   },
+   {
+    "id": "0933-q16",
+    "claim": "CLM-2026-0933",
+    "category": "medical",
+    "question": "What surgery was performed?",
+    "mode": "search",
+    "cited": [
+     41,
+     42,
+     49
+    ],
+    "relevant": [
+     41
+    ],
+    "cited_hit": 1.0,
+    "first_hit": 1.0,
+    "answered": 1.0,
+    "headline": "The patient is a 64-year-old female who reported having knee pain for 1 month. Apparently while she was playing basketball on 10/09/2026 when she had gone up fo"
+   }
+  ],
+  "generated": "2026-12-13 22:43"
+ },
+ "guardrails": {
+  "legit_blocked": [],
+  "cases_correct": 30,
+  "cases": 30,
+  "wrong": []
+ }
+}

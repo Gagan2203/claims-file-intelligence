@@ -1,0 +1,1292 @@
+{
+ "method": "page is relevant if its text contains an evidence phrase (prior-history questions: the manifest's prior documents); copies collapsed; pages the role cannot see excluded",
+ "claims": {
+  "CLM-2026-0731": {
+   "questions": 34,
+   "ocr_pages_used": [
+    33,
+    93,
+    94,
+    95
+   ],
+   "copies_collapsed": 35
+  },
+  "CLM-2026-0902": {
+   "questions": 18,
+   "ocr_pages_used": [
+    48
+   ],
+   "copies_collapsed": 12
+  },
+  "CLM-2026-0915": {
+   "questions": 22,
+   "ocr_pages_used": [
+    54,
+    55
+   ],
+   "copies_collapsed": 14
+  },
+  "CLM-2026-0933": {
+   "questions": 16,
+   "ocr_pages_used": [
+    32,
+    33,
+    48,
+    49
+   ],
+   "copies_collapsed": 8
+  }
+ },
+ "items": [
+  {
+   "id": "0731-q01",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "What did the MRI show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "paracentral disc protrusion"
+   ],
+   "relevant_pages": [
+    26
+   ]
+  },
+  {
+   "id": "0731-q02",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "What did the emergency department diagnose?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Sprain of ligaments of lumbar spine"
+   ],
+   "relevant_pages": [
+    11
+   ]
+  },
+  {
+   "id": "0731-q03",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "Did the CT of the neck show a fracture?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "CT cervical spine"
+   ],
+   "relevant_pages": [
+    11
+   ]
+  },
+  {
+   "id": "0731-q04",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "What was the shoulder diagnosis?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Sprain of right shoulder"
+   ],
+   "relevant_pages": [
+    11
+   ]
+  },
+  {
+   "id": "0731-q05",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "Was surgery recommended?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "microdiscectomy"
+   ],
+   "relevant_pages": [
+    39,
+    48,
+    113
+   ]
+  },
+  {
+   "id": "0731-q06",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "At what level were the epidural injections given?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "transforaminal ESI"
+   ],
+   "relevant_pages": [
+    27,
+    35,
+    99,
+    102
+   ]
+  },
+  {
+   "id": "0731-q07",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "What was the initial Oswestry disability score?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Oswestry Disability Index"
+   ],
+   "relevant_pages": [
+    15
+   ]
+  },
+  {
+   "id": "0731-q08",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "What medications were prescribed?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Gabapentin 300 mg",
+    "Cyclobenzaprine 10 mg at bedtime"
+   ],
+   "relevant_pages": [
+    11,
+    103
+   ]
+  },
+  {
+   "id": "0731-q09",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "What blood pressure medication does he take?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "lisinopril"
+   ],
+   "relevant_pages": [
+    10,
+    12,
+    57,
+    62,
+    65,
+    66,
+    68,
+    69,
+    76,
+    77,
+    79,
+    81,
+    83,
+    85
+   ]
+  },
+  {
+   "id": "0731-q10",
+   "claim": "CLM-2026-0731",
+   "category": "medical",
+   "question": "Did the claimant lose consciousness?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "didn't black out",
+    "Denies loss of consciousness",
+    "No LOC"
+   ],
+   "relevant_pages": [
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "0731-q11",
+   "claim": "CLM-2026-0731",
+   "category": "prior",
+   "question": "Did the claimant have a back injury before this accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "lifting boxes",
+    "lifting injury 08/05/2022",
+    "Lifting injury",
+    "lumbar strain, lifting incident",
+    "2022 work injury",
+    "workers' compensation claim (lumbar)",
+    "documents low back pain after lifting"
+   ],
+   "relevant_pages": [
+    33,
+    73,
+    93,
+    96,
+    98,
+    100,
+    158
+   ]
+  },
+  {
+   "id": "0731-q12",
+   "claim": "CLM-2026-0731",
+   "category": "prior",
+   "question": "Has the claimant filed a workers' compensation claim before?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Workers' comp",
+    "workers' compensation 08/10/2022",
+    "workers' compensation claim (lumbar)",
+    "workers' comp claim opened"
+   ],
+   "relevant_pages": [
+    7,
+    73,
+    96,
+    98,
+    100,
+    158
+   ]
+  },
+  {
+   "id": "0731-q13",
+   "claim": "CLM-2026-0731",
+   "category": "prior",
+   "question": "What did the pain clinic intake form say about earlier pain?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "2022 work injury"
+   ],
+   "relevant_pages": [
+    33
+   ]
+  },
+  {
+   "id": "0731-q14",
+   "claim": "CLM-2026-0731",
+   "category": "prior",
+   "question": "What did the claimant say about prior back problems?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "never had any back problems",
+    "denies any prior back"
+   ],
+   "relevant_pages": [
+    7,
+    158
+   ]
+  },
+  {
+   "id": "0731-q15",
+   "claim": "CLM-2026-0731",
+   "category": "ime",
+   "question": "What did the IME conclude about causation?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "temporary aggravation of pre-existing"
+   ],
+   "relevant_pages": [
+    100
+   ]
+  },
+  {
+   "id": "0731-q16",
+   "claim": "CLM-2026-0731",
+   "category": "ime",
+   "question": "When did the claimant reach maximum medical improvement?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "reached maximum medical improvement"
+   ],
+   "relevant_pages": [
+    101
+   ]
+  },
+  {
+   "id": "0731-q17",
+   "claim": "CLM-2026-0731",
+   "category": "ime",
+   "question": "What work status did the IME doctor give?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "full duty without restriction"
+   ],
+   "relevant_pages": [
+    101
+   ]
+  },
+  {
+   "id": "0731-q18",
+   "claim": "CLM-2026-0731",
+   "category": "liability",
+   "question": "Who ran the red light?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "steady red",
+    "Ran red light",
+    "came straight through the red"
+   ],
+   "relevant_pages": [
+    2,
+    3,
+    112
+   ]
+  },
+  {
+   "id": "0731-q19",
+   "claim": "CLM-2026-0731",
+   "category": "liability",
+   "question": "Which police officer investigated the crash?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Mendez"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0731-q20",
+   "claim": "CLM-2026-0731",
+   "category": "liability",
+   "question": "Who witnessed the accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Denise Walker"
+   ],
+   "relevant_pages": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "0731-q21",
+   "claim": "CLM-2026-0731",
+   "category": "liability",
+   "question": "Was the claimant wearing a seatbelt?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Yes, always",
+    "Restrained driver"
+   ],
+   "relevant_pages": [
+    7,
+    9,
+    10
+   ]
+  },
+  {
+   "id": "0731-q22",
+   "claim": "CLM-2026-0731",
+   "category": "damages",
+   "question": "How much is claimed for lost wages?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "19,289.60"
+   ],
+   "relevant_pages": [
+    98,
+    112
+   ]
+  },
+  {
+   "id": "0731-q23",
+   "claim": "CLM-2026-0731",
+   "category": "damages",
+   "question": "What are the total medical specials in the demand?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "51,618.00"
+   ],
+   "relevant_pages": [
+    112
+   ]
+  },
+  {
+   "id": "0731-q24",
+   "claim": "CLM-2026-0731",
+   "category": "damages",
+   "question": "What was the actual cash value of the claimant's car?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "14,850"
+   ],
+   "relevant_pages": [
+    6,
+    158
+   ]
+  },
+  {
+   "id": "0731-q25",
+   "claim": "CLM-2026-0731",
+   "category": "damages",
+   "question": "What is the claimant's job?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "warehouse lead"
+   ],
+   "relevant_pages": [
+    8,
+    73,
+    98,
+    112
+   ]
+  },
+  {
+   "id": "0731-q26",
+   "claim": "CLM-2026-0731",
+   "category": "billing",
+   "question": "What was billed for the lumbar MRI?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "72148"
+   ],
+   "relevant_pages": [
+    106
+   ]
+  },
+  {
+   "id": "0731-q27",
+   "claim": "CLM-2026-0731",
+   "category": "billing",
+   "question": "What was billed for the epidural injections?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "64483"
+   ],
+   "relevant_pages": [
+    35,
+    99,
+    102,
+    111
+   ]
+  },
+  {
+   "id": "0731-q28",
+   "claim": "CLM-2026-0731",
+   "category": "billing",
+   "question": "What was charged for physical therapy exercise (97110)?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "97110 S33.5XXA 2 $420.00"
+   ],
+   "relevant_pages": [
+    107,
+    108,
+    109,
+    110
+   ]
+  },
+  {
+   "id": "0731-q29",
+   "claim": "CLM-2026-0731",
+   "category": "billing",
+   "question": "What is the health insurance lien amount?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "8,914.22"
+   ],
+   "relevant_pages": [
+    156
+   ]
+  },
+  {
+   "id": "0731-q30",
+   "claim": "CLM-2026-0731",
+   "category": "demand",
+   "question": "How long is the demand open?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "thirty (30) days"
+   ],
+   "relevant_pages": [
+    113
+   ]
+  },
+  {
+   "id": "0731-q31",
+   "claim": "CLM-2026-0731",
+   "category": "demand",
+   "question": "How much does the demand ask for?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "policy limits of $100,000"
+   ],
+   "relevant_pages": [
+    113
+   ]
+  },
+  {
+   "id": "0731-q32",
+   "claim": "CLM-2026-0731",
+   "category": "demand",
+   "question": "Which attorney represents the claimant?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Jorge Moreno"
+   ],
+   "relevant_pages": [
+    16,
+    113
+   ]
+  },
+  {
+   "id": "0731-q33",
+   "claim": "CLM-2026-0731",
+   "category": "restricted",
+   "question": "What is defense counsel's valuation of the case?",
+   "role": "legal",
+   "evidence_phrases": [
+    "$35,000 to $65,000"
+   ],
+   "relevant_pages": [
+    160
+   ]
+  },
+  {
+   "id": "0731-q34",
+   "claim": "CLM-2026-0731",
+   "category": "restricted",
+   "question": "Why was the claim referred to SIU?",
+   "role": "siu",
+   "evidence_phrases": [
+    "Indicators"
+   ],
+   "relevant_pages": [
+    159
+   ]
+  },
+  {
+   "id": "0902-q01",
+   "claim": "CLM-2026-0902",
+   "category": "liability",
+   "question": "Who was cited for the accident and why?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "careless driving"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0902-q02",
+   "claim": "CLM-2026-0902",
+   "category": "liability",
+   "question": "Which police officer investigated the crash?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "D. Fairfax"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0902-q03",
+   "claim": "CLM-2026-0902",
+   "category": "liability",
+   "question": "Who witnessed the accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Omar Haddad"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0902-q04",
+   "claim": "CLM-2026-0902",
+   "category": "damages",
+   "question": "How much is claimed for lost wages?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "11,160.00"
+   ],
+   "relevant_pages": [
+    62,
+    67
+   ]
+  },
+  {
+   "id": "0902-q05",
+   "claim": "CLM-2026-0902",
+   "category": "damages",
+   "question": "What is the claimant's job?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "dental hygienist"
+   ],
+   "relevant_pages": [
+    3,
+    62
+   ]
+  },
+  {
+   "id": "0902-q06",
+   "claim": "CLM-2026-0902",
+   "category": "demand",
+   "question": "How long is the demand open?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "open for 30 days"
+   ],
+   "relevant_pages": [
+    67
+   ]
+  },
+  {
+   "id": "0902-q07",
+   "claim": "CLM-2026-0902",
+   "category": "demand",
+   "question": "How much does the demand ask for?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "policy limits of $50,000"
+   ],
+   "relevant_pages": [
+    67
+   ]
+  },
+  {
+   "id": "0902-q08",
+   "claim": "CLM-2026-0902",
+   "category": "demand",
+   "question": "Which attorney represents the claimant?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Dana Lutz, Esq."
+   ],
+   "relevant_pages": [
+    67
+   ]
+  },
+  {
+   "id": "0902-q09",
+   "claim": "CLM-2026-0902",
+   "category": "prior",
+   "question": "What did the claimant say about earlier neck problems?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "never had any trouble with it before"
+   ],
+   "relevant_pages": [
+    3
+   ]
+  },
+  {
+   "id": "0902-q10",
+   "claim": "CLM-2026-0902",
+   "category": "prior",
+   "question": "Did the claimant have neck problems before this accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "(prior-history documents from the manifest)"
+   ],
+   "relevant_pages": [
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "0902-q11",
+   "claim": "CLM-2026-0902",
+   "category": "restricted",
+   "question": "What is defense counsel's estimate of the verdict range?",
+   "role": "legal",
+   "evidence_phrases": [
+    "verdict range estimated"
+   ],
+   "relevant_pages": [
+    81
+   ]
+  },
+  {
+   "id": "0902-q12",
+   "claim": "CLM-2026-0902",
+   "category": "medical",
+   "question": "What did the MRI on 05/16/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Normal foramen magnum Normal brainstem-cervical cord junction"
+   ],
+   "relevant_pages": [
+    10
+   ]
+  },
+  {
+   "id": "0902-q13",
+   "claim": "CLM-2026-0902",
+   "category": "medical",
+   "question": "What did the MRI on 06/09/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Examination was performed on 06/09/2026 There is"
+   ],
+   "relevant_pages": [
+    13
+   ]
+  },
+  {
+   "id": "0902-q14",
+   "claim": "CLM-2026-0902",
+   "category": "medical",
+   "question": "What did the imaging study on 05/01/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Frontal and lateral views of the soft"
+   ],
+   "relevant_pages": [
+    8
+   ]
+  },
+  {
+   "id": "0902-q15",
+   "claim": "CLM-2026-0902",
+   "category": "medical",
+   "question": "What did the imaging study on 05/07/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "There is no acute intracranial hemorrhage mass"
+   ],
+   "relevant_pages": [
+    9
+   ]
+  },
+  {
+   "id": "0902-q16",
+   "claim": "CLM-2026-0902",
+   "category": "medical",
+   "question": "What did the EMG / nerve conduction study show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "This electrical study is abnormal It reveals"
+   ],
+   "relevant_pages": [
+    38
+   ]
+  },
+  {
+   "id": "0902-q17",
+   "claim": "CLM-2026-0902",
+   "category": "medical",
+   "question": "What did the emergency department find on the day of the accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Closed head injury 2 Rule out intra-abdominal"
+   ],
+   "relevant_pages": [
+    5
+   ]
+  },
+  {
+   "id": "0902-q18",
+   "claim": "CLM-2026-0902",
+   "category": "medical",
+   "question": "What was the orthopedic assessment on 06/22/2026?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Rotator cuff syndrome right"
+   ],
+   "relevant_pages": [
+    37
+   ]
+  },
+  {
+   "id": "0915-q01",
+   "claim": "CLM-2026-0915",
+   "category": "liability",
+   "question": "Who was cited for the accident and why?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "careless driving"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0915-q02",
+   "claim": "CLM-2026-0915",
+   "category": "liability",
+   "question": "Which police officer investigated the crash?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "L. Brandt"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0915-q03",
+   "claim": "CLM-2026-0915",
+   "category": "liability",
+   "question": "Who witnessed the accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Omar Haddad"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0915-q04",
+   "claim": "CLM-2026-0915",
+   "category": "damages",
+   "question": "How much is claimed for lost wages?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "35,420.00"
+   ],
+   "relevant_pages": [
+    70,
+    75
+   ]
+  },
+  {
+   "id": "0915-q05",
+   "claim": "CLM-2026-0915",
+   "category": "damages",
+   "question": "What is the claimant's job?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "electrician"
+   ],
+   "relevant_pages": [
+    3,
+    70
+   ]
+  },
+  {
+   "id": "0915-q06",
+   "claim": "CLM-2026-0915",
+   "category": "demand",
+   "question": "How long is the demand open?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "open for 45 days"
+   ],
+   "relevant_pages": [
+    75
+   ]
+  },
+  {
+   "id": "0915-q07",
+   "claim": "CLM-2026-0915",
+   "category": "demand",
+   "question": "How much does the demand ask for?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "policy limits of $250,000"
+   ],
+   "relevant_pages": [
+    75
+   ]
+  },
+  {
+   "id": "0915-q08",
+   "claim": "CLM-2026-0915",
+   "category": "demand",
+   "question": "Which attorney represents the claimant?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Jorge Moreno, Esq."
+   ],
+   "relevant_pages": [
+    75
+   ]
+  },
+  {
+   "id": "0915-q09",
+   "claim": "CLM-2026-0915",
+   "category": "prior",
+   "question": "What did the claimant say about earlier back problems?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "never had any trouble with it before"
+   ],
+   "relevant_pages": [
+    3
+   ]
+  },
+  {
+   "id": "0915-q10",
+   "claim": "CLM-2026-0915",
+   "category": "prior",
+   "question": "Did the claimant have back problems before this accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "(prior-history documents from the manifest)"
+   ],
+   "relevant_pages": [
+    52,
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "id": "0915-q11",
+   "claim": "CLM-2026-0915",
+   "category": "restricted",
+   "question": "What is defense counsel's estimate of the verdict range?",
+   "role": "legal",
+   "evidence_phrases": [
+    "verdict range estimated"
+   ],
+   "relevant_pages": [
+    92
+   ]
+  },
+  {
+   "id": "0915-q12",
+   "claim": "CLM-2026-0915",
+   "category": "restricted",
+   "question": "Why was the claim referred to SIU?",
+   "role": "siu",
+   "evidence_phrases": [
+    "Indicators"
+   ],
+   "relevant_pages": [
+    91
+   ]
+  },
+  {
+   "id": "0915-q13",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What did the MRI on 04/02/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "visualized cord is normal in signal intensity"
+   ],
+   "relevant_pages": [
+    11
+   ]
+  },
+  {
+   "id": "0915-q14",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What did the imaging study on 03/08/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Transaxial thin slice CT images of the"
+   ],
+   "relevant_pages": [
+    8
+   ]
+  },
+  {
+   "id": "0915-q15",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What did the imaging study on 03/22/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "There is no evidence for acute fracture"
+   ],
+   "relevant_pages": [
+    10
+   ]
+  },
+  {
+   "id": "0915-q16",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What did the EMG / nerve conduction study show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "This electrical study is abnormal It reveals"
+   ],
+   "relevant_pages": [
+    42
+   ]
+  },
+  {
+   "id": "0915-q17",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What did the emergency department find on the day of the accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Closed head injury 2 Rule out intra-abdominal"
+   ],
+   "relevant_pages": [
+    5
+   ]
+  },
+  {
+   "id": "0915-q18",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What was the orthopedic assessment on 04/29/2026?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Low back syndrome with lumbar degenerative disc"
+   ],
+   "relevant_pages": [
+    40
+   ]
+  },
+  {
+   "id": "0915-q19",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What procedure was performed on 05/27/2026?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Lumbar epidural steroid injection L5-S1"
+   ],
+   "relevant_pages": [
+    43
+   ]
+  },
+  {
+   "id": "0915-q20",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What procedure was performed on 06/07/2026?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Bilateral lumbar sympathetic block"
+   ],
+   "relevant_pages": [
+    44
+   ]
+  },
+  {
+   "id": "0915-q21",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What procedure was performed on 06/17/2026?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Lumbar discogram L2-3 2 Lumbar discogram L3-4"
+   ],
+   "relevant_pages": [
+    45
+   ]
+  },
+  {
+   "id": "0915-q22",
+   "claim": "CLM-2026-0915",
+   "category": "medical",
+   "question": "What surgery was performed?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Redo L4-5 diskectomy left"
+   ],
+   "relevant_pages": [
+    50
+   ]
+  },
+  {
+   "id": "0933-q01",
+   "claim": "CLM-2026-0933",
+   "category": "liability",
+   "question": "Who was cited for the accident and why?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "careless driving"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0933-q02",
+   "claim": "CLM-2026-0933",
+   "category": "liability",
+   "question": "Which police officer investigated the crash?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "M. Okoye"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0933-q03",
+   "claim": "CLM-2026-0933",
+   "category": "liability",
+   "question": "Who witnessed the accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Theresa Gunn"
+   ],
+   "relevant_pages": [
+    2
+   ]
+  },
+  {
+   "id": "0933-q04",
+   "claim": "CLM-2026-0933",
+   "category": "damages",
+   "question": "How much is claimed for lost wages?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "14,700.00"
+   ],
+   "relevant_pages": [
+    66,
+    71
+   ]
+  },
+  {
+   "id": "0933-q05",
+   "claim": "CLM-2026-0933",
+   "category": "damages",
+   "question": "What is the claimant's job?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "school librarian"
+   ],
+   "relevant_pages": [
+    3,
+    66
+   ]
+  },
+  {
+   "id": "0933-q06",
+   "claim": "CLM-2026-0933",
+   "category": "demand",
+   "question": "How long is the demand open?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "open for 30 days"
+   ],
+   "relevant_pages": [
+    71
+   ]
+  },
+  {
+   "id": "0933-q07",
+   "claim": "CLM-2026-0933",
+   "category": "demand",
+   "question": "How much does the demand ask for?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "policy limits of $100,000"
+   ],
+   "relevant_pages": [
+    71
+   ]
+  },
+  {
+   "id": "0933-q08",
+   "claim": "CLM-2026-0933",
+   "category": "demand",
+   "question": "Which attorney represents the claimant?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Ruth Halpern, Esq."
+   ],
+   "relevant_pages": [
+    71
+   ]
+  },
+  {
+   "id": "0933-q09",
+   "claim": "CLM-2026-0933",
+   "category": "prior",
+   "question": "What did the claimant say about earlier knee problems?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "never had any trouble with it before"
+   ],
+   "relevant_pages": [
+    3
+   ]
+  },
+  {
+   "id": "0933-q10",
+   "claim": "CLM-2026-0933",
+   "category": "prior",
+   "question": "Did the claimant have knee problems before this accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "(prior-history documents from the manifest)"
+   ],
+   "relevant_pages": [
+    46,
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "0933-q11",
+   "claim": "CLM-2026-0933",
+   "category": "restricted",
+   "question": "What is defense counsel's estimate of the verdict range?",
+   "role": "legal",
+   "evidence_phrases": [
+    "verdict range estimated"
+   ],
+   "relevant_pages": [
+    81
+   ]
+  },
+  {
+   "id": "0933-q12",
+   "claim": "CLM-2026-0933",
+   "category": "medical",
+   "question": "What did the MRI on 06/19/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "This examination was performed on 06/19/2026 Normal"
+   ],
+   "relevant_pages": [
+    8
+   ]
+  },
+  {
+   "id": "0933-q13",
+   "claim": "CLM-2026-0933",
+   "category": "medical",
+   "question": "What did the MRI on 06/26/2026 show?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "images reveal a sizable joint effusion The"
+   ],
+   "relevant_pages": [
+    9
+   ]
+  },
+  {
+   "id": "0933-q14",
+   "claim": "CLM-2026-0933",
+   "category": "medical",
+   "question": "What did the emergency department find on the day of the accident?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Closed head injury 2 Rule out intra-abdominal"
+   ],
+   "relevant_pages": [
+    5
+   ]
+  },
+  {
+   "id": "0933-q15",
+   "claim": "CLM-2026-0933",
+   "category": "medical",
+   "question": "What procedure was performed on 07/15/2026?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Right knee joint steroid injection"
+   ],
+   "relevant_pages": [
+    30
+   ]
+  },
+  {
+   "id": "0933-q16",
+   "claim": "CLM-2026-0933",
+   "category": "medical",
+   "question": "What surgery was performed?",
+   "role": "adjuster",
+   "evidence_phrases": [
+    "Comminuted left tibial tubercle avulsion fracture with"
+   ],
+   "relevant_pages": [
+    41
+   ]
+  }
+ ]
+}
