@@ -2,7 +2,7 @@
 
 Working prototype for the Northgate Mutual case study. Runs locally on sample data: real public medical reports (MTSamples) inside generated claim paperwork; all people and providers are fictional.
 
-Documents: [solution](docs/solution.md), [prototype walkthrough](docs/walkthrough.md), [draw.io diagrams](docs/diagrams/).
+Documents: [solution](docs/solution.md), [prototype walkthrough](docs/walkthrough.md), [case study coverage](docs/case-study-coverage.md), [draw.io diagrams](docs/diagrams/).
 
 ## Run
 
